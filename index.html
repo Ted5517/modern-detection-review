@@ -1085,8 +1085,8 @@
   <!-- SECTION MEMORIZE: 零基础原题速背秘籍 -->
   <section class="block" id="sec-memorize">
     <div class="section-head">
-      <h2><span class="sec-num" style="background:#dc2626;">★</span> 零基础原题速背秘籍（5 名词 + 6 简答 · 没学过也能背下来）</h2>
-      <span class="section-desc">问答和简答全部直接考 PPT 原题，按“骨架词 → 画图 → 3轮默写”死磕最快！</span>
+      <h2><span class="sec-num" style="background:#dc2626;">★</span> 零基础原题速背秘籍（5 名词 + 6 简答 + 6+3 计算全考原题）</h2>
+      <span class="section-desc">名词、简答、计算全部直接考 PPT 原题，按“骨架词 → 画图 → 照抄积分模板 → 3轮默写”死磕最快！</span>
     </div>
 
     <div class="card priority-p0" style="border-left-color:#dc2626;">
@@ -1153,6 +1153,76 @@
             </tbody>
           </table>
         </div>
+      </div>
+    </div>
+
+    <div class="card priority-p0" style="border-left-color:#ea580c;">
+      <div class="card-header">
+        <h3 class="card-title">🧮 计算题 PPT 原题速背模板（3 道从中选 · 零基础直接照抄套路）</h3>
+        <span class="badge badge-p0">全考原题 · 必拿满分</span>
+      </div>
+      <div class="callout callout-info" style="margin-top:0;">
+        <strong>2 条零基础保命铁律：</strong><br>
+        ① <strong>整套计算题只用到 2 个积分：</strong><span class="math"><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−<i>at</i></sup><i>dt</i> = <span class="frac"><span class="num">1</span><span class="den"><i>a</i></span></span></span> 与 <span class="math">∫<span class="frac"><span class="num"><i>du</i></span><span class="den">1+<i>u</i><sup>2</sup></span></span> = tan<sup>−1</sup><i>u</i></span>（<span class="math">[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup> = <i>π</i></span>，<span class="math">[tan<sup>−1</sup><i>u</i>]<sub>0</sub><sup>+∞</sup> = <i>π</i>/2</span>）。<br>
+        ② <strong>例 3 ↔ 例 4 ↔ 例 5 ↔ 例 6 其实是同一套变形：</strong>吃透例 3 的 <span class="math"><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ↔ 2<i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</span> 和例 4 的一阶 <span class="math"><i>RC</i></span> 积分，后面 3 题直接顺着抄！
+      </div>
+      <div class="table-wrap" style="margin:0;">
+        <table>
+          <thead>
+            <tr>
+              <th style="width:128px;">原题编号（出处）</th>
+              <th style="width:185px;">看题干一眼识别</th>
+              <th>零基础 3 步照抄模板 &amp; 必背最终答案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>例题 1（P0）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P23–24</span></td>
+              <td>采样保持器、1s、−1~+1 均匀分布</td>
+              <td>① PDF 高 <strong>0.5</strong>（−1~1） → ② 功率积 0.5<i>x</i><sup>2</sup> 得 <strong>1/3</strong> → ③ 画三角形（顶点 <strong>1/3</strong>，底边 <strong>−1 ~ 1s</strong>）。</td>
+            </tr>
+            <tr>
+              <td><strong>例题 2（P0）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P28–30</span></td>
+              <td><i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>) 与 <i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</td>
+              <td>① 记积化和差 sin<i>α</i>sin<i>β</i>=½[cos(<i>α</i>−<i>β</i>)−cos(<i>α</i>+<i>β</i>)] → ② 整周期积分为 0 → ③ 必背 6 个答案：<strong>0、<i>A</i><sup>2</sup>/2、(<i>A</i><sup>2</sup>/2)cos(<i>ω</i><sub>0</sub><i>τ</i>)、0、0、0</strong>（注意 PPT P30 笔误把 <i>y</i> 印成 cos）。</td>
+            </tr>
+            <tr>
+              <td><strong>例题 3（P0）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P36</span></td>
+              <td><i>R<sub>x</sub></i>(<i>τ</i>) = <i>σ</i><sup>2</sup>exp(−<i>β</i>|<i>τ</i>|)</td>
+              <td>① 按 0 拆成 (−∞,0) 和 (0,+∞) 去绝对值 → ② 用 ∫<i>e</i><sup>−<i>at</i></sup>=1/<i>a</i> 合并得 <strong><i>S<sub>x</sub></i>(<i>ω</i>) = 2<i>σ</i><sup>2</sup><i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</strong> → ③ 令 <i>τ</i>=0 直接得功率 <strong><i>P<sub>x</sub></i> = <i>σ</i><sup>2</sup></strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>例题 4（P0 高危）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P49</span></td>
+              <td>白噪声 <i>N</i><sub>0</sub>/2 + 一阶 <i>RC</i> 低通</td>
+              <td>① <i>H</i>(<i>ω</i>)=1/(1+<i>jωRC</i>) → ② <strong><i>S<sub>y</sub></i>(<i>ω</i>) = (<i>N</i><sub>0</sub>/2)/[1+(<i>ωRC</i>)<sup>2</sup>]</strong> → ③ 变量置换 <i>u</i>=<i>ωRC</i>，[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup>=<i>π</i>，约掉 <i>π</i> 得 <strong><i>P<sub>y</sub></i> = <i>N</i><sub>0</sub>/(4<i>RC</i>)</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>例题 5（P0 高危）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P50</span></td>
+              <td>白噪声 <i>N</i><sub>0</sub>/2 + <i>h</i>(<i>t</i>)=<i>e</i><sup>−<i>t</i></sup></td>
+              <td>① <i>H</i>(<i>jω</i>)=1/(1+<i>jω</i>)，|<i>H</i>|<sup>2</sup>=1/(1+<i>ω</i><sup>2</sup>) → ② <strong><i>S<sub>y</sub></i>(<i>ω</i>) = <i>N</i><sub>0</sub>/[2(1+<i>ω</i><sup>2</sup>)]</strong> → ③ 对照例 3（<i>β</i>=1）反变换得 <strong><i>R<sub>y</sub></i>(<i>τ</i>) = (<i>N</i><sub>0</sub>/4)<i>e</i><sup>−|<i>τ</i>|</sup></strong>（功率 <strong><i>N</i><sub>0</sub>/4</strong>、均值 <strong>0</strong>）。</td>
+            </tr>
+            <tr>
+              <td><strong>例题 6（P0 压轴）</strong><br><span style="font-size:12px;color:var(--text-light);">微弱信号 P61–64</span></td>
+              <td>例1-7 无源 / 例1-8 有源求 <i>B<sub>e</sub></i></td>
+              <td>① 一阶无源 <strong><i>B<sub>e</sub></i> = <i>π</i>/(2<i>RC</i>) rad/s = 1/(4<i>RC</i>) Hz = 1.57<i>B</i><sub>0</sub></strong>；② 有源 <i>A</i><sub>0</sub>=<i>R</i><sub>2</sub>/<i>R</i><sub>1</sub> 在 <i>B<sub>e</sub></i> 里约掉，<strong><i>B<sub>e</sub></i> = <i>π</i>/(2<i>R</i><sub>2</sub><i>C</i>) rad/s = 1/(4<i>R</i><sub>2</sub><i>C</i>) Hz</strong>；③ PPT P64 原式 <strong><i>P<sub>y</sub></i> = <i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(8<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub>/2</strong>（注意核对 P60/P64 漏乘因子 2 与 P49 差异）。</td>
+            </tr>
+            <tr>
+              <td><strong>补充例 7（P1）</strong><br><span style="font-size:12px;color:var(--text-light);">第三讲 P10–12</span></td>
+              <td><i>H</i><sub>1</sub>: <i>m</i>+<i>n<sub>i</sub></i> / <i>H</i><sub>0</sub>: <i>n<sub>i</sub></i> 似然比</td>
+              <td>① 联合高斯密度相除取对数 ln<i>Λ</i>(<b>R</b>) → ② 平方展开消掉 <i>R<sub>i</sub></i><sup>2</sup> → ③ 移项得 <strong>∑<i>R<sub>i</sub></i> ≷ (<i>σ</i><sup>2</sup>/<i>m</i>)ln<i>η</i> + <i>Nm</i>/2</strong>。</td>
+            </tr>
+            <tr>
+              <td><strong>补充例 8（P1）</strong><br><span style="font-size:12px;color:var(--text-light);">第三讲 P51–52</span></td>
+              <td><i>r<sub>i</sub></i>=<i>A</i>+<i>n<sub>i</sub></i> 求 ML 与 C-R 界</td>
+              <td>① 取对数求 ∂/∂<i>A</i>=0 得 <strong><i>â<sub>ml</sub></i> = (1/<i>N</i>)∑<i>R<sub>i</sub></i></strong> → ② 求期望证无偏 → ③ 再求二阶导得 C-R 界 <strong><i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i></strong>（有效、一致）。</td>
+            </tr>
+            <tr>
+              <td><strong>补充例 9（P2）</strong><br><span style="font-size:12px;color:var(--text-light);">考点.docx P10</span></td>
+              <td>三运放仪用放大器</td>
+              <td>直接背总倍数：<strong><i>A<sub>f</sub></i> = −(<i>R</i><sub>5</sub>/<i>R</i><sub>3</sub>)(1 + 2<i>R</i><sub>1</sub>/<i>R<sub>B</sub></i>)</strong>（第一级 1+(<i>R</i><sub>1</sub>+<i>R</i><sub>2</sub>)/<i>R<sub>B</sub></i>，第二级 <i>R</i><sub>5</sub>/<i>R</i><sub>3</sub>）。</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </section>
@@ -1573,6 +1643,19 @@
           <span class="badge badge-p0">P0 录音点名</span>
           <span class="badge badge-src">微弱信号 PDF P51–58 / 考点 P2</span>
         </div>
+      </div>
+      <div class="callout callout-info" style="margin:6px 0 10px;">
+        <div style="margin-bottom:5px;">💡 <strong>零基础符号扫盲（微弱信号 PDF P14–19、P51）：</strong></div>
+        <ul style="margin:0 0 6px;padding-left:18px;font-size:13.2px;line-height:1.6;">
+          <li><strong>PDF</strong>：不是文档格式 <code>.pdf</code>，而是 <strong>Probability Density Function（概率密度函数）</strong>，即 <span class="math"><i>p</i>(<i>x</i>)</span>，描述噪声电压分布形状；输出端对应 <span class="math"><i>p<sub>y</sub></i>(<i>y</i>)</span>。</li>
+          <li><strong><i>μ<sub>x</sub></i> / <i>σ<sub>x</sub></i><sup>2</sup> / <i>σ<sub>x</sub></i></strong>：下标 <i>x</i> 都代表输入噪声 <i>x</i>(<i>t</i>)。<strong><i>μ<sub>x</sub></i>（缪）</strong>= 均值（直流分量）；<strong><i>σ<sub>x</sub></i><sup>2</sup></strong> = 方差（起伏程度，零均值时等于功率 <span class="math"><span class="overline"><i>x</i><sup>2</sup></span>=<i>R<sub>x</sub></i>(0)</span>）；<strong><i>σ<sub>x</sub></i>（西格马）</strong>= 标准差（方差开根号，零均值时等于有效值 RMS）。考场直接写符号，不用展开算！</li>
+        </ul>
+        <div style="margin-bottom:3px;">🎯 <strong>Q2 背诵分级（不用全死背！）：</strong></div>
+        <ul style="margin:0;padding-left:18px;font-size:13.2px;line-height:1.6;">
+          <li><strong>✅ 必背（大头分）</strong>：3 个输入输出关系式（<i>y</i>=<i>x</i><sup>2</sup>、<i>y</i>=±1、<i>y</i>=|<i>x</i>|）+ 3 张坐标草图（U形抛物线、±1台阶、45° V形）。</li>
+          <li><strong>🟡 顺手背（冲满分）</strong>：3 个输出均值（<i>σ<sub>x</sub></i><sup>2</sup>、0、√(2/<i>π</i>)•<i>σ<sub>x</sub></i>）+ 平方律“不再是高斯分布”+ 过零 PDF <i>0.5δ(y+1)+0.5δ(y−1)</i> + 全波功率不变 <i>E</i>[<i>y</i><sup>2</sup>(<i>t</i>)]=<i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)]。</li>
+          <li><strong>⚪ 可战略放弃</strong>：平方律与全波两串长指数 PDF 公式、全波带 arcsin 和大根号的自相关公式。</li>
+        </ul>
       </div>
       <div class="recall-target">
         <div class="svg-row">
