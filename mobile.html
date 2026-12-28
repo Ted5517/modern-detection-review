@@ -1,0 +1,2405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>现代检测 · 期末复习（手机版）</title>
+<style>
+  :root {
+    --bg: #f3f6fa;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --surface-tint: #eef2f7;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-light: #64748b;
+    --primary: #1e3a5f;
+    --primary-mid: #2c5282;
+    --primary-soft: #eaf2fb;
+    --p0-bg: #fef2f2;
+    --p0-border: #fecaca;
+    --p0-text: #b91c1c;
+    --p0-badge: #dc2626;
+    --p1-bg: #fffbeb;
+    --p1-border: #fde68a;
+    --p1-text: #b45309;
+    --p1-badge: #d97706;
+    --p2-bg: #f1f5f9;
+    --p2-border: #cbd5e1;
+    --p2-text: #475569;
+    --p2-badge: #64748b;
+    --ok-bg: #ecfdf5;
+    --ok-border: #a7f3d0;
+    --ok-text: #047857;
+    --warn-bg: #fff7ed;
+    --warn-border: #fed7aa;
+    --warn-text: #9a3412;
+    --nav-bg: rgba(255, 255, 255, 0.96);
+    --header-bg: linear-gradient(135deg, #162c49 0%, #1e3a5f 65%, #2b4f7d 100%);
+    --header-text: #ffffff;
+    --math-bg: #f8fafc;
+    --math-border: #e2e8f0;
+    --math-text: #0f172a;
+    --svg-bg: #ffffff;
+    --shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    --radius: 14px;
+    --radius-sm: 10px;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  body.dark-mode {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface-soft: #172033;
+    --surface-tint: #263449;
+    --border: #334155;
+    --border-strong: #475569;
+    --text: #f1f5f9;
+    --text-muted: #cbd5e1;
+    --text-light: #94a3b8;
+    --primary: #93c5fd;
+    --primary-mid: #60a5fa;
+    --primary-soft: rgba(59, 130, 246, 0.16);
+    --p0-bg: rgba(220, 38, 38, 0.14);
+    --p0-border: rgba(248, 113, 113, 0.45);
+    --p0-text: #fca5a5;
+    --p0-badge: #ef4444;
+    --p1-bg: rgba(217, 119, 6, 0.14);
+    --p1-border: rgba(251, 191, 36, 0.45);
+    --p1-text: #fcd34d;
+    --p1-badge: #f59e0b;
+    --p2-bg: rgba(100, 116, 139, 0.22);
+    --p2-border: #475569;
+    --p2-text: #cbd5e1;
+    --p2-badge: #64748b;
+    --ok-bg: rgba(5, 150, 105, 0.15);
+    --ok-border: rgba(52, 211, 153, 0.4);
+    --ok-text: #6ee7b7;
+    --warn-bg: rgba(234, 88, 12, 0.15);
+    --warn-border: rgba(251, 146, 60, 0.45);
+    --warn-text: #fdba74;
+    --nav-bg: rgba(15, 23, 42, 0.96);
+    --header-bg: linear-gradient(135deg, #0b1220 0%, #16243d 100%);
+    --header-text: #f8fafc;
+    --math-bg: #131c2e;
+    --math-border: #334155;
+    --math-text: #e2e8f0;
+    --svg-bg: #f8fafc;
+    --shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 15px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Sticky Top Header */
+  .top-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--header-bg);
+    color: var(--header-text);
+    padding-top: var(--safe-top);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.16);
+  }
+  .top-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 10px 14px 8px;
+  }
+  .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .app-title {
+    margin: 0;
+    font-size: 16.5px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .progress-badge {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    color: #fff;
+    white-space: nowrap;
+  }
+  .theme-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    border-radius: 999px;
+    height: 30px;
+    padding: 0 10px;
+    font-size: 12px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .theme-btn:active { opacity: 0.8; }
+
+  /* Pill Filter Bar */
+  .pill-bar {
+    display: flex;
+    gap: 7px;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 8px 0 2px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .pill-bar::-webkit-scrollbar { display: none; }
+  .pill-btn {
+    appearance: none;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.1);
+    color: rgba(255, 255, 255, 0.92);
+    border-radius: 999px;
+    min-height: 34px;
+    padding: 0 13px;
+    font-size: 12.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.15s;
+  }
+  .pill-btn.active {
+    background: #fff;
+    color: #1e3a5f;
+    border-color: #fff;
+  }
+  .pill-btn.active-p0 {
+    background: #ef4444;
+    color: #fff;
+    border-color: #fca5a5;
+  }
+  .pill-btn.active-recall {
+    background: #8b5cf6;
+    color: #fff;
+    border-color: #c4b5fd;
+  }
+
+  .header-progress-track {
+    height: 4px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+  }
+  .header-progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #34d399, #38bdf8);
+    transition: width 0.25s ease;
+  }
+
+  /* Main App Container */
+  .app-main {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 12px 12px calc(82px + var(--safe-bottom));
+  }
+
+  .tab-view {
+    display: none;
+  }
+  .tab-view.active {
+    display: block;
+    animation: fadeIn 0.18s ease;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0.4; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .sec-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 4px 2px 10px;
+  }
+  .sec-banner h2 {
+    margin: 0;
+    font-size: 17px;
+    color: var(--primary);
+    font-weight: 800;
+  }
+  .sec-sub {
+    margin: -4px 2px 12px;
+    font-size: 12.5px;
+    color: var(--text-light);
+    line-height: 1.5;
+  }
+
+  /* Cards */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+  }
+  .card.priority-p0 { border-left: 4px solid var(--p0-badge); }
+  .card.priority-p1 { border-left: 4px solid var(--p1-badge); }
+  .card.priority-p2 { border-left: 4px solid var(--p2-badge); }
+  .card.is-done {
+    background: var(--ok-bg);
+    border-color: var(--ok-border);
+  }
+  .card.hidden-by-filter { display: none !important; }
+
+  .card-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .cb-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin: -6px 0 -6px -8px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .cb-wrap input[type="checkbox"] {
+    width: 21px;
+    height: 21px;
+    accent-color: #059669;
+    margin: 0;
+    cursor: pointer;
+  }
+  .head-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .card-title {
+    margin: 0 0 5px;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.4;
+  }
+  .card.is-done .card-title { color: var(--ok-text); }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.4;
+    white-space: nowrap;
+  }
+  .badge-p0 { background: var(--p0-bg); color: var(--p0-text); border: 1px solid var(--p0-border); }
+  .badge-p1 { background: var(--p1-bg); color: var(--p1-text); border: 1px solid var(--p1-border); }
+  .badge-p2 { background: var(--p2-bg); color: var(--p2-text); border: 1px solid var(--p2-border); }
+  .badge-src { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--border-strong); font-weight: 600; }
+  .badge-time { background: #f5f3ff; color: #6d28d9; border: 1px solid #ddd6fe; }
+  body.dark-mode .badge-time { background: rgba(139, 92, 246, 0.2); color: #ddd6fe; border-color: rgba(167, 139, 250, 0.4); }
+
+  /* Summary Mini Grid */
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .sum-tile {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px 8px;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .sum-tile .lbl { font-size: 11.5px; color: var(--text-light); font-weight: 600; }
+  .sum-tile .val { font-size: 17px; font-weight: 800; color: var(--primary); margin: 2px 0; }
+  .sum-tile .sub { font-size: 11px; color: var(--p0-text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 10px 12px;
+    margin: 9px 0;
+    font-size: 13px;
+    line-height: 1.58;
+  }
+  .callout-warn {
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-left: 4px solid #ea580c;
+    color: var(--warn-text);
+  }
+  .callout-info {
+    background: var(--primary-soft);
+    border: 1px solid var(--border-strong);
+    border-left: 4px solid #2563eb;
+    color: var(--text);
+  }
+  .callout-tip {
+    background: var(--ok-bg);
+    border: 1px solid var(--ok-border);
+    border-left: 4px solid #059669;
+    color: var(--ok-text);
+  }
+
+  /* Timeline / Comparison stacked cards */
+  .tl-item {
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    border-radius: 10px;
+    padding: 10px 11px;
+    margin-bottom: 8px;
+    font-size: 13.5px;
+  }
+  .tl-item:last-child { margin-bottom: 0; }
+  .tl-top { margin-bottom: 4px; }
+
+  .diff-row {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 11px;
+    margin-bottom: 8px;
+    background: var(--surface-soft);
+    font-size: 13px;
+  }
+  .diff-row:last-child { margin-bottom: 0; }
+  .diff-row .d-title { font-weight: 700; color: var(--primary); margin-bottom: 4px; font-size: 13.5px; }
+  .diff-row .d-p0 { color: var(--p0-text); margin-bottom: 3px; }
+  .diff-row .d-old { color: var(--text-muted); }
+
+  /* Schedule Segmented Control */
+  .seg-control {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    background: var(--surface-tint);
+    padding: 4px;
+    border-radius: 11px;
+    margin-bottom: 12px;
+  }
+  .seg-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .seg-btn.active {
+    background: var(--surface);
+    color: var(--primary);
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.1);
+  }
+  .sched-panel { display: none; }
+  .sched-panel.active { display: block; }
+
+  .day-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 7px;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed var(--border-strong);
+  }
+  .day-head h3 { margin: 0; font-size: 15px; color: var(--primary); }
+  .task-list { list-style: none; padding: 0; margin: 0; }
+  .task-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 8px 6px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    border-bottom: 1px solid var(--border);
+  }
+  .task-list li:last-child { border-bottom: none; }
+  .task-list li.is-done { color: var(--ok-text); }
+  .task-list li.is-done .task-text { text-decoration: line-through; opacity: 0.78; }
+  .task-list input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #059669;
+    margin: 2px 0 0;
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+
+  /* Sub-cards inside Q1 / Q2 / Q5 */
+  .sub-card {
+    border: 1px solid var(--border);
+    background: var(--surface-soft);
+    border-radius: 10px;
+    padding: 11px 12px;
+    margin-bottom: 9px;
+    font-size: 13.5px;
+  }
+  .sub-card:last-child { margin-bottom: 0; }
+  .sub-card h4 {
+    margin: 0 0 6px;
+    font-size: 14.5px;
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .sub-kv {
+    margin: 4px 0;
+    line-height: 1.65;
+  }
+  .sub-kv .k {
+    font-weight: 700;
+    color: var(--text-muted);
+    font-size: 12.5px;
+  }
+
+  /* Math Typography */
+  .math {
+    font-family: "Cambria Math", "Times New Roman", "STIXGeneral", Georgia, serif;
+    font-size: 1.04em;
+    color: var(--math-text);
+  }
+  .math-block {
+    font-family: "Cambria Math", "Times New Roman", "STIXGeneral", Georgia, serif;
+    font-size: 14.5px;
+    background: var(--math-bg);
+    border: 1px solid var(--math-border);
+    border-radius: 9px;
+    padding: 10px 11px;
+    margin: 8px 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    line-height: 2.0;
+    color: var(--math-text);
+  }
+  .math-block.center { text-align: center; }
+  .frac {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 2px;
+    line-height: 1.15;
+    font-size: 0.9em;
+  }
+  .frac .num { border-bottom: 1.2px solid currentColor; padding: 0 4px 1px; display: block; text-align: center; }
+  .frac .den { padding: 1px 4px 0; display: block; text-align: center; }
+  .op-stack {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    margin: 0 3px;
+    line-height: 1;
+  }
+  .op-stack .sup { font-size: 0.68em; margin-bottom: 1px; }
+  .op-stack .sym { font-size: 1.26em; line-height: 0.95; }
+  .op-stack .sub { font-size: 0.68em; margin-top: 1px; }
+  .overline { text-decoration: overline; }
+  .sqrt { white-space: nowrap; }
+  .sqrt .rad { border-top: 1.2px solid currentColor; padding: 0 2px; display: inline-block; line-height: 1.15; }
+  .gt-lt {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 0.9;
+    margin: 0 4px;
+    font-size: 0.85em;
+  }
+  .gt-lt .mid { font-size: 1.22em; line-height: 0.8; }
+
+  /* SVG Responsive + Horizontal Scroll */
+  .svg-box {
+    background: var(--svg-bg);
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    padding: 8px;
+    margin: 9px 0;
+    text-align: center;
+    color: #0f172a;
+  }
+  .svg-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+  }
+  .svg-box svg {
+    display: block;
+    margin: 0 auto;
+    height: auto;
+    max-width: 100%;
+  }
+  .svg-box.wide svg {
+    max-width: none;
+    min-width: 500px;
+  }
+  .svg-cap {
+    margin-top: 5px;
+    font-size: 11.5px;
+    color: #475569;
+    font-weight: 600;
+  }
+
+  /* Active Recall Mask */
+  body.recall-mode .recall-target {
+    position: relative;
+    cursor: pointer;
+    border-radius: 9px;
+    overflow: hidden;
+    user-select: none;
+  }
+  body.recall-mode .recall-target:not(.revealed) > * {
+    filter: blur(7px);
+    opacity: 0.22;
+    pointer-events: none;
+  }
+  body.recall-mode .recall-target:not(.revealed)::after {
+    content: "👁 点按显示答案";
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    background: rgba(139, 92, 246, 0.12);
+    border: 1.5px dashed #8b5cf6;
+    border-radius: 9px;
+    color: #6d28d9;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  body.dark-mode.recall-mode .recall-target:not(.revealed)::after {
+    color: #ddd6fe;
+    background: rgba(139, 92, 246, 0.22);
+  }
+  body.recall-mode .recall-target.revealed {
+    cursor: default;
+    user-select: text;
+    border: 1px solid rgba(139, 92, 246, 0.35);
+    padding: 6px 8px;
+    border-radius: 9px;
+  }
+
+  /* Collapsible details */
+  details.sol-box, details.drawer-box, details.q-collapse {
+    margin-top: 8px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface-soft);
+    overflow: hidden;
+  }
+  details.sol-box summary,
+  details.drawer-box summary {
+    padding: 11px 12px;
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--surface-tint);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    user-select: none;
+    min-height: 44px;
+  }
+  details.sol-box summary::-webkit-details-marker,
+  details.drawer-box summary::-webkit-details-marker,
+  details.q-collapse summary::-webkit-details-marker { display: none; }
+  details.sol-box summary::after,
+  details.drawer-box summary::after {
+    content: "展开 ▾";
+    font-size: 12px;
+    color: var(--primary-mid);
+    flex-shrink: 0;
+    margin-left: 8px;
+  }
+  details.sol-box[open] summary::after,
+  details.drawer-box[open] summary::after { content: "收起 ▴"; }
+  details.sol-box .sol-body,
+  details.drawer-box .drawer-body {
+    padding: 12px;
+    background: var(--surface);
+  }
+
+  details.q-collapse {
+    border: none;
+    background: transparent;
+    margin-top: 4px;
+  }
+  details.q-collapse > summary {
+    padding: 8px 11px;
+    border-radius: 8px;
+    background: var(--surface-tint);
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 40px;
+  }
+  details.q-collapse > summary::after { content: "查看详情 ▾"; font-size: 12px; color: var(--primary-mid); }
+  details.q-collapse[open] > summary::after { content: "收起详情 ▴"; }
+  details.q-collapse > .q-body { padding-top: 10px; }
+
+  /* Action row button */
+  .action-btn {
+    appearance: none;
+    border: 1px solid var(--border-strong);
+    background: var(--surface);
+    color: var(--primary);
+    border-radius: 9px;
+    padding: 8px 13px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 38px;
+  }
+  .action-btn:active { background: var(--surface-tint); }
+  .action-btn.danger { color: var(--p0-text); border-color: var(--p0-border); background: var(--p0-bg); width: 100%; }
+
+  /* Keywords */
+  .keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 8px;
+  }
+  .kw {
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+
+  /* Steps list */
+  .steps-list {
+    padding-left: 19px;
+    margin: 5px 0;
+  }
+  .steps-list li {
+    margin-bottom: 6px;
+    line-height: 1.62;
+  }
+
+  /* Cheatsheet rows */
+  .cheat-item {
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--border-strong);
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .cheat-item:last-child { border-bottom: none; }
+  .cheat-item .lbl { font-size: 12px; font-weight: 700; color: var(--text-light); }
+  .cheat-item .math { font-size: 14.5px; overflow-x: auto; }
+
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .stat-pill {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+  }
+  .stat-pill .n { font-size: 18px; font-weight: 800; color: var(--primary); }
+  .stat-pill .t { font-size: 12px; color: var(--text-light); }
+
+  /* Empty state */
+  .empty-state {
+    display: none;
+    text-align: center;
+    padding: 32px 16px;
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+    color: var(--text-light);
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+  .empty-state.show { display: block; }
+
+  /* Fixed Bottom Tab Bar */
+  .bottom-nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    background: var(--nav-bg);
+    border-top: 1px solid var(--border);
+    padding-bottom: var(--safe-bottom);
+    box-shadow: 0 -4px 16px rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+  .nav-inner {
+    max-width: 560px;
+    margin: 0 auto;
+    height: 60px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+  }
+  .nav-btn {
+    appearance: none;
+    border: none;
+    background: transparent;
+    color: var(--text-light);
+    font-family: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    cursor: pointer;
+    padding: 4px 0;
+    font-size: 11px;
+    font-weight: 600;
+    position: relative;
+  }
+  .nav-btn .ico {
+    font-size: 19px;
+    line-height: 1.1;
+  }
+  .nav-btn.active {
+    color: var(--primary);
+    font-weight: 800;
+  }
+  .nav-btn.active::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 22%;
+    right: 22%;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background: var(--primary);
+  }
+
+  .src-note {
+    font-size: 12px;
+    color: var(--warn-text);
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-radius: 7px;
+    padding: 5px 8px;
+    margin: 0 0 6px;
+  }
+
+  code {
+    font-family: Consolas, Menlo, monospace;
+    font-size: 12.5px;
+    background: var(--surface-tint);
+    padding: 1px 5px;
+    border-radius: 4px;
+  }
+</style>
+</head>
+<body>
+
+<header class="top-header">
+  <div class="top-inner">
+    <div class="top-row">
+      <h1 class="app-title">现代检测 · 期末复习（手机版）</h1>
+      <div class="top-actions">
+        <span class="progress-badge" id="hdrProgress">0% · 0/48</span>
+        <button class="theme-btn" id="btnTheme" onclick="toggleTheme()">🌙 暗色</button>
+      </div>
+    </div>
+    <div class="pill-bar">
+      <button class="pill-btn active" id="fltAll" onclick="setFilter('all')">全部</button>
+      <button class="pill-btn" id="fltP0" onclick="setFilter('p0')">仅 P0 必考</button>
+      <button class="pill-btn" id="fltTodo" onclick="setFilter('todo')">未掌握</button>
+      <button class="pill-btn" id="btnRecall" onclick="toggleRecall()">👁 遮罩自测</button>
+      <a class="pill-btn" href="./" style="display:inline-flex;align-items:center;text-decoration:none;">🖥 电脑版</a>
+    </div>
+  </div>
+  <div class="header-progress-track">
+    <div class="header-progress-fill" id="hdrFill"></div>
+  </div>
+</header>
+
+<main class="app-main">
+
+  <!-- ==================== TAB 1: 概览 & 日程 ==================== -->
+  <section class="tab-view active" id="tab-home">
+    <div class="summary-grid">
+      <div class="sum-tile">
+        <div class="lbl">名词解释</div>
+        <div class="val">7 分</div>
+        <div class="sub">P0 指定 5 个</div>
+      </div>
+      <div class="sum-tile">
+        <div class="lbl">简答题</div>
+        <div class="val">6 道</div>
+        <div class="sub">点名 3 + 补齐 3</div>
+      </div>
+      <div class="sum-tile">
+        <div class="lbl">计算题</div>
+        <div class="val">3 道</div>
+        <div class="sub">全选 PPT 原题</div>
+      </div>
+    </div>
+
+    <div class="callout callout-warn" style="margin-top:0;">
+      <strong>🔔 考前重要提醒（录音 02:34–04:05）：</strong><br>
+      1. <strong>平时作业 / 报告补交</strong>：还没交的同学考前务必及时补交！<br>
+      2. <strong>考试时间与难度</strong>：预计偏向中旬，整体难度不高——吃透 PPT 上的概念与例题即可拿高分。<br>
+      <span style="font-size:12px;opacity:0.9;">内容已逐字核对工作区 PPT 与复习资料，无任何自编补充。与电脑版共享同一套本地勾选进度。</span>
+    </div>
+
+    <div class="card priority-p0" id="sec-memorize">
+      <div class="card-head">
+        <div class="head-body">
+          <h3 class="card-title">★ 零基础原题速背秘籍（5 名词 + 6 简答 + 6+3 计算全考原题）</h3>
+          <div class="tags"><span class="badge badge-p0">已同步电脑版</span><span class="badge badge-src">骨架词 → 画图 → 照抄模板</span></div>
+        </div>
+      </div>
+
+      <details class="drawer-box" open>
+        <summary>📌 4 步背诵法 + 5 个名词解释（7 分 · 10分钟背完）</summary>
+        <div class="drawer-body">
+          <div class="sub-card">
+            <h4>🧠 4 步零基础主动回忆背诵法</h4>
+            <ul class="steps-list" style="font-size:13px;">
+              <li><strong>第 1 步：</strong>先背“骨架词”，再填“肉”，每题只记 3–5 个锚点字。</li>
+              <li><strong>第 2 步：</strong>画图反推公式（U形 <code>x²</code>、阶 <code>±1</code>、V形 <code>|x|</code>；自相关山峰图 <code>τ=0</code> 最高、偶对称、远处趋近 <code>μx²</code>；系统组成一条流水线）。</li>
+              <li><strong>第 3 步：</strong>3 轮间隔默写（抄关键词 → 开 <strong>“遮罩自测”</strong> 口述 → 白纸默写）。</li>
+              <li><strong>第 4 步：</strong>考前 15 分钟只扫下面锚点口诀。</li>
+            </ul>
+          </div>
+          <div class="sub-card">
+            <div class="sub-kv"><span class="k">1. 信噪比 SNR：</span><strong>有效值或功率 + 须说明 + S/N</strong></div>
+            <div class="sub-kv"><span class="k">2. 信噪改善比 SNIR：</span><strong>输出比输入 + SNR<sub>o</sub> / SNR<sub>i</sub></strong></div>
+            <div class="sub-kv"><span class="k">3. 灵敏度：</span><strong>平稳后 + Δy 对 Δx + 量纲之比</strong></div>
+            <div class="sub-kv"><span class="k">4. 分辨率：</span><strong>最小输入量变化值（最小可测信号）+ 满度转换值的倒数</strong></div>
+            <div class="sub-kv"><span class="k">5. 等效噪声带宽 B<sub>e</sub>：</span><strong>相同输入噪声 + 输出噪声功率相等 + 理想矩形通带系统的带宽</strong>（另记 -3dB 为半功率点间隔、一阶 1.57B<sub>0</sub>）</div>
+          </div>
+        </div>
+      </details>
+
+      <details class="drawer-box">
+        <summary>📌 6 道简答题逐题口诀锚点</summary>
+        <div class="drawer-body">
+          <div class="sub-card"><h4>Q1 小信号检测法</h4><p style="margin:0;font-size:13px;">4字诀：<strong>“滤、调、零、反”</strong><br>滤（压频带/不重叠）；调（乘载波 <i>ω<sub>c</sub></i>/<i>ω<sub>s</sub></i>&gt;20、再乘解调、LPF 得 0.5<i>GV<sub>s</sub></i>）；零（作差反馈、平衡电桥/电位差计）；反（大 <i>A</i> 化简 <i>y</i>=<i>x</i>/<i>K<sub>F</sub></i>、消噪声改线性、力平衡压力变送器）。</p></div>
+          <div class="sub-card"><h4>Q2 三类检波器</h4><p style="margin:0;font-size:13px;">3图形：<strong>U（<i>x</i><sup>2</sup>）、阶（±1）、V（|<i>x</i>|）</strong>；3均值：<strong><i>σ<sub>x</sub></i><sup>2</sup>、0、√(2/<i>π</i>)•<i>σ<sub>x</sub></i></strong>；死记平方律<strong>“不再是高斯分布”</strong>。</p></div>
+          <div class="sub-card"><h4>Q3 自相关 7 性质</h4><p style="margin:0;font-size:13px;">7字串：<strong>“偶、顶、功、周、加、差、直”</strong>（偶函数、<i>τ</i>=0最大、<i>τ</i>=0功率、周期保持、相加可拆、仅看时间差 <i>τ</i>、<i>τ</i>=∞直流功率 <i>μ<sub>x</sub></i><sup>2</sup>）；+ 2 个1行证明（平移法 &amp; [<i>x</i>(<i>t</i>)±<i>x</i>(<i>t</i>−<i>τ</i>)]<sup>2</sup>≥0）。</p></div>
+          <div class="sub-card"><h4>Q4 功率谱密度</h4><p style="margin:0;font-size:13px;">3件套：<strong>极限定义（Δ<i>P<sub>x</sub></i>/Δ<i>ω</i>）+ 傅氏变换对 + 实偶非负面积即功率</strong>。</p></div>
+          <div class="sub-card"><h4>Q5 Bayes 及特例</h4><p style="margin:0;font-size:13px;"><strong>1 个总门限 <i>η</i> + 特例 1、2 等效都是 <i>P</i><sub>0</sub>/<i>P</i><sub>1</sub> + 特例 3 极大极小 <i>C<sub>M</sub>P<sub>M</sub></i>=<i>C<sub>F</sub>P<sub>F</sub></i> + N-P 恒虚警</strong>。</p></div>
+          <div class="sub-card"><h4>Q6 检测系统组成</h4><p style="margin:0;font-size:13px;">6站流水线：<strong>对象 → 传感 → 调理 → 采集 → 处理 → 记/传/显</strong>；下稳压电源、旁输入设备、上反馈（控制及功率放大 → 执行器）。</p></div>
+        </div>
+      </details>
+
+      <details class="drawer-box">
+        <summary>🧮 计算题 PPT 原题速背模板（3 道从中选）</summary>
+        <div class="drawer-body">
+          <div class="callout callout-info" style="margin-top:0;font-size:12.5px;">
+            <strong>2 条零基础保命铁律：</strong><br>
+            ① <strong>整套计算题只用到 2 个积分：</strong><span class="math"><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−<i>at</i></sup><i>dt</i>=<span class="frac"><span class="num">1</span><span class="den"><i>a</i></span></span></span> 与 <span class="math">∫<span class="frac"><span class="num"><i>du</i></span><span class="den">1+<i>u</i><sup>2</sup></span></span>=tan<sup>−1</sup><i>u</i></span>（<span class="math">[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup>=<i>π</i></span>，<span class="math">[tan<sup>−1</sup><i>u</i>]<sub>0</sub><sup>+∞</sup>=<i>π</i>/2</span>）。<br>
+            ② <strong>例 3 ↔ 例 4 ↔ 例 5 ↔ 例 6 是同一套变形：</strong>吃透例 3 的 <span class="math"><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ↔ 2<i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</span> 和例 4 的一阶 <span class="math"><i>RC</i></span> 积分，后面 3 题直接顺着抄！
+          </div>
+          <div class="sub-card"><h4>例题 1（P0 · 微弱信号 P23–24）</h4><div class="sub-kv"><span class="k">识别：</span>采样保持器、1s、−1~+1 均匀分布</div><div class="sub-kv"><span class="k">模板：</span>① PDF 高 <strong>0.5</strong>（−1~1） → ② 功率积 0.5<i>x</i><sup>2</sup> 得 <strong>1/3</strong> → ③ 画三角形（顶点 <strong>1/3</strong>，底边 <strong>−1 ~ 1s</strong>）。</div></div>
+          <div class="sub-card"><h4>例题 2（P0 · 微弱信号 P28–30）</h4><div class="sub-kv"><span class="k">识别：</span><i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>) 与 <i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</div><div class="sub-kv"><span class="k">模板：</span>① 积化和差 sin<i>α</i>sin<i>β</i>=½[cos(<i>α</i>−<i>β</i>)−cos(<i>α</i>+<i>β</i>)] → ② 整周期积分为 0 → ③ 必背 6 个答案：<strong>0、<i>A</i><sup>2</sup>/2、(<i>A</i><sup>2</sup>/2)cos(<i>ω</i><sub>0</sub><i>τ</i>)、0、0、0</strong>（注意 PPT P30 笔误把 <i>y</i> 印成 cos）。</div></div>
+          <div class="sub-card"><h4>例题 3（P0 · 微弱信号 P36）</h4><div class="sub-kv"><span class="k">识别：</span><i>R<sub>x</sub></i>(<i>τ</i>) = <i>σ</i><sup>2</sup>exp(−<i>β</i>|<i>τ</i>|)</div><div class="sub-kv"><span class="k">模板：</span>① 按 0 拆成 (−∞,0) 和 (0,+∞) 去绝对值 → ② 用 ∫<i>e</i><sup>−<i>at</i></sup>=1/<i>a</i> 合并得 <strong><i>S<sub>x</sub></i>(<i>ω</i>) = 2<i>σ</i><sup>2</sup><i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</strong> → ③ 令 <i>τ</i>=0 直接得功率 <strong><i>P<sub>x</sub></i> = <i>σ</i><sup>2</sup></strong>。</div></div>
+          <div class="sub-card"><h4>例题 4（P0 高危 · 微弱信号 P49）</h4><div class="sub-kv"><span class="k">识别：</span>白噪声 <i>N</i><sub>0</sub>/2 + 一阶 <i>RC</i> 低通</div><div class="sub-kv"><span class="k">模板：</span>① <i>H</i>(<i>ω</i>)=1/(1+<i>jωRC</i>) → ② <strong><i>S<sub>y</sub></i>(<i>ω</i>)=(<i>N</i><sub>0</sub>/2)/[1+(<i>ωRC</i>)<sup>2</sup>]</strong> → ③ 变量置换 <i>u</i>=<i>ωRC</i>，[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup>=<i>π</i>，约掉 <i>π</i> 得 <strong><i>P<sub>y</sub></i>=<i>N</i><sub>0</sub>/(4<i>RC</i>)</strong>。</div></div>
+          <div class="sub-card"><h4>例题 5（P0 高危 · 微弱信号 P50）</h4><div class="sub-kv"><span class="k">识别：</span>白噪声 <i>N</i><sub>0</sub>/2 + <i>h</i>(<i>t</i>)=<i>e</i><sup>−<i>t</i></sup></div><div class="sub-kv"><span class="k">模板：</span>① <i>H</i>(<i>jω</i>)=1/(1+<i>jω</i>)，|<i>H</i>|<sup>2</sup>=1/(1+<i>ω</i><sup>2</sup>) → ② <strong><i>S<sub>y</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/[2(1+<i>ω</i><sup>2</sup>)]</strong> → ③ 对照例 3（<i>β</i>=1）反变换得 <strong><i>R<sub>y</sub></i>(<i>τ</i>)=(<i>N</i><sub>0</sub>/4)<i>e</i><sup>−|<i>τ</i>|</sup></strong>（功率 <strong><i>N</i><sub>0</sub>/4</strong>、均值 <strong>0</strong>）。</div></div>
+          <div class="sub-card"><h4>例题 6（P0 压轴 · 微弱信号 P61–64）</h4><div class="sub-kv"><span class="k">识别：</span>例1-7 无源 / 例1-8 有源求 <i>B<sub>e</sub></i></div><div class="sub-kv"><span class="k">模板：</span>① 一阶无源 <strong><i>B<sub>e</sub></i>=<i>π</i>/(2<i>RC</i>) rad/s = 1/(4<i>RC</i>) Hz = 1.57<i>B</i><sub>0</sub></strong>；② 有源 <i>A</i><sub>0</sub>=<i>R</i><sub>2</sub>/<i>R</i><sub>1</sub> 在 <i>B<sub>e</sub></i> 里约掉，<strong><i>B<sub>e</sub></i>=<i>π</i>/(2<i>R</i><sub>2</sub><i>C</i>) rad/s = 1/(4<i>R</i><sub>2</sub><i>C</i>) Hz</strong>；③ PPT P64 原式 <strong><i>P<sub>y</sub></i>=<i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(8<i>R</i><sub>2</sub><i>C</i>)=<i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub>/2</strong>（注意核对 P60/P64 漏乘因子 2 与 P49 差异）。</div></div>
+          <div class="sub-card"><h4>补充例 7（P1 · 第三讲 P10–12）</h4><div class="sub-kv"><span class="k">模板：</span>联合高斯密度相除取对数 → 平方展开消掉 <i>R<sub>i</sub></i><sup>2</sup> → 移项得 <strong>∑<i>R<sub>i</sub></i> ≷ (<i>σ</i><sup>2</sup>/<i>m</i>)ln<i>η</i> + <i>Nm</i>/2</strong>。</div></div>
+          <div class="sub-card"><h4>补充例 8（P1 · 第三讲 P51–52）</h4><div class="sub-kv"><span class="k">模板：</span>取对数求 ∂/∂<i>A</i>=0 得 <strong><i>â<sub>ml</sub></i>=(1/<i>N</i>)∑<i>R<sub>i</sub></i></strong> → 求期望证无偏 → 再求二阶导得 C-R 界 <strong><i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i></strong>（有效、一致）。</div></div>
+          <div class="sub-card"><h4>补充例 9（P2 · 考点.docx P10）</h4><div class="sub-kv"><span class="k">模板：</span>直接背总倍数：<strong><i>A<sub>f</sub></i>=−(<i>R</i><sub>5</sub>/<i>R</i><sub>3</sub>)(1+2<i>R</i><sub>1</sub>/<i>R<sub>B</sub></i>)</strong>（第一级 1+(<i>R</i><sub>1</sub>+<i>R</i><sub>2</sub>)/<i>R<sub>B</sub></i>，第二级 <i>R</i><sub>5</sub>/<i>R</i><sub>3</sub>）。</div></div>
+        </div>
+      </details>
+    </div>
+
+    <div class="card priority-p0">
+      <div class="card-head">
+        <div class="head-body">
+          <h3 class="card-title">🎙 老师最后一次课讲话重点时间轴</h3>
+          <div class="tags"><span class="badge badge-p0">P0 最高优先级</span></div>
+        </div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-top"><span class="badge badge-time">00:02–00:25 &amp; 02:12</span></div>
+        <div><strong>名词解释（7分）</strong>：明确指出 5 个概念——<strong>信噪比、信噪改善比、灵敏度、分辨率、等效噪声带宽</strong>。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-top"><span class="badge badge-time">00:28–01:36</span></div>
+        <div><strong>简答题（6道）</strong>：明确举例 3 道核心考点——① <strong>小信号检测方法</strong>；② <strong>平方律检波器、过零检测器、全波检波器的输入输出关系</strong>；③ <strong>自相关函数的性质</strong>；其余请回看 PPT。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-top"><span class="badge badge-time">01:37–01:57</span></div>
+        <div><strong>计算题（3道）</strong>：<strong>全部直接从 PPT 里面的例题选取</strong>（尤其要重点掌握后面的例题，如噪声通过系统/功率谱/等效噪声带宽）。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-top"><span class="badge badge-time">02:34–04:05</span></div>
+        <div>考试难度不高，时间偏向中旬；特别提醒<strong>未提交平时报告 / 作业的同学务必尽快补交</strong>。</div>
+      </div>
+    </div>
+
+    <div class="card priority-p1">
+      <div class="card-head">
+        <div class="head-body">
+          <h3 class="card-title">⚖ 录音要求 vs 往年资料差异</h3>
+          <div class="tags"><span class="badge badge-p1">避免复习跑偏</span></div>
+        </div>
+      </div>
+      <div class="diff-row">
+        <div class="d-title">名词解释</div>
+        <div class="d-p0">P0 录音：<strong>7 分</strong>，指定 5 个概念</div>
+        <div class="d-old">往年：<code>考点.docx</code> 写 12 分；<code>复习要点.pdf</code> 多了“软测量”“主元回归”（降为 P2 了解）</div>
+      </div>
+      <div class="diff-row">
+        <div class="d-title">简答题</div>
+        <div class="d-p0">P0 录音：<strong>6 道</strong>，已点名 3 道</div>
+        <div class="d-old">另 3 道高频候选：功率谱与自相关关系、Bayes 准则及三特例、检测系统基本组成（列为 P1 补齐）</div>
+      </div>
+      <div class="diff-row">
+        <div class="d-title">计算题</div>
+        <div class="d-p0">P0 录音：<strong>3 道，全部出自 PPT 例题</strong></div>
+        <div class="d-old">往年：<code>考点.docx</code> 写“2道16分”且含运放计算题（降为 P2 补充防漏，第三讲例题作 P1）</div>
+      </div>
+      <div class="diff-row">
+        <div class="d-title">资料定位</div>
+        <div class="d-old">主攻 <code>微弱信号检测.pdf</code>（与 <code>高晋占课件1.ppt</code> 一致）→ 辅以 <code>第三讲_经典检测和估计理论.ppt</code> → 用 <code>考点.docx</code> / <code>复习要点.pdf</code> 核对文字。</div>
+      </div>
+    </div>
+
+    <div class="sec-banner" style="margin-top:16px;">
+      <h2>📅 分阶段复习日程</h2>
+      <span class="badge badge-src" id="homeSchedCnt">0/28</span>
+    </div>
+
+    <div class="seg-control">
+      <button class="seg-btn active" id="seg3Btn" onclick="switchSched('sched-3day', this)">⚡ 3天冲刺（推荐）</button>
+      <button class="seg-btn" id="seg5Btn" onclick="switchSched('sched-5day', this)">📅 5天稳扎稳打</button>
+    </div>
+
+    <div class="sched-panel active" id="sched-3day">
+      <div class="card">
+        <div class="day-head"><h3>Day 1 · 锁定 P0 基础分</h3><span class="badge badge-p0">约 3 小时</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s3-d1-1"><span class="task-text">背熟 <strong>5 个 P0 名词解释</strong>（SNR、SNIR、灵敏度、分辨率、等效噪声带宽），做到默写无遗漏（尤其 SNR 须说明口径）。</span></li>
+          <li><input type="checkbox" data-id="s3-d1-2"><span class="task-text">掌握简答 <strong>Q1 常规小信号检测方法</strong>（4大方法原理 + 手画调制放大/闭环反馈框图）。</span></li>
+          <li><input type="checkbox" data-id="s3-d1-3"><span class="task-text">掌握简答 <strong>Q2 三类检波器输入输出关系</strong>（公式 + 特性曲线草图 + 高斯噪声输出均值/PDF）。</span></li>
+          <li><input type="checkbox" data-id="s3-d1-4"><span class="task-text">掌握简答 <strong>Q3 自相关函数 7 条性质</strong>（重点会证偶函数与 τ=0 最大值）+ 互相关 4 条特点。</span></li>
+          <li><input type="checkbox" data-id="s3-d1-5"><span class="task-text">检查平时作业 / 报告是否已提交，未交立刻补交！</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 2 · 吃透计算题 + P1 简答</h3><span class="badge badge-p1">约 3.5 小时</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s3-d2-1"><span class="task-text">独立手算 <strong>例题 1–3</strong>：采样保持器功率与三角图形、随机相位/幅度正弦波、指数自相关求功率谱与功率。</span></li>
+          <li><input type="checkbox" data-id="s3-d2-2"><span class="task-text">独立手算 <strong>例题 4–6（高危重点）</strong>：一阶 RC 低通输出谱与功率、已知 h(t) 系统响应、例1-7/1-8 等效噪声带宽与有源低通功率（牢记勘误提醒）。</span></li>
+          <li><input type="checkbox" data-id="s3-d2-3"><span class="task-text">攻克简答 <strong>Q4 功率谱密度定义、特点与傅氏变换对</strong>。</span></li>
+          <li><input type="checkbox" data-id="s3-d2-4"><span class="task-text">攻克简答 <strong>Q5 贝叶斯（Bayes）准则及三个特例</strong>（+ N-P 准则对比）。</span></li>
+          <li><input type="checkbox" data-id="s3-d2-5"><span class="task-text">熟记简答 <strong>Q6 检测系统基本组成框图</strong>（顺序与供电/反馈支路）。</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 3 · 补充扫盲 + 全真默写</h3><span class="badge badge-p2">约 2.5 小时</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s3-d3-1"><span class="task-text">浏览 <strong>补充例题 7–9</strong>（第二章直流电平似然比检验、ML 估计与 C-R 界验证、三运放仪用放大器）。</span></li>
+          <li><input type="checkbox" data-id="s3-d3-2"><span class="task-text">开启顶部 <strong>“遮罩自测”</strong>，逐题口述/纸上默写 5 名词 + 6 简答核心得分点。</span></li>
+          <li><input type="checkbox" data-id="s3-d3-3"><span class="task-text">遮住解析重算一遍自己最不熟练的 2 道 PPT 计算例题，核对积分上下限与系数。</span></li>
+          <li><input type="checkbox" data-id="s3-d3-4"><span class="task-text">考前浏览底部 <strong>“公式”</strong> 标签页，确认无漏背点。</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sched-panel" id="sched-5day">
+      <div class="card">
+        <div class="day-head"><h3>Day 1 · 概念与常规检测方法</h3><span class="badge badge-src">PDF P1–12</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s5-d1-1"><span class="task-text">背诵 5 个 P0 名词解释并完成自测（重点区分灵敏度 vs 分辨率、-3dB 带宽 vs B<sub>e</sub>）。</span></li>
+          <li><input type="checkbox" data-id="s5-d1-2"><span class="task-text">精读简答 Q1：滤波、调制放大（ω<sub>c</sub>/ω<sub>s</sub>&gt;20）、零位法、反馈补偿法推导。</span></li>
+          <li><input type="checkbox" data-id="s5-d1-3"><span class="task-text">熟记检测系统基本组成框图（复习要点 P6）与报告补交核查。</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 2 · 随机噪声统计特征</h3><span class="badge badge-src">PDF P13–36</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s5-d2-1"><span class="task-text">吃透均值、方差、均方值与关系式及各态遍历概念；背熟 Q3 自相关 7 条性质与 2 个证明。</span></li>
+          <li><input type="checkbox" data-id="s5-d2-2"><span class="task-text">背熟 Q4 功率谱密度定义与傅氏变换对；区分独立与不相关。</span></li>
+          <li><input type="checkbox" data-id="s5-d2-3"><span class="task-text">手算例题 1（采样保持器）、例题 2（随机正弦波）、例题 3（指数自相关求谱）。</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 3 · 线性/非线性与等效带宽</h3><span class="badge badge-src">PDF P45–65</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s5-d3-1"><span class="task-text">掌握简答 Q2 三类检波器（平方律、过零、全波）公式、图形与高斯输入响应。</span></li>
+          <li><input type="checkbox" data-id="s5-d3-2"><span class="task-text">手算例题 4（一阶 RC 低通）、例题 5（h(t)=e<sup>-t</sup> 线性系统）。</span></li>
+          <li><input type="checkbox" data-id="s5-d3-3"><span class="task-text">手算例题 6（例1-7 &amp; 例1-8 等效噪声带宽与有源低通功率），注意核对系数 2 勘误。</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 4 · 经典检测与估计理论</h3><span class="badge badge-src">第三讲 P1–52</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s5-d4-1"><span class="task-text">精背简答 Q5：Bayes 准则公式、三个特例（最小总错/MAP/极大极小）与 N-P 准则。</span></li>
+          <li><input type="checkbox" data-id="s5-d4-2"><span class="task-text">演练补充例题 7（高斯白噪声直流电平似然比检验）与补充例题 8（ML 估计与 C-R 界）。</span></li>
+          <li><input type="checkbox" data-id="s5-d4-3"><span class="task-text">略读 P2 拓展内容：软测量、主元回归、白噪声/窄带噪声正交表示与三运放公式。</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="day-head"><h3>Day 5 · 全真模拟与错题复盘</h3><span class="badge badge-p0">查漏补缺</span></div>
+        <ul class="task-list">
+          <li><input type="checkbox" data-id="s5-d5-1"><span class="task-text">开启“遮罩自测”，限时 60 分钟完成模拟自测（5名词 + 6简答 + 3例题）。</span></li>
+          <li><input type="checkbox" data-id="s5-d5-2"><span class="task-text">对照公式速查卡检查易混点：rad/s 与 Hz 单位换算、双边谱 N<sub>0</sub>/2 积分系数、积化和差符号、C<sub>10</sub>/C<sub>01</sub> 下标。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAB 2: 名词解释 ==================== -->
+  <section class="tab-view" id="tab-terms">
+    <div class="sec-banner">
+      <h2>名词解释（7分 · P0 全指定）</h2>
+      <span class="badge badge-p0" id="tabCntTerms">0/5</span>
+    </div>
+    <p class="sec-sub">录音 00:02–00:25 &amp; 02:12 明确指定以下 5 个概念；已逐字核对 PPT 与复习资料原文，无任何自编补充。</p>
+
+    <div class="empty-state" id="empty-terms">当前筛选条件下没有需要显示的名词解释 🎉</div>
+
+    <!-- Term 1 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="terms">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="term-snr"></label>
+        <div class="head-body">
+          <h3 class="card-title">1. 信噪比（SNR）</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音指定</span>
+            <span class="badge badge-src">微弱信号 PDF P5</span>
+          </div>
+        </div>
+      </div>
+      <div class="recall-target">
+        <p style="margin:4px 0 6px;"><strong>微弱信号 PDF P5 原文：</strong>信噪比 SNR：有效值之比或功率之比，<strong>须说明</strong>。</p>
+        <p style="margin:4px 0 8px;"><strong>考点.docx P1 原文：</strong>信号成分 <span class="math"><i>S</i></span> 与噪声成分 <span class="math"><i>N</i></span> 之比或功率之比。</p>
+        <div class="math-block center">
+          SNR = <span class="frac"><span class="num"><i>S</i></span><span class="den"><i>N</i></span></span>
+        </div>
+        <div class="keywords">
+          <span class="kw">有效值之比或功率之比</span><span class="kw">须说明</span><span class="kw">SNR = S / N</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Term 2 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="terms">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="term-snir"></label>
+        <div class="head-body">
+          <h3 class="card-title">2. 信噪改善比（SNIR）</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音指定</span>
+            <span class="badge badge-src">微弱信号 PDF P5</span>
+          </div>
+        </div>
+      </div>
+      <div class="recall-target">
+        <p style="margin:4px 0 8px;"><strong>考点.docx P1 原文：</strong>系统输出端的信噪比 <span class="math">SNR<sub>0</sub></span> 与系统输入端的信噪比 <span class="math">SNR<sub>i</sub></span> 的比值，即：</p>
+        <div class="math-block center">
+          SNIR = <span class="frac"><span class="num">SNR<sub>o</sub></span><span class="den">SNR<sub>i</sub></span></span>
+        </div>
+        <div class="keywords">
+          <span class="kw">系统输出端 SNR<sub>o</sub></span><span class="kw">系统输入端 SNR<sub>i</sub></span><span class="kw">比值</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Term 3 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="terms">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="term-sens"></label>
+        <div class="head-body">
+          <h3 class="card-title">3. 灵敏度</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音指定</span>
+            <span class="badge badge-src">考点.docx P1 / 复习要点 P1</span>
+          </div>
+        </div>
+      </div>
+      <div class="recall-target">
+        <p class="src-note">说明：前两份 PPT 未收录文字定义，以下严格摘自工作区复习资料原文。</p>
+        <p style="margin:4px 0 6px;"><strong>考点.docx P1 原文：</strong>当被测参数发生改变时，经过一定的时间，仪器的示值达到平稳状态后，输出量变化 Δ<i>y</i> 对输入量变化 Δ<i>x</i> 的比值，即输出、输入量的量纲之比。</p>
+        <p style="margin:4px 0 6px;font-size:13.5px;color:var(--text-muted);"><strong>复习要点.pdf P1 原文：</strong>是指传感器在稳态工作的条件下，输出量变化 Δ<i>y</i> 和输入量变化 Δ<i>x</i> 的比值，即输出量、输入的量纲之比。</p>
+        <div class="keywords">
+          <span class="kw">稳态 / 平稳状态</span><span class="kw">Δy 对 Δx 的比值</span><span class="kw">输出、输入量的量纲之比</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Term 4 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="terms">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="term-res"></label>
+        <div class="head-body">
+          <h3 class="card-title">4. 分辨率（最小可测信号）</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音指定</span>
+            <span class="badge badge-src">微弱信号 PDF P5 / 考点 P1</span>
+          </div>
+        </div>
+      </div>
+      <div class="recall-target">
+        <p style="margin:4px 0 5px;"><strong>微弱信号 PDF P5 原文：</strong>检测分辨率（最小可测信号）。</p>
+        <p style="margin:4px 0 5px;"><strong>考点.docx P1 原文：</strong>检测仪器测量被测量的示值可以响应与分辨的最小输入量的变化值。</p>
+        <p style="margin:4px 0 6px;font-size:13.5px;color:var(--text-muted);"><strong>复习要点.pdf P1 原文：</strong>指传感器可感受到的被测量的最小变化的能力，即引起示值改变的最小测量值。通常以模拟信号输入为满度时的转换值的倒数来表征。</p>
+        <div class="keywords">
+          <span class="kw">最小可测信号</span><span class="kw">最小输入量变化值</span><span class="kw">满度转换值的倒数</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Term 5 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="terms">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="term-be"></label>
+        <div class="head-body">
+          <h3 class="card-title">5. 等效噪声带宽（<i>B<sub>e</sub></i>）</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音指定</span>
+            <span class="badge badge-src">微弱信号 PDF P59–60</span>
+          </div>
+        </div>
+      </div>
+      <div class="recall-target">
+        <p style="margin:4px 0 5px;"><strong>微弱信号 PDF P59 原文：</strong><strong>等效噪声带宽 <i>B<sub>e</sub></i>：</strong>在相同的输入噪声情况下，与实际线性电路输出噪声功率相等的理想矩形通带系统的带宽。</p>
+        <p style="margin:4px 0 8px;font-size:13px;color:var(--text-muted);"><strong>-3dB 带宽（PDF P59 原文）：</strong>线性电路的半功率点之间的频率间隔。（设理想矩形系统 <span class="math"><i>H</i><sub>1</sub>(<i>ω</i>)</span> 通带增益为 <span class="math"><i>A</i><sub>0</sub></span>，实际线性系统为 <span class="math"><i>H</i><sub>2</sub>(<i>ω</i>)</span>，输入白噪声 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) = <i>N</i><sub>0</sub>/2</span>）</p>
+        <div class="math-block center">
+          <i>B<sub>e</sub></i> = <span class="frac"><span class="num">1</span><span class="den">|<i>A</i><sub>0</sub>|<sup>2</sup></span></span>
+          <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span>
+          |<i>H</i><sub>2</sub>(<i>ω</i>)|<sup>2</sup> <i>dω</i> &nbsp;(rad/s)<br>
+          <i>B<sub>e</sub></i> = <span class="frac"><span class="num">1</span><span class="den">|<i>A</i><sub>0</sub>|<sup>2</sup></span></span>
+          <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span>
+          |<i>H</i><sub>2</sub>(<i>f</i>)|<sup>2</sup> <i>df</i> &nbsp;(Hz)
+        </div>
+        <p style="margin:6px 0 4px;font-size:12.5px;color:var(--text-muted);">
+          <strong>微弱信号 PDF P62 原文：</strong>一阶低通：<span class="math"><i>B<sub>e</sub></i> = <i>B</i><sub>0</sub><i>π</i>/2 = 1.57<i>B</i><sub>0</sub></span>；二阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.22<i>B</i><sub>0</sub></span>；三阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.15<i>B</i><sub>0</sub></span>；四阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.13<i>B</i><sub>0</sub></span>；五阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.11<i>B</i><sub>0</sub></span>。可见，滤波器的阶次越高，<span class="math"><i>B<sub>e</sub></i></span> 与 <span class="math"><i>B</i><sub>0</sub></span> 越接近。
+        </p>
+        <div class="keywords">
+          <span class="kw">相同输入噪声</span><span class="kw">输出噪声功率相等</span><span class="kw">理想矩形通带系统带宽</span><span class="kw">rad/s 与 Hz 区分</span>
+        </div>
+      </div>
+    </article>
+
+    <details class="drawer-box filterable" data-priority="p2">
+      <summary>P2 往年资料补充名词（低优先级 · 录音未点名）</summary>
+      <div class="drawer-body">
+        <div class="sub-card">
+          <h4>软测量技术 <span class="badge badge-src">复习要点 P1</span></h4>
+          <p style="margin:0;">又称软仪表技术，利用<strong>易测过程变量</strong>（辅助变量 / 二次变量），依据这些易测变量与难以直接测量的<strong>待测过程变量</strong>（主导变量）之间的数学关系（软测量模型），通过各种数学计算和估计方法，实现对待测过程变量的测量。</p>
+        </div>
+        <div class="sub-card">
+          <h4>主元回归思想与步骤 <span class="badge badge-src">复习要点 P1–2</span></h4>
+          <p style="margin:0 0 5px;"><strong>思想：</strong>从数据矩阵 <b>X</b> 中提取彼此正交的主元，保留包含绝大部分信息的前 <i>k</i> 个主元（累计贡献率 &gt; 85%），略去剩余主元以消除多重共线性、降阶后回归。</p>
+          <p style="margin:0;font-size:12.5px;color:var(--text-muted);"><strong>8步：</strong>(1) 标准化 X、Y → (2) 求相关阵 R → (3) 求特征值与特征向量 P → (4) 按特征值降序重排 → (5) 计算主元贡献率 → (6) 累计贡献率 &gt; 85% 定 k → (7) T = X P<sub>k</sub> → (8) β̂ = P<sub>k</sub>(T<sup>T</sup>T)<sup>-1</sup>T<sup>T</sup>Y。</p>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ==================== TAB 3: 简答题 ==================== -->
+  <section class="tab-view" id="tab-short">
+    <div class="sec-banner">
+      <h2>简答题精讲（6道）</h2>
+      <span class="badge badge-p0" id="tabCntShort">0/6</span>
+    </div>
+    <p class="sec-sub">点名必考 Q1–Q3（默认展开），补齐 Q4–Q6；宽表格已重排为手机堆叠卡片，宽框图支持左右滑动。</p>
+
+    <div class="empty-state" id="empty-short">当前筛选条件下没有需要显示的简答题 🎉</div>
+
+    <!-- Q1 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-1"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q1. 常规小信号检测方法有哪些？</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音点名</span>
+            <span class="badge badge-src">微弱信号 PDF P6–12</span>
+          </div>
+        </div>
+      </div>
+      <details class="q-collapse" open>
+        <summary>展开 / 收起解答</summary>
+        <div class="q-body recall-target">
+          <p style="margin:0 0 8px;font-size:13.5px;">常规小信号检测方法（<strong>微弱信号 PDF P6–12 原标题</strong>）：<strong>一、滤波；二、调制放大；三、零位法（Null Method）；四、反馈补偿法</strong>。</p>
+
+          <div class="sub-card">
+            <h4>一、滤波 <span class="badge badge-src">Filter → A → Filter</span></h4>
+            <ul class="steps-list">
+              <li><strong>功能：</strong>压缩频带，以提高信噪比；</li>
+              <li><strong>适用范围：</strong>信号与噪声频谱不重叠；</li>
+              <li><strong>常用滤波器：</strong>低通、带通、带阻；开关电容滤波器。</li>
+            </ul>
+          </div>
+
+          <div class="sub-card">
+            <h4>二、调制放大 <span class="badge badge-src">PPT P7–9</span></h4>
+            <p style="margin:0 0 5px;">被测低频信号：<span class="math"><i>V<sub>s</sub></i>(<i>t</i>) = cos <i>ω<sub>s</sub>t</i></span>，载波：<span class="math"><i>V<sub>c</sub></i>(<i>t</i>) = cos <i>ω<sub>c</sub>t</i></span>（要求：<strong><span class="math"><i>ω<sub>c</sub></i> / <i>ω<sub>s</sub></i> &gt; 20</span></strong>）。</p>
+            <ul class="steps-list">
+              <li><strong>(1) 调制过程：</strong><span class="math"><i>V<sub>m</sub></i>(<i>t</i>) = <i>V<sub>s</sub></i>(<i>t</i>) × <i>V<sub>c</sub></i>(<i>t</i>) = cos <i>ω<sub>s</sub>t</i> cos <i>ω<sub>c</sub>t</i> = 0.5 cos(<i>ω<sub>c</sub></i>+<i>ω<sub>s</sub></i>)<i>t</i> + 0.5 cos(<i>ω<sub>c</sub></i>−<i>ω<sub>s</sub></i>)<i>t</i></span>（含和频分量、差频分量；<span class="math"><i>V<sub>m</sub></i>(<i>t</i>)</span> 中心频率与调制载波 <span class="math"><i>ω<sub>c</sub></i></span> 相同，但幅度随被测低频信号 <span class="math"><i>V<sub>s</sub></i>(<i>t</i>)</span> 瞬时值变化）。</li>
+              <li><strong>(2) 解调过程：</strong>把放大后的调制信号再和载波信号相乘一次：<span class="math"><i>V<sub>d</sub></i>(<i>t</i>) = <i>G V<sub>m</sub></i>(<i>t</i>) × cos <i>ω<sub>c</sub>t</i> = 0.25<i>G</i>[cos(2<i>ω<sub>c</sub></i>+<i>ω<sub>s</sub></i>)<i>t</i> + cos(2<i>ω<sub>c</sub></i>−<i>ω<sub>s</sub></i>)<i>t</i> + 2cos <i>ω<sub>s</sub>t</i>]</span>。</li>
+              <li><strong>(3) 低通滤波（LPF）：</strong><span class="math"><i>V</i><sub>0</sub>(<i>t</i>) = 0.5<i>G</i> cos <i>ω<sub>s</sub>t</i> = 0.5<i>G V<sub>s</sub></i>(<i>t</i>)</span>。</li>
+            </ul>
+            <div class="svg-box wide">
+              <div class="svg-scroll">
+                <svg viewBox="0 0 680 120" xmlns="http://www.w3.org/2000/svg" width="560">
+                  <defs><marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker></defs>
+                  <text x="12" y="42" font-size="12" fill="#1e293b">被测信号</text>
+                  <text x="18" y="57" font-size="11" fill="#475569">Vs(t)</text>
+                  <line x1="68" y1="45" x2="108" y2="45" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr1)"/>
+                  <rect x="110" y="25" width="76" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="148" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">调制</text>
+                  <line x1="186" y1="45" x2="232" y2="45" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr1)"/>
+                  <text x="209" y="37" text-anchor="middle" font-size="11" fill="#475569">Vm(t)</text>
+                  <rect x="234" y="25" width="84" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="276" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">AC 放大</text>
+                  <line x1="318" y1="45" x2="362" y2="45" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr1)"/>
+                  <rect x="364" y="25" width="76" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="402" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">解调</text>
+                  <line x1="440" y1="45" x2="486" y2="45" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr1)"/>
+                  <text x="463" y="37" text-anchor="middle" font-size="11" fill="#475569">Vd(t)</text>
+                  <rect x="488" y="25" width="76" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+                  <text x="526" y="50" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">LPF</text>
+                  <line x1="564" y1="45" x2="606" y2="45" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr1)"/>
+                  <text x="612" y="42" font-size="12" fill="#1e293b">输出信号</text>
+                  <text x="616" y="57" font-size="11" fill="#475569">Vo(t)</text>
+                  <rect x="218" y="84" width="116" height="28" rx="5" fill="#fffbeb" stroke="#d97706" stroke-width="1.5"/>
+                  <text x="276" y="102" text-anchor="middle" font-size="12" font-weight="600" fill="#b45309">载波振荡器 Vc(t)</text>
+                  <path d="M218,98 L148,98 L148,67" fill="none" stroke="#d97706" stroke-width="1.6" marker-end="url(#arr1)"/>
+                  <path d="M334,98 L402,98 L402,67" fill="none" stroke="#d97706" stroke-width="1.6" marker-end="url(#arr1)"/>
+                </svg>
+              </div>
+              <div class="svg-cap">← 左右滑动查看完整框图 → 调制放大检测系统（ω<sub>c</sub>/ω<sub>s</sub> &gt; 20）</div>
+            </div>
+          </div>
+
+          <div class="sub-card">
+            <h4>三、零位法（Null Method） <span class="badge badge-src">PPT P10</span></h4>
+            <ul class="steps-list">
+              <li><strong>1. 测量原理：</strong>将被测量（附加干扰 <i>n</i><sub>1</sub>）与对比量（附加干扰 <i>n</i><sub>2</sub>）作差送至指示表，并通过反馈调节对比量。</li>
+              <li><strong>2. 零位法仪表例：</strong><strong>平衡电桥原理</strong>、<strong>电位差计原理</strong>。</li>
+            </ul>
+          </div>
+
+          <div class="sub-card">
+            <h4>四、反馈补偿法 <span class="badge badge-src">PPT P11–12</span></h4>
+            <p style="margin:0 0 4px;"><strong>1. 开环检测系统：</strong><span class="math"><i>y</i> = <i>H</i><sub>1</sub><i>H</i><sub>2</sub><i>x</i> + <i>H</i><sub>1</sub><i>H</i><sub>2</sub><i>n</i><sub>1</sub> + <i>H</i><sub>2</sub><i>n</i><sub>2</sub></span></p>
+            <p style="margin:0 0 4px;"><strong>2. 闭环检测系统：</strong></p>
+            <div class="math-block">
+              <i>y</i> = <span class="frac"><span class="num"><i>AH</i><sub>1</sub><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>x</i> + <span class="frac"><span class="num"><i>H</i><sub>1</sub><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>n</i><sub>1</sub> + <span class="frac"><span class="num"><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>n</i><sub>2</sub><br>
+              当 <i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i> ≫ 1 时：<i>y</i> = <span class="frac"><span class="num">1</span><span class="den"><i>K<sub>F</sub></i></span></span><i>x</i> + <span class="frac"><span class="num">1</span><span class="den"><i>AK<sub>F</sub></i></span></span><i>n</i><sub>1</sub> + <span class="frac"><span class="num">1</span><span class="den"><i>AH</i><sub>1</sub><i>K<sub>F</sub></i></span></span><i>n</i><sub>2</sub><br>
+              只要 <i>A</i> 足够大：<strong><i>y</i> = <span class="frac"><span class="num">1</span><span class="den"><i>K<sub>F</sub></i></span></span><i>x</i></strong>
+            </div>
+            <p style="margin:4px 0;"><strong>特点：</strong>消除变换环节噪声，改善线性。<strong>例如：</strong>力平衡式压力变送器。</p>
+            <div class="svg-box wide">
+              <div class="svg-scroll">
+                <svg viewBox="0 0 650 148" xmlns="http://www.w3.org/2000/svg" width="540">
+                  <defs><marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker></defs>
+                  <text x="16" y="54" font-size="12" fill="#1e293b">被测量 x</text>
+                  <line x1="68" y1="50" x2="108" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <circle cx="122" cy="50" r="13" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="122" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">Σ</text>
+                  <text x="103" y="42" font-size="12" fill="#059669">+</text>
+                  <text x="112" y="74" font-size="14" fill="#dc2626">−</text>
+                  <line x1="135" y1="50" x2="178" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <rect x="180" y="30" width="76" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="218" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">放大 A</text>
+                  <line x1="256" y1="50" x2="294" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <circle cx="308" cy="50" r="11" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+                  <text x="308" y="54" text-anchor="middle" font-size="13" fill="#1e3a5f">+</text>
+                  <line x1="308" y1="14" x2="308" y2="37" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr2)"/>
+                  <text x="316" y="20" font-size="12" fill="#dc2626" font-weight="700">n1</text>
+                  <line x1="319" y1="50" x2="352" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <rect x="354" y="30" width="80" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="394" y="55" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">变换1 H1</text>
+                  <line x1="434" y1="50" x2="468" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <circle cx="482" cy="50" r="11" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+                  <text x="482" y="54" text-anchor="middle" font-size="13" fill="#1e3a5f">+</text>
+                  <line x1="482" y1="14" x2="482" y2="37" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr2)"/>
+                  <text x="490" y="20" font-size="12" fill="#dc2626" font-weight="700">n2</text>
+                  <line x1="493" y1="50" x2="524" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <rect x="526" y="30" width="76" height="40" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <text x="564" y="55" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">变换2 H2</text>
+                  <line x1="602" y1="50" x2="636" y2="50" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arr2)"/>
+                  <text x="639" y="54" font-size="13" font-weight="700" fill="#1e293b">y</text>
+                  <circle cx="614" cy="50" r="3" fill="#1e3a5f"/>
+                  <line x1="614" y1="50" x2="614" y2="116" stroke="#1e3a5f" stroke-width="1.6"/>
+                  <line x1="614" y1="116" x2="412" y2="116" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#arr2)"/>
+                  <rect x="310" y="96" width="100" height="38" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+                  <text x="360" y="120" text-anchor="middle" font-size="12.5" font-weight="700" fill="#047857">反馈环节 KF</text>
+                  <path d="M310,116 L122,116 L122,65" fill="none" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#arr2)"/>
+                </svg>
+              </div>
+              <div class="svg-cap">← 左右滑动查看完整框图 → 闭环反馈补偿法系统</div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- Q2 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-2"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q2. 平方律、过零、全波检波器输入输出关系</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音点名</span>
+            <span class="badge badge-src">微弱信号 PDF P51–58</span>
+          </div>
+        </div>
+      </div>
+      <details class="q-collapse" open>
+        <summary>展开 / 收起曲线与公式</summary>
+        <div class="q-body recall-target">
+          <!-- Stacked Detector Card 1 -->
+          <div class="sub-card">
+            <h4>1. 平方律检波器 <span class="badge badge-src">y(t) = x²(t)</span></h4>
+            <div class="svg-box">
+              <svg viewBox="0 0 210 130" xmlns="http://www.w3.org/2000/svg" width="185">
+                <defs><marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker></defs>
+                <line x1="20" y1="106" x2="195" y2="106" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <line x1="105" y1="122" x2="105" y2="14" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <path d="M 38 18 Q 105 194 172 18" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+                <text x="188" y="120" font-size="11" fill="#334155">x(t)</text>
+                <text x="112" y="18" font-size="11" fill="#334155">y(t)</text>
+                <text x="93" y="119" font-size="11" fill="#334155">O</text>
+              </svg>
+              <div class="svg-cap">平方律检波器：y(t) = x²(t)</div>
+            </div>
+            <div class="sub-kv"><span class="k">PDF（零均值高斯）：</span><span class="math"><i>p<sub>y</sub></i>(<i>y</i>) = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad"><i>y</i>2<i>πσ</i><sup>2</sup></span></span></span></span> exp(−<span class="frac"><span class="num"><i>y</i></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)</span> (<i>y</i> &gt; 0)；0 (<i>y</i> ≤ 0)（<strong>不再是高斯分布</strong>）</div>
+            <div class="sub-kv"><span class="k">均值：</span><span class="math"><i>u<sub>y</sub></i> = <i>E</i>[<i>y</i>(<i>t</i>)] = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <i>R<sub>x</sub></i>(0) = <i>σ<sub>x</sub></i><sup>2</sup></span></div>
+            <div class="sub-kv"><span class="k">自相关 / 功率谱：</span><span class="math"><i>R<sub>y</sub></i>(<i>τ</i>) = <i>R<sub>x</sub></i><sup>2</sup>(0) + 2<i>R<sub>x</sub></i><sup>2</sup>(<i>τ</i>) = <i>σ<sub>x</sub></i><sup>4</sup> + 2<i>R<sub>x</sub></i><sup>2</sup>(<i>τ</i>)</span>；<span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)=<i>σ<sub>x</sub></i><sup>4</sup><i>δ</i>(<i>ω</i>)+2<i>S<sub>x</sub></i>(<i>ω</i>)*<i>S<sub>x</sub></i>(<i>ω</i>)</span></div>
+          </div>
+
+          <!-- Stacked Detector Card 2 -->
+          <div class="sub-card">
+            <h4>2. 过零检测器 <span class="badge badge-src">y(t) = ±1</span></h4>
+            <div class="svg-box">
+              <svg viewBox="0 0 210 130" xmlns="http://www.w3.org/2000/svg" width="185">
+                <line x1="20" y1="68" x2="195" y2="68" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <line x1="105" y1="122" x2="105" y2="14" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <polyline points="28,104 105,104 105,30 184,30" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+                <text x="186" y="82" font-size="11" fill="#334155">x(t)</text>
+                <text x="112" y="18" font-size="11" fill="#334155">y(t)</text>
+                <text x="92" y="34" font-size="11" font-weight="700" fill="#2563eb">1</text>
+                <text x="86" y="108" font-size="11" font-weight="700" fill="#2563eb">-1</text>
+                <text x="92" y="81" font-size="11" fill="#334155">O</text>
+              </svg>
+              <div class="svg-cap">过零检测器：y(t) = 1 (x≥0), −1 (x&lt;0)</div>
+            </div>
+            <div class="sub-kv"><span class="k">输入输出：</span><span class="math"><i>y</i>(<i>t</i>) = { 1, 若 <i>x</i>(<i>t</i>)≥0 ; −1, 若 <i>x</i>(<i>t</i>)&lt;0 }</span></div>
+            <div class="sub-kv"><span class="k">PDF：</span><span class="math"><i>p<sub>y</sub></i>(<i>y</i>) = 0.5<i>δ</i>(<i>y</i>+1) + 0.5<i>δ</i>(<i>y</i>−1)</span></div>
+            <div class="sub-kv"><span class="k">均值：</span><span class="math"><i>E</i>[<i>y</i>(<i>t</i>)] = 0</span></div>
+            <div class="sub-kv"><span class="k">自相关：</span><span class="math"><i>R<sub>y</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">2</span><span class="den"><i>π</i></span></span> sin<sup>−1</sup><i>ρ<sub>x</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">2</span><span class="den"><i>π</i></span></span> sin<sup>−1</sup><span class="frac"><span class="num"><i>R<sub>x</sub></i>(<i>τ</i>)</span><span class="den"><i>R<sub>x</sub></i>(0)</span></span></span></div>
+          </div>
+
+          <!-- Stacked Detector Card 3 -->
+          <div class="sub-card">
+            <h4>3. 全波检波器 <span class="badge badge-src">y(t) = |x(t)|</span></h4>
+            <div class="svg-box">
+              <svg viewBox="0 0 210 130" xmlns="http://www.w3.org/2000/svg" width="185">
+                <line x1="20" y1="104" x2="195" y2="104" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <line x1="105" y1="122" x2="105" y2="14" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+                <polyline points="35,34 105,104 175,34" fill="none" stroke="#059669" stroke-width="2.5"/>
+                <text x="186" y="118" font-size="11" fill="#334155">x(t)</text>
+                <text x="112" y="18" font-size="11" fill="#334155">y(t)</text>
+                <text x="72" y="98" font-size="10.5" fill="#059669">45°</text>
+                <text x="122" y="98" font-size="10.5" fill="#059669">45°</text>
+                <text x="93" y="118" font-size="11" fill="#334155">O</text>
+              </svg>
+              <div class="svg-cap">全波检波器：y(t) = |x(t)|</div>
+            </div>
+            <div class="sub-kv"><span class="k">PDF：</span><span class="math"><i>p<sub>y</sub></i>(<i>y</i>) = <span class="frac"><span class="num">2</span><span class="den"><span class="sqrt">√<span class="rad">2<i>πσ<sub>x</sub></i><sup>2</sup></span></span></span></span> exp(−<span class="frac"><span class="num"><i>y</i><sup>2</sup></span><span class="den">2<i>σ<sub>x</sub></i><sup>2</sup></span></span>)</span> (<i>y</i> ≥ 0)；0 (<i>y</i> &lt; 0)</div>
+            <div style="font-size:11.5px;color:var(--warn-text);margin:2px 0 4px;">注：PPT P58 上方指数分母漏印 <i>σ<sub>x</sub></i><sup>2</sup>，同页下方均值积分式内含 2<i>σ<sub>x</sub></i><sup>2</sup>。</div>
+            <div class="sub-kv"><span class="k">均值：</span><span class="math"><i>μ<sub>y</sub></i> = <span class="sqrt">√<span class="rad">2/<i>π</i></span></span> • <i>σ<sub>x</sub></i></span></div>
+            <div class="sub-kv"><span class="k">功率：</span><span class="math"><i>E</i>[<i>y</i><sup>2</sup>(<i>t</i>)] = <i>R<sub>y</sub></i>(0) = <i>R<sub>x</sub></i>(0) = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)]</span></div>
+            <div class="sub-kv"><span class="k">自相关：</span><span class="math"><i>R<sub>y</sub></i>(<i>τ</i>)=<span class="frac"><span class="num">2</span><span class="den"><i>π</i></span></span><i>R<sub>x</sub></i>(0)[<span class="frac"><span class="num"><i>R<sub>x</sub></i>(<i>τ</i>)</span><span class="den"><i>R<sub>x</sub></i>(0)</span></span>arcsin<span class="frac"><span class="num"><i>R<sub>x</sub></i>(<i>τ</i>)</span><span class="den"><i>R<sub>x</sub></i>(0)</span></span>+<span class="sqrt">√<span class="rad">1−<i>R<sub>x</sub></i><sup>2</sup>(<i>τ</i>)/<i>R<sub>x</sub></i><sup>2</sup>(0)</span></span>]</span></div>
+          </div>
+
+          <div class="callout callout-info" style="margin-bottom:0;">
+            <strong>PPT P51 / P57 原式（PDF 变换公式）：</strong><br>
+            <span class="math"><i>p<sub>y</sub></i>(<i>y</i>) = <span class="frac"><span class="num"><i>p<sub>x</sub></i>(<i>x</i><sub>1</sub>)</span><span class="den">|<i>dy</i>/<i>dx</i>|<sub><i>x</i>=<i>x</i><sub>1</sub></sub></span></span> + <span class="frac"><span class="num"><i>p<sub>x</sub></i>(<i>x</i><sub>2</sub>)</span><span class="den">|<i>dy</i>/<i>dx</i>|<sub><i>x</i>=<i>x</i><sub>2</sub></sub></span></span></span>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- Q3 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-3"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q3. 自相关函数定义、7 条性质及互相关特点</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 录音点名</span>
+            <span class="badge badge-src">微弱信号 PDF P20–27</span>
+          </div>
+        </div>
+      </div>
+      <div class="callout callout-info" style="margin:6px 0 8px;font-size:12.8px;">
+        <div style="margin-bottom:3px;">🎯 <strong>自相关函数背诵清单（P20–27，点名必考）：</strong></div>
+        <ul style="margin:0;padding-left:17px;line-height:1.6;">
+          <li><strong>✅ 必背核心：</strong>2 个定义式（统计平均 + 各态遍历时间平均）+ 7 条性质（<strong>「偶、顶、功、周、加、差、直」</strong>）+ 2 个证明（平移法 &amp; <span class="math">[<i>x</i>(<i>t</i>)±<i>x</i>(<i>t</i>−<i>τ</i>)]<sup>2</sup>≥0</span>）+ 山峰草图。</li>
+          <li><strong>🟡 顺带防漏：</strong>与功率谱构成傅氏变换对（<span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=∫<i>R<sub>x</sub></i>(<i>τ</i>)<i>e</i><sup>−<i>jωτ</i></sup><i>dτ</i></span>，反变换乘 <span class="math">1/(2<i>π</i>)</span>）+ 互相关 4 条特点（非偶但 <span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>)=<i>R<sub>yx</sub></i>(−<i>τ</i>)</span>、<span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>)≤√(<i>R<sub>x</sub></i>(0)<i>R<sub>y</sub></i>(0))</span>、<span class="math"><i>R<sub>xy</sub></i>(∞)=<i>μ<sub>x</sub>μ<sub>y</sub></i></span>、仅与时间差 <i>τ</i> 有关）。</li>
+          <li><strong>🧮 计算题必背 3 个自相关结论：</strong>例 1 三角形（顶点 <strong>1/3</strong>，底边 <strong>−1~1s</strong>）；例 2 <span class="math">(<i>A</i><sup>2</sup>/2)cos(<i>ω</i><sub>0</sub><i>τ</i>)</span>；例 3 &amp; 5 <span class="math"><i>σ</i><sup>2</sup><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ⟷ 2<i>σ</i><sup>2</sup><i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</span>，功率 <span class="math"><i>P<sub>x</sub></i>=<i>R<sub>x</sub></i>(0)=<i>σ</i><sup>2</sup></span>。</li>
+        </ul>
+      </div>
+      <details class="q-collapse" open>
+        <summary>展开 / 收起解答与证明</summary>
+        <div class="q-body recall-target">
+          <div class="math-block">
+            <strong>定义：</strong><i>R<sub>x</sub></i>(<i>τ</i>) = <i>E</i>[<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)]<br>
+            各态遍历平稳噪声：<i>R<sub>x</sub></i>(<i>τ</i>) = lim<sub><i>T</i>→∞</sub> <span class="frac"><span class="num">1</span><span class="den">2<i>T</i></span></span><span class="op-stack"><span class="sup"><i>T</i></span><span class="sym">∫</span><span class="sub">−<i>T</i></span></span><i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)<i>dt</i>
+          </div>
+          <ol class="steps-list" style="font-size:13.5px;">
+            <li>对实信号，自相关函数是 <i>τ</i> 的偶函数，即 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>) = <i>R<sub>x</sub></i>(−<i>τ</i>)</span>。<br><span style="color:var(--text-muted);font-size:12.5px;">证明：<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>) = <i>E</i>[<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)] = <i>E</i>[<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>+<i>τ</i>)] = <i>R<sub>x</sub></i>(−<i>τ</i>)</span>。</span></li>
+            <li><i>τ</i> = 0 时，<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)</span> 具有最大值，即 <span class="math"><i>R<sub>x</sub></i>(0) ≥ <i>R<sub>x</sub></i>(<i>τ</i>)</span>。<br><span style="color:var(--text-muted);font-size:12.5px;">证明：<span class="math">[<i>x</i>(<i>t</i>)±<i>x</i>(<i>t</i>−<i>τ</i>)]<sup>2</sup> ≥ 0</span>，<span class="math">[<i>x</i><sup>2</sup>(<i>t</i>)+<i>x</i><sup>2</sup>(<i>t</i>−<i>τ</i>)] ≥ 2<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)</span>，两边取数学期望值，得 <span class="math"><i>R<sub>x</sub></i>(0) ≥ <i>R<sub>x</sub></i>(<i>τ</i>)</span>。</span></li>
+            <li><span class="math"><i>R<sub>x</sub></i>(0)</span> 反映随机噪声的功率：<span class="math"><i>R<sub>x</sub></i>(0) = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="overline"><i>x</i><sup>2</sup></span></span>。</li>
+            <li>如果 <span class="math"><i>x</i>(<i>t</i>)</span> 包含某种周期性分量，<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)</span> 将包含同样的周期性分量。</li>
+            <li>如果 <span class="math"><i>z</i>(<i>t</i>) = <i>x</i>(<i>t</i>)+<i>y</i>(<i>t</i>)</span>（原 PPT P22 左侧误印为 <i>z</i>(<i>τ</i>)），则 <span class="math"><i>R<sub>z</sub></i>(<i>τ</i>) = <i>R<sub>x</sub></i>(<i>τ</i>)+<i>R<sub>y</sub></i>(<i>τ</i>)</span>。</li>
+            <li>对于平稳噪声，<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)</span> 仅与时间差 <i>τ</i> 有关，而与计算时间的起点无关。</li>
+            <li><span class="math"><i>R<sub>x</sub></i>(∞) = <i>μ<sub>x</sub></i><sup>2</sup></span>，为直流分量的功率。</li>
+          </ol>
+          <div class="svg-box">
+            <svg viewBox="0 0 260 140" xmlns="http://www.w3.org/2000/svg" width="240">
+              <line x1="20" y1="110" x2="245" y2="110" stroke="#475569" stroke-width="1.5" marker-end="url(#ax)"/>
+              <line x1="130" y1="126" x2="130" y2="14" stroke="#475569" stroke-width="1.5" marker-end="url(#ax)"/>
+              <line x1="25" y1="90" x2="235" y2="90" stroke="#94a3b8" stroke-dasharray="4 3" stroke-width="1.2"/>
+              <path d="M25,89 C60,88 86,82 102,56 C114,36 122,22 130,22 C138,22 146,36 158,56 C174,82 200,88 235,89" fill="none" stroke="#1e3a5f" stroke-width="2.5"/>
+              <circle cx="130" cy="22" r="3.5" fill="#dc2626"/>
+              <text x="137" y="21" font-size="11" font-weight="700" fill="#dc2626">最大值 Rx(0) = x²</text>
+              <text x="234" y="124" font-size="12" fill="#334155">τ</text>
+              <text x="115" y="124" font-size="11" fill="#334155">O</text>
+              <text x="180" y="84" font-size="10.5" fill="#64748b">Rx(∞) = μx²</text>
+            </svg>
+            <div class="svg-cap">典型自相关函数 Rx(τ) 形状</div>
+          </div>
+          <div class="callout callout-info" style="margin-bottom:0;">
+            <strong>附 · 互相关函数 <span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>)=<i>E</i>[<i>x</i>(<i>t</i>−<i>τ</i>)<i>y</i>(<i>t</i>)]</span> 特点（PPT P26–27）：</strong><br>
+            1）不再是偶函数，<span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>) ≠ <i>R<sub>xy</sub></i>(−<i>τ</i>)</span>，但 <span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>) = <i>R<sub>yx</sub></i>(−<i>τ</i>)</span>；<br>
+            2）<span class="math"><i>R<sub>xy</sub></i>(<i>τ</i>) ≤ <span class="sqrt">√<span class="rad"><i>R<sub>x</sub></i>(0)<i>R<sub>y</sub></i>(0)</span></span></span>；<br>
+            3）<span class="math"><i>R<sub>xy</sub></i>(∞) = <i>μ<sub>x</sub>μ<sub>y</sub></i></span>；<br>
+            4）平稳时仅与时间差 <i>τ</i> 有关，与计算起点无关。<br>
+            <strong>互协方差函数：</strong><span class="math"><i>C<sub>xy</sub></i>(<i>τ</i>) = <i>E</i>{[<i>x</i>(<i>t</i>−<i>τ</i>)−<i>μ<sub>x</sub></i>][<i>y</i>(<i>t</i>)−<i>μ<sub>y</sub></i>]} = <i>R<sub>xy</sub></i>(<i>τ</i>) − <i>μ<sub>x</sub>μ<sub>y</sub></i></span>。<br>
+            <strong>PPT 原文结论：</strong>相互独立的两路随机噪声一定互不相关，但互不相关的两路随机噪声不一定相互独立。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- Q4 -->
+    <article class="card priority-p1 filterable" data-priority="p1" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-4"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q4. 功率谱密度函数定义、特点与自相关关系</h3>
+          <div class="tags">
+            <span class="badge badge-p1">P1 高概率补齐</span>
+            <span class="badge badge-src">微弱信号 PDF P33–34</span>
+          </div>
+        </div>
+      </div>
+      <details class="q-collapse">
+        <summary>展开 / 收起解答</summary>
+        <div class="q-body recall-target">
+          <p style="margin:0 0 6px;font-size:13.5px;"><strong>定义：</strong>令 <i>x</i>(<i>t</i>) 在 <i>ω</i> 与 <i>ω</i>+Δ<i>ω</i> 之间的功率为 Δ<i>P<sub>x</sub></i>，反映噪声功率在不同频率点上的分布：</p>
+          <div class="math-block center">
+            <i>S<sub>x</sub></i>(<i>ω</i>) = lim<sub>Δ<i>ω</i>→0</sub> <span class="frac"><span class="num">Δ<i>P<sub>x</sub></i></span><span class="den">Δ<i>ω</i></span></span>
+          </div>
+          <p style="margin:6px 0 4px;font-size:13.5px;"><strong>（1）<i>R<sub>x</sub></i>(<i>τ</i>) 和 <i>S<sub>x</sub></i>(<i>ω</i>) 构成一对傅氏变换对：</strong></p>
+          <div class="math-block">
+            <i>S<sub>x</sub></i>(<i>ω</i>) = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>R<sub>x</sub></i>(<i>τ</i>)<i>e</i><sup>−<i>jωτ</i></sup><i>dτ</i> = 2<span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>R<sub>x</sub></i>(<i>τ</i>)cos(<i>ωτ</i>)<i>dτ</i><br>
+            <i>R<sub>x</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>S<sub>x</sub></i>(<i>ω</i>)<i>e</i><sup><i>jωτ</i></sup><i>dω</i> = <span class="frac"><span class="num">1</span><span class="den"><i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>S<sub>x</sub></i>(<i>ω</i>)cos(<i>ωτ</i>)<i>dω</i>
+          </div>
+          <p style="margin:5px 0;font-size:13.5px;"><strong>（2）实偶非负性：</strong><span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) = <i>S<sub>x</sub></i>(−<i>ω</i>)</span> 且 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) ≥ 0</span>。</p>
+          <p style="margin:5px 0;font-size:13.5px;"><strong>（3）面积即总功率：</strong><span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>−∞</sub><sup>∞</sup><i>S<sub>x</sub></i>(<i>ω</i>)<i>dω</i> = <i>R<sub>x</sub></i>(0) = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="overline"><i>x</i><sup>2</sup></span> = <i>P<sub>x</sub></i></span>。</p>
+          <div class="svg-box">
+            <svg viewBox="0 0 260 140" xmlns="http://www.w3.org/2000/svg" width="240">
+              <defs>
+                <pattern id="hatch" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+                  <line x1="0" y1="0" x2="0" y2="6" stroke="#93c5fd" stroke-width="2"/>
+                </pattern>
+              </defs>
+              <path d="M35,108 C68,108 88,88 104,54 C115,30 123,24 130,24 C137,24 145,30 156,54 C172,88 192,108 225,108 Z" fill="url(#hatch)" stroke="#1e3a5f" stroke-width="2.2"/>
+              <line x1="20" y1="108" x2="245" y2="108" stroke="#475569" stroke-width="1.5" marker-end="url(#ax)"/>
+              <line x1="130" y1="126" x2="130" y2="12" stroke="#475569" stroke-width="1.5" marker-end="url(#ax)"/>
+              <text x="137" y="21" font-size="11.5" font-weight="700" fill="#1e3a5f">Sx(ω)</text>
+              <text x="234" y="124" font-size="12" fill="#334155">ω</text>
+              <text x="115" y="124" font-size="11" fill="#334155">O</text>
+              <text x="130" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">面积/(2π) = Px</text>
+            </svg>
+            <div class="svg-cap">功率谱密度 Sx(ω) 实偶非负</div>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- Q5 -->
+    <article class="card priority-p1 filterable" data-priority="p1" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-5"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q5. 贝叶斯（Bayes）准则及三个特例</h3>
+          <div class="tags">
+            <span class="badge badge-p1">P1 高概率补齐</span>
+            <span class="badge badge-src">第三讲 PPT P6–17, P28</span>
+          </div>
+        </div>
+      </div>
+      <details class="q-collapse">
+        <summary>展开 / 收起准则卡片</summary>
+        <div class="q-body recall-target">
+          <p style="margin:0 0 6px;font-size:13.5px;"><strong>Bayes 准则（最小风险准则）：</strong>已知先验概率 <span class="math"><i>P</i><sub>0</sub>, <i>P</i><sub>1</sub></span> 和代价因子 <span class="math"><i>C<sub>ij</sub></i></span>，使平均代价最小：</p>
+          <div class="math-block">
+            <i>ℜ</i> = <i>C</i><sub>00</sub><i>P</i><sub>0</sub><i>P</i>(<i>D</i><sub>0</sub>|<i>H</i><sub>0</sub>)+<i>C</i><sub>10</sub><i>P</i><sub>0</sub><i>P</i>(<i>D</i><sub>1</sub>|<i>H</i><sub>0</sub>)+<i>C</i><sub>11</sub><i>P</i><sub>1</sub><i>P</i>(<i>D</i><sub>1</sub>|<i>H</i><sub>1</sub>)+<i>C</i><sub>01</sub><i>P</i><sub>1</sub><i>P</i>(<i>D</i><sub>0</sub>|<i>H</i><sub>1</sub>) → min<br>
+            <i>Λ</i>(<b>R</b>) = <span class="frac"><span class="num"><i>p</i>(<b>R</b>|<i>H</i><sub>1</sub>)</span><span class="den"><i>p</i>(<b>R</b>|<i>H</i><sub>0</sub>)</span></span>
+            <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span>
+            <i>η</i> ≜ <span class="frac"><span class="num"><i>P</i><sub>0</sub>(<i>C</i><sub>10</sub>−<i>C</i><sub>00</sub>)</span><span class="den"><i>P</i><sub>1</sub>(<i>C</i><sub>01</sub>−<i>C</i><sub>11</sub>)</span></span>
+          </div>
+
+          <div class="sub-card">
+            <h4>特例 1：最小总错误概率准则</h4>
+            <div class="sub-kv"><span class="k">代价设定：</span><span class="math"><i>C</i><sub>01</sub>=<i>C</i><sub>10</sub>=1, <i>C</i><sub>00</sub>=<i>C</i><sub>11</sub>=0</span></div>
+            <div class="sub-kv"><span class="k">目标 / 门限：</span><span class="math"><span class="overline"><i>c</i></span> = <i>P</i><sub>0</sub><i>P<sub>F</sub></i> + <i>P</i><sub>1</sub><i>P<sub>M</sub></i> ↓ min</span>；<span class="math"><i>η</i> = <i>P</i><sub>0</sub> / <i>P</i><sub>1</sub></span></div>
+          </div>
+          <div class="sub-card">
+            <h4>特例 2：最大后验概率准则（MAP）</h4>
+            <div class="sub-kv"><span class="k">判决式：</span><span class="math"><i>P</i>(<i>H</i><sub>1</sub>|<b>R</b>) <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> <i>P</i>(<i>H</i><sub>0</sub>|<b>R</b>)</span>；<span class="math"><i>η</i> = <i>P</i><sub>0</sub> / <i>P</i><sub>1</sub></span></div>
+            <div class="sub-kv"><span class="k">说明：</span>与最小总错误概率准则<strong>完全等效</strong>。</div>
+          </div>
+          <div class="sub-card">
+            <h4>特例 3：极大极小检验（Minimax）</h4>
+            <div class="sub-kv"><span class="k">条件：</span><strong>先验概率未知或不精确</strong>，只用代价。</div>
+            <div class="sub-kv"><span class="k">方程：</span><span class="math">(<i>C</i><sub>11</sub>−<i>C</i><sub>00</sub>)+(<i>C</i><sub>01</sub>−<i>C</i><sub>11</sub>)<i>P<sub>M</sub></i>−(<i>C</i><sub>10</sub>−<i>C</i><sub>00</sub>)<i>P<sub>F</sub></i> = 0</span>；简化：<span class="math"><i>C<sub>M</sub>P<sub>M</sub></i> = <i>C<sub>F</sub>P<sub>F</sub></i></span></div>
+          </div>
+          <div class="sub-card">
+            <h4>补充：Neyman-Pearson 准则</h4>
+            <div class="sub-kv"><span class="k">条件：</span><strong>先验、代价均未知</strong></div>
+            <div class="sub-kv"><span class="k">目标 / 门限：</span>恒虚警 <span class="math"><i>P<sub>F</sub></i> ≤ <i>α</i>′</span> 下使 <span class="math"><i>P<sub>D</sub></i> ↑ max</span>；<span class="math"><i>η</i> = <i>λ</i></span>（由 <span class="math">∫<sub><i>λ</i></sub><sup>∞</sup><i>p</i>(<i>Λ</i>|<i>H</i><sub>0</sub>)<i>dΛ</i>=<i>α</i>′</span> 确定）</div>
+          </div>
+
+          <div class="callout callout-warn" style="margin-bottom:0;font-size:12px;">
+            <strong>原 PPT 笔误提示：</strong>《第三讲_经典检测和估计理论.ppt》P16 将 <span class="math"><i>C</i><sub>10</sub>=<i>C<sub>F</sub></i></span> 误印为 <span class="math"><i>C</i><sub>01</sub>=<i>C<sub>F</sub></i></span>。虚警代价是 <span class="math"><i>C</i><sub>10</sub>=<i>C<sub>F</sub></i></span>，漏警代价是 <span class="math"><i>C</i><sub>01</sub>=<i>C<sub>M</sub></i></span>。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- Q6 -->
+    <article class="card priority-p1 filterable" data-priority="p1" data-cat="short">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="sq-6"></label>
+        <div class="head-body">
+          <h3 class="card-title">Q6. 现代检测系统的基本组成</h3>
+          <div class="tags">
+            <span class="badge badge-p1">P1 高概率补齐</span>
+            <span class="badge badge-src">复习要点 PDF P6</span>
+          </div>
+        </div>
+      </div>
+      <details class="q-collapse">
+        <summary>展开 / 收起系统框图</summary>
+        <div class="q-body recall-target">
+          <p class="src-note">说明：前两份课件 PPT 未包含该框图，以下内容严格摘自《现代检测理论与技术复习要点.pdf》P6。</p>
+          <p style="margin:0 0 8px;font-size:13.5px;"><strong>主链路：</strong>被测对象 → 传感器 → 信号调理电路 → 数据采集 → 信号处理 → 信号记录 / 信号传输 / 信号显示（配合稳压电源、输入设备及控制及功率放大 → 执行器）。</p>
+          <div class="svg-box wide">
+            <div class="svg-scroll">
+              <svg viewBox="0 0 760 212" xmlns="http://www.w3.org/2000/svg" width="600">
+                <defs>
+                  <marker id="arrB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker>
+                  <marker id="arrD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#64748b"/></marker>
+                </defs>
+                <rect x="38" y="16" width="96" height="34" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="4 2"/>
+                <text x="86" y="37" text-anchor="middle" font-size="12" font-weight="600" fill="#9a3412">执行器</text>
+                <rect x="200" y="16" width="132" height="34" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="4 2"/>
+                <text x="266" y="37" text-anchor="middle" font-size="12" font-weight="600" fill="#9a3412">控制及功率放大</text>
+                <line x1="200" y1="33" x2="136" y2="33" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 2" marker-end="url(#arrD)"/>
+                <line x1="86" y1="50" x2="86" y2="86" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 2" marker-end="url(#arrD)"/>
+                <path d="M558,88 L558,33 L334,33" fill="none" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4 2" marker-end="url(#arrD)"/>
+                <rect x="38" y="88" width="96" height="38" rx="6" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="1.6"/>
+                <text x="86" y="111" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">被测对象</text>
+                <line x1="134" y1="107" x2="156" y2="107" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrB)"/>
+                <rect x="158" y="88" width="84" height="38" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                <text x="200" y="111" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">传感器</text>
+                <line x1="242" y1="107" x2="264" y2="107" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrB)"/>
+                <rect x="266" y="88" width="110" height="38" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                <text x="321" y="111" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">信号调理电路</text>
+                <line x1="376" y1="107" x2="398" y2="107" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrB)"/>
+                <rect x="400" y="88" width="88" height="38" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                <text x="444" y="111" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">数据采集</text>
+                <line x1="488" y1="107" x2="510" y2="107" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#arrB)"/>
+                <rect x="512" y="88" width="92" height="38" rx="6" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+                <text x="558" y="111" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">信号处理</text>
+                <rect x="646" y="42" width="90" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+                <text x="691" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">信号记录</text>
+                <rect x="646" y="91" width="90" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+                <text x="691" y="111" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">信号传输</text>
+                <rect x="646" y="140" width="90" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+                <text x="691" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">信号显示</text>
+                <line x1="604" y1="107" x2="644" y2="107" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#arrB)"/>
+                <path d="M622,107 L622,58 L644,58" fill="none" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#arrB)"/>
+                <path d="M622,107 L622,156 L644,156" fill="none" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#arrB)"/>
+                <rect x="512" y="146" width="92" height="30" rx="5" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+                <text x="558" y="165" text-anchor="middle" font-size="11.5" font-weight="600" fill="#5b21b6">输入设备</text>
+                <line x1="558" y1="146" x2="558" y2="128" stroke="#7c3aed" stroke-width="1.4" marker-end="url(#arrB)"/>
+                <rect x="276" y="168" width="128" height="32" rx="6" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
+                <text x="340" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">稳压电源</text>
+                <path d="M276,184 L200,184 L200,128" fill="none" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arrB)"/>
+                <line x1="321" y1="168" x2="321" y2="128" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arrB)"/>
+                <path d="M404,184 L444,184 L444,128" fill="none" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arrB)"/>
+                <path d="M404,188 L691,188 L691,174" fill="none" stroke="#b91c1c" stroke-width="1.3" marker-end="url(#arrB)"/>
+              </svg>
+            </div>
+            <div class="svg-cap">← 左右滑动查看完整框图 → 现代检测系统基本组成</div>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <details class="drawer-box filterable" data-priority="p2">
+      <summary>P2 拓展保险 · 随机噪声特性 &amp; 经典估计准则</summary>
+      <div class="drawer-body">
+        <div class="sub-card">
+          <h4>常见随机噪声 <span class="badge badge-src">PDF P38–44</span></h4>
+          <ul class="steps-list" style="font-size:13px;">
+            <li><strong>白噪声：</strong><span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>，<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=(<i>N</i><sub>0</sub>/2)<i>δ</i>(<i>τ</i>)</span>。</li>
+            <li><strong>限带白噪声（带宽 B）：</strong><span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<i>N</i><sub>0</sub><i>B</i> sin(2<i>πBτ</i>)/(2<i>πBτ</i>)</span>。</li>
+            <li><strong>窄带噪声正交表示：</strong><span class="math"><i>x</i>(<i>t</i>)=<i>A</i>(<i>t</i>)cos[<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>(<i>t</i>)]=<i>x<sub>c</sub></i>(<i>t</i>)cos<i>ω</i><sub>0</sub><i>t</i>−<i>x<sub>s</sub></i>(<i>t</i>)sin<i>ω</i><sub>0</sub><i>t</i></span>；慢变平稳、零均值、互不相关、高斯保持、<i>R<sub>xc</sub></i>(<i>τ</i>)=<i>R<sub>xs</sub></i>(<i>τ</i>)、功率方差相等，<span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<i>R<sub>xc</sub></i>(<i>τ</i>)cos(<i>ω</i><sub>0</sub><i>τ</i>)</span>。</li>
+          </ul>
+        </div>
+        <div class="sub-card">
+          <h4>经典估计准则与 C-R 界 <span class="badge badge-src">第三讲 P36–52, P72–75</span></h4>
+          <ul class="steps-list" style="font-size:13px;">
+            <li><strong>平方代价（MMSE）：</strong>条件均值 <span class="math"><i>â<sub>ms</sub></i>(<b>R</b>)=∫<i>A p<sub>a|r</sub></i>(<i>A</i>|<b>R</b>)<i>dA</i></span>。</li>
+            <li><strong>绝对代价：</strong>后验概率中位数。</li>
+            <li><strong>均匀代价（MAP）：</strong><span class="math">∂ln <i>p<sub>a|r</sub></i>(<i>A</i>|<b>R</b>)/∂<i>A</i> = 0</span>。</li>
+            <li><strong>非随机参数 ML：</strong><span class="math">∂ln <i>p<sub>r|a</sub></i>(<b>R</b>|<i>A</i>)/∂<i>A</i> = 0</span>。</li>
+            <li><strong>估计质量 4 指标：</strong>无偏性、一致性、充分性、有效性（达 C-R 界）。</li>
+          </ul>
+        </div>
+      </div>
+    </details>
+  </section>
+
+  <!-- ==================== TAB 4: 计算题 ==================== -->
+  <section class="tab-view" id="tab-calc">
+    <div class="sec-banner">
+      <h2>计算题 PPT 原题库</h2>
+      <button class="action-btn" onclick="toggleAllSolutions()">展开/收起全部解析</button>
+    </div>
+    <p class="sec-sub">录音 01:37–01:57：3 道计算题全部直接选自 PPT 例题！建议先在草稿纸手算，再点开解析核对。</p>
+
+    <div class="empty-state" id="empty-calc">当前筛选条件下没有需要显示的计算题 🎉</div>
+
+    <!-- CALC 1 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-1"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 1 · 采样保持器输出的功率与自相关图形</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题</span>
+            <span class="badge badge-src">微弱信号 PDF P23–24</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">采样保持器对零均值连续随机电压波形不断采样保持，保持间隔 <strong>1s</strong>。采样不相关，采样值在 <strong>−1 ~ +1</strong> 均匀分布，<i>t</i>=0 后第一次采样时刻 <i>t</i><sub>1</sub> 在 0 ~ 1s 均匀分布。求 <i>x</i>(<i>t</i>) 的<strong>功率</strong>和<strong>自相关函数图形</strong>。</p>
+      <details class="sol-box">
+        <summary>查看解答与图形</summary>
+        <div class="sol-body">
+          <p style="margin:0 0 6px;font-size:13.5px;"><strong>1. 采样保持器输出波形的概率密度函数：</strong>在 [−1, 1] 上均匀分布，<i>p</i>(<i>x</i>) = 0.5（−1 ≤ <i>x</i> ≤ 1），其余为 0。</p>
+          <div class="math-block">
+            <strong>2. <i>X</i>(<i>t</i>) 输出的功率：</strong><br>
+            <i>P<sub>x</sub></i> = <span class="overline"><i>x</i><sup>2</sup></span> = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>x</i><sup>2</sup>(<i>t</i>)<i>p</i>(<i>x</i>)<i>dx</i> = <span class="op-stack"><span class="sup">1</span><span class="sym">∫</span><span class="sub">−1</span></span>0.5<i>x</i><sup>2</sup>(<i>t</i>)<i>dx</i> = <strong><span class="frac"><span class="num">1</span><span class="den">3</span></span></strong>
+          </div>
+          <p style="margin:5px 0;font-size:13px;"><strong>3. 采样保持器输出波形的自相关函数：</strong>三角形图形（顶点 1/3，底边 −1 ~ 1s）。<span style="color:var(--text-muted);">（注：PPT P24 原稿直接给出三角形图形；几何表达式为 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<span class="frac"><span class="num">1</span><span class="den">3</span></span>(1−|<i>τ</i>|)</span>，|<i>τ</i>|≤1，供核对。）</span></p>
+          <div class="svg-box">
+            <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="200">
+              <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <rect x="60" y="38" width="100" height="52" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2"/>
+              <text x="55" y="104" font-size="11" fill="#334155">−1</text>
+              <text x="106" y="104" font-size="11" fill="#334155">0</text>
+              <text x="156" y="104" font-size="11" fill="#334155">1</text>
+              <text x="86" y="34" font-size="11" font-weight="700" fill="#1e3a5f">0.5</text>
+              <text x="116" y="18" font-size="11" fill="#334155">p(x)</text>
+              <text x="196" y="104" font-size="11" fill="#334155">x</text>
+            </svg>
+            <div class="svg-cap">均匀分布 PDF：p(x)</div>
+          </div>
+          <div class="svg-box">
+            <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="200">
+              <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <polygon points="56,90 110,30 164,90" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+              <text x="50" y="104" font-size="11" fill="#334155">−1</text>
+              <text x="106" y="104" font-size="11" fill="#334155">0</text>
+              <text x="160" y="104" font-size="11" fill="#334155">1</text>
+              <text x="86" y="32" font-size="11" font-weight="700" fill="#047857">1/3</text>
+              <text x="116" y="18" font-size="11" fill="#334155">Rx(τ)</text>
+              <text x="184" y="104" font-size="11" fill="#334155">τ/s</text>
+            </svg>
+            <div class="svg-cap">自相关函数图形：三角函数（顶点 1/3）</div>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 2 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-2"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 2 · 随机相位与随机幅度正弦波统计特征</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题</span>
+            <span class="badge badge-src">微弱信号 PDF P28–30</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;"><span class="math"><i>x</i>(<i>t</i>)=<i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)</span>（<i>φ</i>~<i>U</i>(0,2<i>π</i>)），<span class="math"><i>y</i>(<i>t</i>)=<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</span>（<i>B</i> 与 <i>φ</i> 独立，<span class="math"><i>p</i>(<i>B</i>)=<span class="frac"><span class="num">1</span><span class="den">√(2<i>π</i>)</span></span>exp(−<i>B</i><sup>2</sup>/2)</span>）。求 <span class="math"><i>μ<sub>x</sub></i>、<i>σ<sub>x</sub></i><sup>2</sup>、<i>R<sub>x</sub></i>(<i>τ</i>)、<i>μ<sub>y</sub></i>、<i>R<sub>xy</sub></i>(<i>τ</i>)、<i>C<sub>xy</sub></i>(<i>τ</i>)</span>。</p>
+      <details class="sol-box">
+        <summary>查看分步推导</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            <strong>(1)</strong> <i>μ<sub>x</sub></i> = <span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span><i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)·<span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><i>dφ</i> = <strong>0</strong><br>
+            <strong>(2)</strong> <i>σ<sub>x</sub></i><sup>2</sup> = <i>E</i>[<i>A</i><sup>2</sup>sin<sup>2</sup>(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)] = <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[1−cos(2<i>ω</i><sub>0</sub><i>t</i>+2<i>φ</i>)] = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span></strong><br>
+            <strong>(3)</strong> <i>R<sub>x</sub></i>(<i>τ</i>) = <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[cos(<i>ω</i><sub>0</sub><i>τ</i>)−cos(<i>ω</i><sub>0</sub>(2<i>t</i>−<i>τ</i>)+2<i>φ</i>)] = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span>cos(<i>ω</i><sub>0</sub><i>τ</i>)</strong><br>
+            <strong>(4)</strong> <i>μ<sub>y</sub></i> = <i>E</i>[<i>B</i>]·<i>E</i>[sin(<i>ω</i><sub>0</sub><i>t</i>)] = <strong>0</strong><br>
+            <strong>(5)</strong> <i>R<sub>xy</sub></i>(<i>τ</i>) = <i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong>；<i>C<sub>xy</sub></i>(<i>τ</i>) = <i>R<sub>xy</sub></i>(<i>τ</i>)−<i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong>
+          </div>
+          <div class="callout callout-warn" style="margin-bottom:0;font-size:12px;">
+            <strong>易错 &amp; 勘误：</strong>积化和差 <span class="math">sin<i>α</i>sin<i>β</i>=<span class="frac"><span class="num">1</span><span class="den">2</span></span>[cos(<i>α</i>−<i>β</i>)−cos(<i>α</i>+<i>β</i>)]</span>。原 PPT P30 计算 (4) 时将 <span class="math"><i>y</i>(<i>t</i>)=<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</span> 笔误写为 <span class="math"><i>B</i>cos(<i>ω</i><sub>0</sub><i>t</i>)</span>，不影响结果 <i>μ<sub>y</sub></i>=0。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 3 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-3"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 3 · 指数自相关函数求功率谱密度与功率</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题</span>
+            <span class="badge badge-src">微弱信号 PDF P36</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">已知随机噪声 <i>x</i>(<i>t</i>) 的自相关函数 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<i>σ</i><sup>2</sup>exp(−<i>β</i>|<i>τ</i>|)</span>（<i>β</i> &gt; 0），求功率谱密度函数 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)</span> 和功率 <span class="math"><i>P<sub>x</sub></i></span>。</p>
+      <details class="sol-box">
+        <summary>查看解答与图形</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            <strong>1. 功率谱密度：</strong><br>
+            <i>S<sub>x</sub></i>(<i>ω</i>) = <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">0</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>e</i><sup>(<i>β</i>−<i>jω</i>)<i>τ</i></sup><i>dτ</i> + <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−(<i>β</i>+<i>jω</i>)<i>τ</i></sup><i>dτ</i> = <strong><span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span></strong><br>
+            <strong>2. 噪声功率：</strong><br>
+            · 积分法：<i>P<sub>x</sub></i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span><i>dω</i> = <strong><i>σ</i><sup>2</sup></strong><br>
+            · 捷径法：<i>P<sub>x</sub></i> = <i>R<sub>x</sub></i>(0) = <strong><i>σ</i><sup>2</sup></strong>
+          </div>
+          <div class="svg-box">
+            <svg viewBox="0 0 220 105" xmlns="http://www.w3.org/2000/svg" width="195">
+              <line x1="20" y1="84" x2="205" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <line x1="110" y1="98" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <path d="M26,82 C65,80 92,68 110,22 C128,68 155,80 194,82" fill="none" stroke="#1e3a5f" stroke-width="2.2"/>
+              <text x="116" y="25" font-size="11" font-weight="700" fill="#1e3a5f">σ²</text>
+              <text x="195" y="98" font-size="11" fill="#334155">τ</text>
+            </svg>
+            <div class="svg-cap">双边指数 Rx(τ) = σ²e<sup>−β|τ|</sup></div>
+          </div>
+          <div class="svg-box">
+            <svg viewBox="0 0 220 105" xmlns="http://www.w3.org/2000/svg" width="195">
+              <line x1="20" y1="84" x2="205" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <line x1="110" y1="98" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
+              <path d="M26,80 C68,77 88,60 98,36 C104,22 107,20 110,20 C113,20 116,22 122,36 C132,60 152,77 194,80" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+              <text x="116" y="22" font-size="11" font-weight="700" fill="#2563eb">2σ²/β</text>
+              <text x="195" y="98" font-size="11" fill="#334155">ω</text>
+            </svg>
+            <div class="svg-cap">功率谱密度 Sx(ω) = 2σ²β/(ω²+β²)</div>
+          </div>
+          <div class="callout callout-tip" style="margin-bottom:0;font-size:12px;">
+            <strong>PPT P36 结论提示：</strong>傅氏变换对 <span class="math"><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ⟷ <span class="frac"><span class="num">2<i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span></span>（例题 5 直接对应）。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 4 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-4"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 4 · 白噪声通过一阶 RC 无源低通滤波器</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题 · 高危</span>
+            <span class="badge badge-src">微弱信号 PDF P49</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">白噪声 <i>x</i>(<i>t</i>) 输入一阶 <i>RC</i> 低通滤波器，<span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>，求输出 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>总功率 <span class="math"><i>P<sub>y</sub></i></span></strong>。</p>
+      <details class="sol-box">
+        <summary>查看电路图与求解</summary>
+        <div class="sol-body">
+          <div class="svg-box">
+            <svg viewBox="0 0 260 112" xmlns="http://www.w3.org/2000/svg" width="230">
+              <circle cx="24" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+              <text x="10" y="24" font-size="12" font-weight="700" fill="#1e3a5f">x(t)</text>
+              <line x1="27" y1="36" x2="72" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+              <rect x="72" y="26" width="52" height="20" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
+              <text x="98" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">R</text>
+              <line x1="124" y1="36" x2="220" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+              <circle cx="170" cy="36" r="3" fill="#1e3a5f"/>
+              <circle cx="223" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+              <text x="210" y="24" font-size="12" font-weight="700" fill="#1e3a5f">y(t)</text>
+              <line x1="170" y1="36" x2="170" y2="62" stroke="#1e3a5f" stroke-width="1.8"/>
+              <line x1="154" y1="62" x2="186" y2="62" stroke="#1e3a5f" stroke-width="2.2"/>
+              <line x1="154" y1="71" x2="186" y2="71" stroke="#1e3a5f" stroke-width="2.2"/>
+              <text x="195" y="71" font-size="12" font-weight="700" fill="#1e3a5f">C</text>
+              <line x1="170" y1="71" x2="170" y2="92" stroke="#1e3a5f" stroke-width="1.8"/>
+              <line x1="156" y1="92" x2="184" y2="92" stroke="#1e3a5f" stroke-width="2.2"/>
+              <line x1="161" y1="98" x2="179" y2="98" stroke="#1e3a5f" stroke-width="1.8"/>
+              <line x1="166" y1="104" x2="174" y2="104" stroke="#1e3a5f" stroke-width="1.4"/>
+            </svg>
+            <div class="svg-cap">一阶 RC 无源低通滤波电路</div>
+          </div>
+          <div class="math-block">
+            <strong>1.</strong> <i>H</i>(<i>ω</i>) = <span class="frac"><span class="num">1</span><span class="den">1+<i>jωRC</i></span></span>，|<i>H</i>(<i>ω</i>)| = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">1+(<i>ωRC</i>)<sup>2</sup></span></span></span></span><br>
+            <strong>2.</strong> <i>S<sub>y</sub></i>(<i>ω</i>) = |<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>) = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1+(<i>ωRC</i>)<sup>2</sup></span></span></strong><br>
+            <strong>3.</strong> 做变量置换 <i>u</i> = <i>ωRC</i>，则 <i>du</i> = <i>RC dω</i>，得：<br>
+            <i>P<sub>y</sub></i> = <i>R<sub>y</sub></i>(0) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num"><i>du</i></span><span class="den">1+<i>u</i><sup>2</sup></span></span> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span>[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>RC</i></span></span></strong>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 5 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-5"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 5 · 白噪声通过 h(t)=e<sup>−t</sup> 线性系统</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题 · 高危</span>
+            <span class="badge badge-src">微弱信号 PDF P50</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">零均值高斯白噪声 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>，系统 <span class="math"><i>h</i>(<i>t</i>)={<i>e</i><sup>−<i>t</i></sup>, <i>t</i>≥0 ; 0, <i>t</i>&lt;0}</span>。求输出 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>自相关函数 <span class="math"><i>R<sub>y</sub></i>(<i>τ</i>)</span></strong>。<span style="font-size:12px;color:var(--text-muted);">（PPT P50 解答同时给出了功率与均值）</span></p>
+      <details class="sol-box">
+        <summary>查看求解步骤</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            <strong>1.</strong> <i>H</i>(<i>jω</i>) = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−<i>t</i></sup><i>e</i><sup>−<i>jωt</i></sup><i>dt</i> = <span class="frac"><span class="num">1</span><span class="den">1+<i>jω</i></span></span> ⇒ |<i>H</i>(<i>jω</i>)|<sup>2</sup> = <span class="frac"><span class="num">1</span><span class="den">1+<i>ω</i><sup>2</sup></span></span><br>
+            <strong>2.</strong> <i>S<sub>y</sub></i>(<i>ω</i>) = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">2(1+<i>ω</i><sup>2</sup>)</span></span></strong><br>
+            <strong>3.</strong> <i>R<sub>y</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1+<i>ω</i><sup>2</sup></span></span><i>e</i><sup><i>jωτ</i></sup><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4</span></span><i>e</i><sup>−|<i>τ</i>|</sup></strong><br>
+            <strong>4.</strong> 功率：<i>E</i>[<i>y</i><sup>2</sup>(<i>t</i>)] = <i>R<sub>y</sub></i>(0) = <strong><i>N</i><sub>0</sub>/4</strong>；均值：<i>μ<sub>y</sub></i> = <i>μ<sub>x</sub>H</i>(0) = <strong>0</strong>
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 6 -->
+    <article class="card priority-p0 filterable" data-priority="p0" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-6"></label>
+        <div class="head-body">
+          <h3 class="card-title">例题 6（例1-7 &amp; 例1-8）· 等效带宽与有源低通</h3>
+          <div class="tags">
+            <span class="badge badge-p0">P0 PPT 原题 · 压轴高频</span>
+            <span class="badge badge-src">微弱信号 PDF P61–64</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">
+        <strong>【例1-7】</strong>求一阶 <i>RC</i> 无源低通滤波器等效噪声带宽 <i>B<sub>e</sub></i> 及与 −3dB 带宽 <i>B</i><sub>0</sub> 关系。<br>
+        <strong>【例1-8】</strong>求一阶有源低通滤波电路的 <i>B<sub>e</sub></i>；输入白噪声 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span> 时求输出 <i>y</i>(<i>t</i>) 的功率。
+      </p>
+      <details class="sol-box">
+        <summary>查看电路图、原式推导与勘误提醒</summary>
+        <div class="sol-body">
+          <div class="svg-box">
+            <svg viewBox="0 0 320 148" xmlns="http://www.w3.org/2000/svg" width="285">
+              <rect x="130" y="10" width="124" height="58" rx="18" fill="none" stroke="#64748b" stroke-dasharray="4 3" stroke-width="1.2"/>
+              <text x="242" y="24" font-size="11" font-weight="700" fill="#475569">Z2</text>
+              <circle cx="20" cy="84" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
+              <text x="10" y="72" font-size="11.5" font-weight="700" fill="#1e3a5f">x(t)</text>
+              <line x1="23" y1="84" x2="54" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
+              <rect x="54" y="75" width="44" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.7"/>
+              <text x="76" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R1</text>
+              <line x1="98" y1="84" x2="152" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
+              <circle cx="122" cy="84" r="2.8" fill="#1e3a5f"/>
+              <polyline points="122,84 122,52 162,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+              <rect x="162" y="43" width="50" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+              <text x="187" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R2</text>
+              <polyline points="212,52 256,52 256,96" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+              <polyline points="122,52 122,26 182,26" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+              <line x1="182" y1="15" x2="182" y2="37" stroke="#1e3a5f" stroke-width="2"/>
+              <line x1="191" y1="15" x2="191" y2="37" stroke="#1e3a5f" stroke-width="2"/>
+              <text x="187" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a5f">C</text>
+              <polyline points="191,26 256,26 256,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+              <polygon points="152,68 152,124 226,96" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+              <text x="160" y="88" font-size="14" font-weight="700" fill="#1e3a5f">−</text>
+              <text x="160" y="112" font-size="13" font-weight="700" fill="#1e3a5f">+</text>
+              <polyline points="152,108 122,108 122,126" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+              <line x1="109" y1="126" x2="135" y2="126" stroke="#1e3a5f" stroke-width="2"/>
+              <line x1="114" y1="132" x2="130" y2="132" stroke="#1e3a5f" stroke-width="1.6"/>
+              <line x1="226" y1="96" x2="294" y2="96" stroke="#1e3a5f" stroke-width="1.8"/>
+              <circle cx="256" cy="96" r="2.8" fill="#1e3a5f"/>
+              <circle cx="297" cy="96" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
+              <text x="284" y="85" font-size="11.5" font-weight="700" fill="#1e3a5f">y(t)</text>
+            </svg>
+            <div class="svg-cap">例1-8 一阶有源运放低通滤波电路</div>
+          </div>
+          <div class="math-block">
+            <strong>【例1-7 解答】</strong><i>A</i><sub>0</sub>=1，<i>B<sub>e</sub></i> = <span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>RC</i></span></span> (rad/s) = <span class="frac"><span class="num">1</span><span class="den">4<i>RC</i></span></span> (Hz)<br>
+            <i>B</i><sub>0</sub> = <span class="frac"><span class="num">1</span><span class="den"><i>RC</i></span></span> (rad/s) ⇒ <strong><i>B<sub>e</sub></i> = <i>B</i><sub>0</sub><i>π</i>/2 = 1.57<i>B</i><sub>0</sub></strong>
+          </div>
+          <div class="math-block">
+            <strong>【例1-8 解答（PPT P63–64 原式）】</strong><br>
+            <i>H</i>(<i>jω</i>) = −<span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>1</sub></span></span>×<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span> = −<i>A</i><sub>0</sub>×<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span>（<i>A</i><sub>0</sub>=<i>R</i><sub>2</sub>/<i>R</i><sub>1</sub>）<br>
+            <i>B<sub>e</sub></i> = <strong><span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>R</i><sub>2</sub><i>C</i></span></span> (rad/s)</strong> = <strong><span class="frac"><span class="num">1</span><span class="den">4<i>R</i><sub>2</sub><i>C</i></span></span> (Hz)</strong><br>
+            <i>P<sub>y</sub></i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span>|<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">4<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><span class="frac"><span class="num">1</span><span class="den">1+(<i>ωR</i><sub>2</sub><i>C</i>)<sup>2</sup></span></span><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">8<i>R</i><sub>2</sub><i>C</i></span></span></strong><br>
+            将以 Hz 表示的 <i>B<sub>e</sub></i> 代入得：<strong><i>P<sub>y</sub></i> = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub> / 2</strong>（使用条件：<i>x</i>(<i>t</i>) 为白噪声）
+          </div>
+          <div class="callout callout-warn" style="margin-bottom:0;font-size:12px;">
+            <strong>⚠️ 原课件前后系数核对提醒：</strong><br>
+            原课件 PDF P60 与 P64 将 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>−∞</sub><sup>∞</sup></span> 改为 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>0</sub><sup>∞</sup></span> 时<strong>漏乘了偶函数对称因子 2</strong>，故印为 <span class="math"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(8<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub>/2</span>。<br>
+            同一份 PPT 的 P49（<i>A</i><sub>0</sub>=1）保留了 <span class="math">∫<sub>−∞</sub><sup>∞</sup></span> 完整双边积分，结果为 <span class="math"><i>N</i><sub>0</sub>/(4<i>RC</i>)</span>（对应 <span class="math"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(4<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub></span>）。考场作答时请写清积分上下限与双边谱 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <div class="sec-banner" style="margin-top:18px;">
+      <h2 style="font-size:15.5px;">补充防漏池（P1 / P2）</h2>
+    </div>
+
+    <!-- CALC 7 -->
+    <article class="card priority-p1 filterable" data-priority="p1" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-7"></label>
+        <div class="head-body">
+          <h3 class="card-title">补充例 7 · 直流电平 m 的二元似然比检验</h3>
+          <div class="tags">
+            <span class="badge badge-p1">P1 补充例题</span>
+            <span class="badge badge-src">第三讲 PPT P10–12</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;"><i>H</i><sub>1</sub>: <span class="math"><i>r<sub>i</sub></i>=<i>m</i>+<i>n<sub>i</sub></i></span>，<i>H</i><sub>0</sub>: <span class="math"><i>r<sub>i</sub></i>=<i>n<sub>i</sub></i></span>（<i>i</i>=1,…,<i>N</i>）。噪声样本是不相关的，且均为方差为 <i>σ</i><sup>2</sup> 零均值的高斯随机变量。推导似然比检验式。</p>
+      <details class="sol-box">
+        <summary>查看推导过程</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            ln<i>Λ</i>(<b>R</b>) = <span class="frac"><span class="num"><i>m</i></span><span class="den"><i>σ</i><sup>2</sup></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> − <span class="frac"><span class="num"><i>Nm</i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span> <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> ln<i>η</i><br>
+            等价检验：∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> <strong><span class="frac"><span class="num"><i>σ</i><sup>2</sup></span><span class="den"><i>m</i></span></span>ln<i>η</i> + <span class="frac"><span class="num"><i>Nm</i></span><span class="den">2</span></span> ≜ <i>γ</i></strong>
+          </div>
+          <p style="margin:4px 0 0;font-size:12.5px;color:var(--text-muted);">PPT P12 原文：判决是只需要把观测值简单相加并与门限相比较。</p>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 8 -->
+    <article class="card priority-p1 filterable" data-priority="p1" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-8"></label>
+        <div class="head-body">
+          <h3 class="card-title">补充例 8 · 非随机参数 A 的 ML 估计与 C-R 界</h3>
+          <div class="tags">
+            <span class="badge badge-p1">P1 补充例题</span>
+            <span class="badge badge-src">第三讲 PPT P51–52</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;"><span class="math"><i>r<sub>i</sub></i>=<i>A</i>+<i>n<sub>i</sub></i></span>，<i>n<sub>i</sub></i>~<i>N</i>(0,<i>σ<sub>n</sub></i><sup>2</sup>) 独立同分布。求 <span class="math"><i>â<sub>ml</sub></i>(<b>R</b>)</span> 并检验无偏性、有效性、一致性。</p>
+      <details class="sol-box">
+        <summary>查看推导过程</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            <span class="frac"><span class="num">∂ln <i>p<sub>r|a</sub></i>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i></span></span> = <span class="frac"><span class="num"><i>N</i></span><span class="den"><i>σ<sub>n</sub></i><sup>2</sup></span></span>(<span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i>−<i>A</i>) = 0 ⇒ <strong><i>â<sub>ml</sub></i>(<b>R</b>) = <span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<i>R<sub>i</sub></i></strong><br>
+            无偏：<i>E</i>[<i>â<sub>ml</sub></i>] = <i>A</i>；C-R 界 = <strong><i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i></strong>（有效估计）；<br>
+            一致：<i>N</i>→∞ 时 Var[<i>â<sub>ml</sub></i>−<i>A</i>] = <i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i> → 0。
+          </div>
+        </div>
+      </details>
+    </article>
+
+    <!-- CALC 9 -->
+    <article class="card priority-p2 filterable" data-priority="p2" data-cat="calc">
+      <div class="card-head">
+        <label class="cb-wrap"><input type="checkbox" data-id="calc-9"></label>
+        <div class="head-body">
+          <h3 class="card-title">补充例 9 · 三运放仪用放大器放大倍数</h3>
+          <div class="tags">
+            <span class="badge badge-p2">P2 往年补充</span>
+            <span class="badge badge-src">考点.docx P10</span>
+          </div>
+        </div>
+      </div>
+      <p style="margin:4px 0;font-size:13.5px;">第一级 <i>A</i><sub>1</sub>、<i>A</i><sub>2</sub>（<i>R</i><sub>1</sub>=<i>R</i><sub>2</sub>，增益电阻 <i>R<sub>B</sub></i>）；第二级差分减法 <i>A</i><sub>3</sub>（<i>R</i><sub>3</sub>=<i>R</i><sub>4</sub>、<i>R</i><sub>5</sub>=<i>R</i><sub>6</sub>）。写出放大倍数。</p>
+      <details class="sol-box">
+        <summary>查看公式结论</summary>
+        <div class="sol-body">
+          <div class="math-block">
+            <i>A<sub>f</sub></i><sub>1</sub> = 1 + <span class="frac"><span class="num"><i>R</i><sub>1</sub>+<i>R</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>，
+            <i>A<sub>f</sub></i><sub>2</sub> = <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span><br>
+            总放大倍数：<strong><i>A<sub>f</sub></i> = −<span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>(1 + <span class="frac"><span class="num">2<i>R</i><sub>1</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>)</strong>
+          </div>
+        </div>
+      </details>
+    </article>
+  </section>
+
+  <!-- ==================== TAB 5: 公式速查 & 进度 ==================== -->
+  <section class="tab-view" id="tab-cheat">
+    <div class="sec-banner">
+      <h2>考前公式速查 &amp; 进度统计</h2>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-pill"><div class="n" id="stTerms">0/5</div><div class="t">名词解释已掌握</div></div>
+      <div class="stat-pill"><div class="n" id="stShort">0/6</div><div class="t">简答题已掌握</div></div>
+      <div class="stat-pill"><div class="n" id="stCalc">0/9</div><div class="t">计算题已掌握</div></div>
+      <div class="stat-pill"><div class="n" id="stSched">0/28</div><div class="t">日程任务已完成</div></div>
+    </div>
+
+    <div class="card">
+      <div class="day-head"><h3>① 基本统计量 &amp; 质量指标</h3><span class="badge badge-p0">P0</span></div>
+      <div class="cheat-item"><span class="lbl">信噪比 / 改善比</span><span class="math">SNR = <i>S</i>/<i>N</i>，SNIR = SNR<sub>o</sub>/SNR<sub>i</sub></span></div>
+      <div class="cheat-item"><span class="lbl">均值（直流）</span><span class="math"><i>μ<sub>x</sub></i> = <i>E</i>[<i>x</i>(<i>t</i>)] = ∫<i>x p</i>(<i>x</i>)<i>dx</i></span></div>
+      <div class="cheat-item"><span class="lbl">方差（起伏）</span><span class="math"><i>σ<sub>x</sub></i><sup>2</sup> = <i>E</i>[(<i>x</i>−<i>μ<sub>x</sub></i>)<sup>2</sup>]</span></div>
+      <div class="cheat-item"><span class="lbl">均方值（功率）</span><span class="math"><span class="overline"><i>x</i><sup>2</sup></span> = <i>μ<sub>x</sub></i><sup>2</sup> + <i>σ<sub>x</sub></i><sup>2</sup>（零均值：<i>σ<sub>x</sub></i> 为 RMS）</span></div>
+      <div class="cheat-item"><span class="lbl">高斯峰-峰值经验</span><span class="math"><i>V</i><sub><i>p</i>−<i>p</i></sub> = 6.6 <i>V<sub>rms</sub></i>（±3.3<i>σ</i> 内误差 &lt;0.1%）</span></div>
+    </div>
+
+    <div class="card">
+      <div class="day-head"><h3>② 相关函数 &amp; 功率谱密度</h3><span class="badge badge-p0">P0</span></div>
+      <div class="cheat-item"><span class="lbl">自相关函数</span><span class="math"><i>R<sub>x</sub></i>(<i>τ</i>) = <i>E</i>[<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)]</span></div>
+      <div class="cheat-item"><span class="lbl">关键取值</span><span class="math"><i>R<sub>x</sub></i>(0) = <i>P<sub>x</sub></i>，<i>R<sub>x</sub></i>(∞) = <i>μ<sub>x</sub></i><sup>2</sup></span></div>
+      <div class="cheat-item"><span class="lbl">互相关 / 互协方差</span><span class="math"><i>C<sub>xy</sub></i>(<i>τ</i>) = <i>R<sub>xy</sub></i>(<i>τ</i>) − <i>μ<sub>x</sub>μ<sub>y</sub></i></span></div>
+      <div class="cheat-item"><span class="lbl">傅氏变换对</span><span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=∫<i>R<sub>x</sub></i>(<i>τ</i>)<i>e</i><sup>−<i>jωτ</i></sup><i>dτ</i></span></div>
+      <div class="cheat-item"><span class="lbl">例题 3 常用对</span><span class="math"><i>σ</i><sup>2</sup><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ⟷ 2<i>σ</i><sup>2</sup><i>β</i>/(<i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup>)</span></div>
+    </div>
+
+    <div class="card">
+      <div class="day-head"><h3>③ 线性系统噪声响应 &amp; 等效带宽</h3><span class="badge badge-p0">P0</span></div>
+      <div class="cheat-item"><span class="lbl">输出功率谱</span><span class="math"><i>S<sub>y</sub></i>(<i>ω</i>) = |<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>)</span></div>
+      <div class="cheat-item"><span class="lbl">输出自相关</span><span class="math"><i>R<sub>y</sub></i>(<i>τ</i>) = <i>R<sub>x</sub></i>(<i>τ</i>)*<i>h</i>(<i>τ</i>)*<i>h</i>(−<i>τ</i>)</span></div>
+      <div class="cheat-item"><span class="lbl">输出均值</span><span class="math"><i>μ<sub>y</sub></i> = <i>μ<sub>x</sub>H</i>(0)</span></div>
+      <div class="cheat-item"><span class="lbl">等效噪声带宽</span><span class="math"><i>B<sub>e</sub></i> = |<i>A</i><sub>0</sub>|<sup>−2</sup>∫<sub>0</sub><sup>∞</sup>|<i>H</i><sub>2</sub>(<i>ω</i>)|<sup>2</sup><i>dω</i> (rad/s)</span></div>
+      <div class="cheat-item"><span class="lbl">一阶低通速记</span><span class="math"><i>B<sub>e</sub></i> = <i>π</i>/(2<i>RC</i>) rad/s = 1/(4<i>RC</i>) Hz = 1.57<i>B</i><sub>0</sub></span></div>
+    </div>
+
+    <div class="card">
+      <div class="day-head"><h3>④ 非线性检波器 &amp; 检测估计</h3><span class="badge badge-p1">P0/P1</span></div>
+      <div class="cheat-item"><span class="lbl">平方律 <i>y</i>=<i>x</i><sup>2</sup></span><span class="math"><i>u<sub>y</sub></i>=<i>σ<sub>x</sub></i><sup>2</sup>，<i>R<sub>y</sub></i>=<i>σ<sub>x</sub></i><sup>4</sup>+2<i>R<sub>x</sub></i><sup>2</sup>(<i>τ</i>)</span></div>
+      <div class="cheat-item"><span class="lbl">过零 <i>y</i>=±1</span><span class="math"><i>E</i>[<i>y</i>]=0，<i>R<sub>y</sub></i>=(2/<i>π</i>)sin<sup>−1</sup><i>ρ<sub>x</sub></i>(<i>τ</i>)</span></div>
+      <div class="cheat-item"><span class="lbl">全波 <i>y</i>=|<i>x</i>|</span><span class="math"><i>μ<sub>y</sub></i>=√(2/<i>π</i>)•<i>σ<sub>x</sub></i>，<i>E</i>[<i>y</i><sup>2</sup>]=<i>R<sub>x</sub></i>(0)</span></div>
+      <div class="cheat-item"><span class="lbl">Bayes 门限</span><span class="math"><i>η</i> = <i>P</i><sub>0</sub>(<i>C</i><sub>10</sub>−<i>C</i><sub>00</sub>)/[<i>P</i><sub>1</sub>(<i>C</i><sub>01</sub>−<i>C</i><sub>11</sub>)]</span></div>
+      <div class="cheat-item"><span class="lbl">ML / C-R 界</span><span class="math">∂ln <i>p</i>/∂<i>A</i>=0；Var≥(−<i>E</i>[∂<sup>2</sup>ln <i>p</i>/∂<i>A</i><sup>2</sup>])<sup>−1</sup></span></div>
+    </div>
+
+    <div class="card">
+      <button class="action-btn danger" onclick="resetProgress()">🗑 重置全部复习进度</button>
+      <p style="margin:8px 0 0;font-size:12px;color:var(--text-light);text-align:center;">
+        本页与电脑版 <code>现代检测期末复习计划.html</code> 共用本地存储进度。考前别忘了再次确认<strong>平时作业 / 报告是否已提交</strong>！
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<nav class="bottom-nav" aria-label="主导航">
+  <div class="nav-inner">
+    <button class="nav-btn active" data-tab="tab-home" onclick="switchTab('tab-home', this)">
+      <span class="ico">🏠</span><span>概览</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-terms" onclick="switchTab('tab-terms', this)">
+      <span class="ico">📖</span><span>名词</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-short" onclick="switchTab('tab-short', this)">
+      <span class="ico">📝</span><span>简答</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-calc" onclick="switchTab('tab-calc', this)">
+      <span class="ico">🧮</span><span>计算</span>
+    </button>
+    <button class="nav-btn" data-tab="tab-cheat" onclick="switchTab('tab-cheat', this)">
+      <span class="ico">⚡</span><span>公式</span>
+    </button>
+  </div>
+</nav>
+
+<script>
+(function() {
+  const STORAGE_KEY = 'modern_detection_review_v1';
+  let state = {
+    checked: {},
+    filter: 'all',
+    recall: false,
+    tab: 'tab-3day',
+    mobileTab: 'tab-home',
+    darkTheme: false
+  };
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === 'object') {
+          state = Object.assign(state, parsed);
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveState() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    } catch (e) {}
+  }
+
+  function updateItemVisual(cb) {
+    const card = cb.closest('.card');
+    if (card && !cb.closest('.task-list')) {
+      card.classList.toggle('is-done', cb.checked);
+    }
+    const li = cb.closest('li');
+    if (li && li.closest('.task-list')) {
+      li.classList.toggle('is-done', cb.checked);
+    }
+  }
+
+  function updateProgress() {
+    const cbs = Array.from(document.querySelectorAll('input[type="checkbox"][data-id]'));
+    const total = cbs.length;
+    const done = cbs.filter(c => c.checked).length;
+    const pct = total > 0 ? Math.round((done / total) * 100) : 0;
+
+    document.getElementById('hdrProgress').textContent = `${pct}% · ${done}/${total}`;
+    document.getElementById('hdrFill').style.width = pct + '%';
+
+    const byPrefix = (p) => {
+      const list = cbs.filter(c => c.getAttribute('data-id').startsWith(p));
+      return `${list.filter(c => c.checked).length}/${list.length}`;
+    };
+    const tStr = byPrefix('term-');
+    const sStr = byPrefix('sq-');
+    const cStr = byPrefix('calc-');
+    const schedList = cbs.filter(c => {
+      const id = c.getAttribute('data-id');
+      return id.startsWith('s3-') || id.startsWith('s5-');
+    });
+    const dStr = `${schedList.filter(c => c.checked).length}/${schedList.length}`;
+
+    document.getElementById('tabCntTerms').textContent = tStr;
+    document.getElementById('tabCntShort').textContent = sStr;
+    document.getElementById('homeSchedCnt').textContent = dStr;
+    document.getElementById('stTerms').textContent = tStr;
+    document.getElementById('stShort').textContent = sStr;
+    document.getElementById('stCalc').textContent = cStr;
+    document.getElementById('stSched').textContent = dStr;
+  }
+
+  function applyCheckboxes() {
+    document.querySelectorAll('input[type="checkbox"][data-id]').forEach(cb => {
+      cb.checked = !!state.checked[cb.getAttribute('data-id')];
+      updateItemVisual(cb);
+    });
+    updateProgress();
+  }
+
+  function applyFilter() {
+    const flt = state.filter;
+    document.getElementById('fltAll').className = 'pill-btn' + (flt === 'all' ? ' active' : '');
+    document.getElementById('fltP0').className = 'pill-btn' + (flt === 'p0' ? ' active-p0' : '');
+    document.getElementById('fltTodo').className = 'pill-btn' + (flt === 'todo' ? ' active' : '');
+
+    document.querySelectorAll('.filterable').forEach(el => {
+      const prio = el.getAttribute('data-priority');
+      const isDone = el.classList.contains('is-done');
+      let show = true;
+      if (flt === 'p0') show = (prio === 'p0');
+      if (flt === 'todo') show = el.tagName === 'DETAILS' ? true : !isDone;
+      el.classList.toggle('hidden-by-filter', !show);
+      if (el.tagName === 'DETAILS') {
+        el.style.display = show ? '' : 'none';
+      }
+    });
+
+    ['terms', 'short', 'calc'].forEach(cat => {
+      const items = Array.from(document.querySelectorAll(`article.filterable[data-cat="${cat}"]`));
+      const visible = items.some(i => !i.classList.contains('hidden-by-filter'));
+      const emptyEl = document.getElementById(`empty-${cat}`);
+      if (emptyEl) emptyEl.classList.toggle('show', !visible);
+    });
+  }
+
+  function applyTheme() {
+    document.body.classList.toggle('dark-mode', !!state.darkTheme);
+    document.getElementById('btnTheme').textContent = state.darkTheme ? '☀ 亮色' : '🌙 暗色';
+  }
+
+  window.toggleTheme = function() {
+    state.darkTheme = !state.darkTheme;
+    applyTheme();
+    saveState();
+  };
+
+  window.setFilter = function(flt) {
+    state.filter = flt;
+    applyFilter();
+    saveState();
+  };
+
+  window.toggleRecall = function() {
+    state.recall = !state.recall;
+    document.body.classList.toggle('recall-mode', state.recall);
+    document.getElementById('btnRecall').classList.toggle('active-recall', state.recall);
+    if (state.recall) {
+      document.querySelectorAll('.recall-target').forEach(el => el.classList.remove('revealed'));
+    }
+    saveState();
+  };
+
+  window.switchTab = function(tabId, btn) {
+    document.querySelectorAll('.tab-view').forEach(v => v.classList.remove('active'));
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    const view = document.getElementById(tabId);
+    if (view) view.classList.add('active');
+    const targetBtn = btn || document.querySelector(`.nav-btn[data-tab="${tabId}"]`);
+    if (targetBtn) targetBtn.classList.add('active');
+    state.mobileTab = tabId;
+    saveState();
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  };
+
+  window.switchSched = function(panelId, btn) {
+    document.querySelectorAll('.sched-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+    const panel = document.getElementById(panelId);
+    if (panel) panel.classList.add('active');
+    if (btn) btn.classList.add('active');
+    state.tab = (panelId === 'sched-5day') ? 'tab-5day' : 'tab-3day';
+    saveState();
+  };
+
+  window.toggleAllSolutions = function() {
+    const boxes = Array.from(document.querySelectorAll('#tab-calc details.sol-box'));
+    const anyClosed = boxes.some(b => !b.open);
+    boxes.forEach(b => { b.open = anyClosed; });
+  };
+
+  window.resetProgress = function() {
+    if (!confirm('确定要清空所有已勾选的复习进度吗？此操作不可撤销。')) return;
+    state.checked = {};
+    saveState();
+    applyCheckboxes();
+    applyFilter();
+  };
+
+  document.addEventListener('change', function(e) {
+    const cb = e.target;
+    if (cb && cb.matches('input[type="checkbox"][data-id]')) {
+      state.checked[cb.getAttribute('data-id')] = cb.checked;
+      updateItemVisual(cb);
+      updateProgress();
+      saveState();
+      if (state.filter === 'todo') {
+        applyFilter();
+      }
+    }
+  });
+
+  document.addEventListener('click', function(e) {
+    if (!document.body.classList.contains('recall-mode')) return;
+    const target = e.target.closest('.recall-target');
+    if (target && !target.classList.contains('revealed')) {
+      target.classList.add('revealed');
+    }
+  });
+
+  // Init
+  loadState();
+  applyTheme();
+  if (state.recall) {
+    document.body.classList.add('recall-mode');
+    document.getElementById('btnRecall').classList.add('active-recall');
+  }
+  if (state.tab === 'tab-5day') {
+    window.switchSched('sched-5day', document.getElementById('seg5Btn'));
+  }
+  applyCheckboxes();
+  applyFilter();
+  if (state.mobileTab && document.getElementById(state.mobileTab)) {
+    window.switchTab(state.mobileTab);
+  }
+})();
+</script>
+</body>
+</html>
