@@ -1237,6 +1237,49 @@
         <p style="margin:6px 0 4px;font-size:12.5px;color:var(--text-muted);">
           <strong>微弱信号 PDF P62 原文：</strong>一阶低通：<span class="math"><i>B<sub>e</sub></i> = <i>B</i><sub>0</sub><i>π</i>/2 = 1.57<i>B</i><sub>0</sub></span>；二阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.22<i>B</i><sub>0</sub></span>；三阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.15<i>B</i><sub>0</sub></span>；四阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.13<i>B</i><sub>0</sub></span>；五阶低通：<span class="math"><i>B<sub>e</sub></i> = 1.11<i>B</i><sub>0</sub></span>。可见，滤波器的阶次越高，<span class="math"><i>B<sub>e</sub></i></span> 与 <span class="math"><i>B</i><sub>0</sub></span> 越接近。
         </p>
+        <div class="svg-box">
+  <div class="svg-scroll">
+    <svg viewBox="0 0 540 206" xmlns="http://www.w3.org/2000/svg" width="490">
+      <defs>
+        <marker id="eqArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker>
+        <marker id="eqAx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker>
+      </defs>
+      <!-- Input white noise -->
+      <text x="20" y="96" font-size="12" font-weight="700" fill="#1e293b">白噪</text>
+      <text x="18" y="114" font-size="12" font-style="italic" fill="#334155">x(t)</text>
+      <line x1="52" y1="103" x2="94" y2="103" stroke="#1e3a5f" stroke-width="1.8"/>
+      <circle cx="94" cy="103" r="2.8" fill="#1e3a5f"/>
+      <path d="M94,103 L94,52 L148,52" fill="none" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#eqArr)"/>
+      <path d="M94,103 L94,154 L148,154" fill="none" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#eqArr)"/>
+      <!-- Top box: Ideal system -->
+      <text x="275" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">理想系统</text>
+      <rect x="150" y="22" width="250" height="72" rx="6" fill="#eff6ff" stroke="#1e3a5f" stroke-width="1.8"/>
+      <line x1="210" y1="80" x2="345" y2="80" stroke="#475569" stroke-width="1.3" marker-end="url(#eqAx)"/>
+      <line x1="222" y1="86" x2="222" y2="30" stroke="#475569" stroke-width="1.3" marker-end="url(#eqAx)"/>
+      <polyline points="222,42 292,42 292,80" fill="none" stroke="#059669" stroke-width="2.6"/>
+      <text x="229" y="37" font-size="11" font-weight="700" fill="#1e3a5f">H1(ω)</text>
+      <text x="200" y="46" font-size="11" font-style="italic" fill="#1e293b">A0</text>
+      <text x="210" y="90" font-size="10.5" font-style="italic" fill="#475569">O</text>
+      <text x="285" y="91" font-size="10.5" font-weight="700" fill="#047857">Be</text>
+      <text x="348" y="83" font-size="10.5" font-style="italic" fill="#475569">ω</text>
+      <line x1="400" y1="52" x2="462" y2="52" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#eqArr)"/>
+      <text x="469" y="56" font-size="12" font-style="italic" fill="#1e293b">y1(t)</text>
+      <!-- Bottom box: Actual system -->
+      <rect x="150" y="114" width="250" height="72" rx="6" fill="#fffbeb" stroke="#1e3a5f" stroke-width="1.8"/>
+      <line x1="210" y1="172" x2="345" y2="172" stroke="#475569" stroke-width="1.3" marker-end="url(#eqAx)"/>
+      <line x1="222" y1="178" x2="222" y2="122" stroke="#475569" stroke-width="1.3" marker-end="url(#eqAx)"/>
+      <path d="M222,134 L250,134 C274,134 282,146 294,158 C306,170 318,172 332,172" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+      <text x="229" y="129" font-size="11" font-weight="700" fill="#1e3a5f">H2(ω)</text>
+      <text x="200" y="138" font-size="11" font-style="italic" fill="#1e293b">A0</text>
+      <text x="210" y="182" font-size="10.5" font-style="italic" fill="#475569">O</text>
+      <text x="348" y="175" font-size="10.5" font-style="italic" fill="#475569">ω</text>
+      <text x="275" y="201" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">实际系统</text>
+      <line x1="400" y1="154" x2="462" y2="154" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#eqArr)"/>
+      <text x="469" y="158" font-size="12" font-style="italic" fill="#1e293b">y2(t)</text>
+    </svg>
+  </div>
+  <div class="svg-cap">PPT P59 · 等效噪声带宽 B<sub>e</sub> 示意图（P<sub>y1</sub> = P<sub>y2</sub>）</div>
+</div>
         <div class="keywords">
           <span class="kw">相同输入噪声</span><span class="kw">输出噪声功率相等</span><span class="kw">理想矩形通带系统带宽</span><span class="kw">rad/s 与 Hz 区分</span>
         </div>
@@ -1293,6 +1336,22 @@
               <li><strong>适用范围：</strong>信号与噪声频谱不重叠；</li>
               <li><strong>常用滤波器：</strong>低通、带通、带阻；开关电容滤波器。</li>
             </ul>
+<div class="svg-box">
+  <svg viewBox="0 0 380 86" xmlns="http://www.w3.org/2000/svg" width="340">
+    <defs><marker id="fltArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker></defs>
+    <line x1="16" y1="43" x2="66" y2="43" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#fltArr)"/>
+    <rect x="68" y="14" width="76" height="58" rx="5" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="106" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a5f">Filter</text>
+    <line x1="144" y1="43" x2="176" y2="43" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#fltArr)"/>
+    <polygon points="178,16 178,70 228,43" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+    <text x="195" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#047857">A</text>
+    <line x1="228" y1="43" x2="256" y2="43" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#fltArr)"/>
+    <rect x="258" y="14" width="76" height="58" rx="5" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="296" y="48" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a5f">Filter</text>
+    <line x1="334" y1="43" x2="368" y2="43" stroke="#1e3a5f" stroke-width="1.8" marker-end="url(#fltArr)"/>
+  </svg>
+  <div class="svg-cap">PPT P6 · 滤波检测系统框图（Filter → A → Filter）</div>
+</div>
           </div>
 
           <div class="sub-card">
@@ -1342,11 +1401,87 @@
               <li><strong>1. 测量原理：</strong>将被测量（附加干扰 <i>n</i><sub>1</sub>）与对比量（附加干扰 <i>n</i><sub>2</sub>）作差送至指示表，并通过反馈调节对比量。</li>
               <li><strong>2. 零位法仪表例：</strong><strong>平衡电桥原理</strong>、<strong>电位差计原理</strong>。</li>
             </ul>
+<div class="svg-box">
+  <div class="svg-scroll">
+    <svg viewBox="0 0 470 156" xmlns="http://www.w3.org/2000/svg" width="430">
+      <defs><marker id="nlArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker></defs>
+      <!-- Measured quantity -->
+      <rect x="20" y="20" width="88" height="34" rx="5" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="64" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a5f">被测量</text>
+      <line x1="108" y1="37" x2="152" y2="37" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#nlArr)"/>
+      <circle cx="164" cy="37" r="10" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <line x1="164" y1="6" x2="164" y2="25" stroke="#dc2626" stroke-width="1.5" marker-end="url(#nlArr)"/>
+      <text x="174" y="16" font-size="12" font-style="italic" font-weight="700" fill="#dc2626">n1</text>
+      <path d="M174,37 L232,37 L232,48" fill="none" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#nlArr)"/>
+      <text x="242" y="44" font-size="13" font-weight="700" fill="#059669">+</text>
+      <!-- Reference quantity -->
+      <rect x="20" y="72" width="88" height="34" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+      <text x="64" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#047857">对比量</text>
+      <line x1="108" y1="89" x2="152" y2="89" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#nlArr)"/>
+      <circle cx="164" cy="89" r="10" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <line x1="164" y1="58" x2="164" y2="77" stroke="#dc2626" stroke-width="1.5" marker-end="url(#nlArr)"/>
+      <text x="174" y="68" font-size="12" font-style="italic" font-weight="700" fill="#dc2626">n2</text>
+      <path d="M174,89 L232,89 L232,74" fill="none" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#nlArr)"/>
+      <text x="240" y="84" font-size="14" font-weight="700" fill="#dc2626">−</text>
+      <!-- Summing junction -->
+      <circle cx="232" cy="61" r="11" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <line x1="243" y1="61" x2="318" y2="61" stroke="#1e3a5f" stroke-width="1.6" marker-end="url(#nlArr)"/>
+      <!-- Meter box -->
+      <rect x="320" y="34" width="82" height="54" rx="5" fill="#f8fafc" stroke="#1e3a5f" stroke-width="1.8"/>
+      <path d="M332,72 A30,30 0 0,1 390,72" fill="none" stroke="#475569" stroke-width="1.5"/>
+      <line x1="361" y1="74" x2="378" y2="48" stroke="#dc2626" stroke-width="2" marker-end="url(#nlArr)"/>
+      <text x="361" y="84" text-anchor="middle" font-size="10" fill="#475569">指示表</text>
+      <!-- Dashed feedback to adjustable reference -->
+      <circle cx="282" cy="61" r="2.6" fill="#1e3a5f"/>
+      <path d="M282,61 L282,126 L230,126" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 4"/>
+      <polygon points="228,104 228,146 184,125" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+      <path d="M184,125 L88,125 L34,68" fill="none" stroke="#475569" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#nlArr)"/>
+      <text x="132" y="142" font-size="10.5" fill="#64748b">调节对比量</text>
+    </svg>
+  </div>
+  <div class="svg-cap">PPT P10 · 零位法（Null Method）测量原理图（典型仪表：平衡电桥、电位差计）</div>
+</div>
           </div>
 
           <div class="sub-card">
             <h4>四、反馈补偿法 <span class="badge badge-src">PPT P11–12</span></h4>
             <p style="margin:0 0 4px;"><strong>1. 开环检测系统：</strong><span class="math"><i>y</i> = <i>H</i><sub>1</sub><i>H</i><sub>2</sub><i>x</i> + <i>H</i><sub>1</sub><i>H</i><sub>2</sub><i>n</i><sub>1</sub> + <i>H</i><sub>2</sub><i>n</i><sub>2</sub></span></p>
+<div class="svg-box">
+  <div class="svg-scroll">
+    <svg viewBox="0 0 560 98" xmlns="http://www.w3.org/2000/svg" width="500">
+      <defs><marker id="olArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e3a5f"/></marker></defs>
+      <rect x="8" y="38" width="76" height="38" rx="5" fill="#f1f5f9" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="46" y="61" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a5f">被测量</text>
+      <line x1="84" y1="57" x2="122" y2="57" stroke="#1e3a5f" stroke-width="1.7" marker-end="url(#olArr)"/>
+      <text x="98" y="50" font-size="12" font-style="italic" fill="#1e293b">x</text>
+      <text x="115" y="50" font-size="12" fill="#059669">+</text>
+      <circle cx="134" cy="57" r="10" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <line x1="134" y1="14" x2="134" y2="45" stroke="#dc2626" stroke-width="1.5" marker-end="url(#olArr)"/>
+      <text x="142" y="22" font-size="12" font-style="italic" font-weight="700" fill="#dc2626">n1</text>
+      <text x="122" y="36" font-size="11" fill="#dc2626">+</text>
+      <line x1="144" y1="57" x2="176" y2="57" stroke="#1e3a5f" stroke-width="1.7" marker-end="url(#olArr)"/>
+      <rect x="178" y="38" width="84" height="38" rx="5" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="220" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">变换1</text>
+      <text x="220" y="70" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#1e3a5f">H1</text>
+      <line x1="262" y1="57" x2="296" y2="57" stroke="#1e3a5f" stroke-width="1.7" marker-end="url(#olArr)"/>
+      <text x="284" y="50" font-size="12" fill="#059669">+</text>
+      <circle cx="308" cy="57" r="10" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <line x1="308" y1="14" x2="308" y2="45" stroke="#dc2626" stroke-width="1.5" marker-end="url(#olArr)"/>
+      <text x="316" y="22" font-size="12" font-style="italic" font-weight="700" fill="#dc2626">n2</text>
+      <text x="296" y="36" font-size="11" fill="#dc2626">+</text>
+      <line x1="318" y1="57" x2="348" y2="57" stroke="#1e3a5f" stroke-width="1.7" marker-end="url(#olArr)"/>
+      <rect x="350" y="38" width="84" height="38" rx="5" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="392" y="54" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">变换2</text>
+      <text x="392" y="70" text-anchor="middle" font-size="11.5" font-style="italic" font-weight="700" fill="#1e3a5f">H2</text>
+      <line x1="434" y1="57" x2="478" y2="57" stroke="#1e3a5f" stroke-width="1.7" marker-end="url(#olArr)"/>
+      <text x="453" y="50" font-size="12" font-style="italic" font-weight="700" fill="#1e293b">y</text>
+      <rect x="480" y="38" width="68" height="38" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="1.6"/>
+      <text x="514" y="61" text-anchor="middle" font-size="12.5" font-weight="700" fill="#047857">指示</text>
+    </svg>
+  </div>
+  <div class="svg-cap">PPT P11 · 1. 开环检测系统框图（y = H1H2x + H1H2n1 + H2n2）</div>
+</div>
+
             <p style="margin:0 0 4px;"><strong>2. 闭环检测系统：</strong></p>
             <div class="math-block">
               <i>y</i> = <span class="frac"><span class="num"><i>AH</i><sub>1</sub><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>x</i> + <span class="frac"><span class="num"><i>H</i><sub>1</sub><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>n</i><sub>1</sub> + <span class="frac"><span class="num"><i>H</i><sub>2</sub></span><span class="den">1+<i>AH</i><sub>1</sub><i>H</i><sub>2</sub><i>K<sub>F</sub></i></span></span><i>n</i><sub>2</sub><br>
@@ -1767,44 +1902,75 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">采样保持器对零均值连续随机电压波形不断采样保持，保持间隔 <strong>1s</strong>。采样不相关，采样值在 <strong>−1 ~ +1</strong> 均匀分布，<i>t</i>=0 后第一次采样时刻 <i>t</i><sub>1</sub> 在 0 ~ 1s 均匀分布。求 <i>x</i>(<i>t</i>) 的<strong>功率</strong>和<strong>自相关函数图形</strong>。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（微弱信号 PDF P23–24 原题）：</strong>采样保持器对零均值连续随机电压波形进行不断采样保持，保持的时间间隔为 <strong>1s</strong>。设采样之间不相关，采样值在 <strong>−1 ~ +1</strong> 之间均匀分布。在 <i>t</i> = 0 之后第一次采样时刻 <i>t</i><sub>1</sub> 在 0 ~ 1s 之间均匀分布。求 <i>x</i>(<i>t</i>) 的<strong>功率</strong>和<strong>自相关函数图形</strong>。</p>
       <details class="sol-box">
         <summary>查看解答与图形</summary>
         <div class="sol-body">
-          <p style="margin:0 0 6px;font-size:13.5px;"><strong>1. 采样保持器输出波形的概率密度函数：</strong>在 [−1, 1] 上均匀分布，<i>p</i>(<i>x</i>) = 0.5（−1 ≤ <i>x</i> ≤ 1），其余为 0。</p>
-          <div class="math-block">
-            <strong>2. <i>X</i>(<i>t</i>) 输出的功率：</strong><br>
-            <i>P<sub>x</sub></i> = <span class="overline"><i>x</i><sup>2</sup></span> = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>x</i><sup>2</sup>(<i>t</i>)<i>p</i>(<i>x</i>)<i>dx</i> = <span class="op-stack"><span class="sup">1</span><span class="sym">∫</span><span class="sub">−1</span></span>0.5<i>x</i><sup>2</sup>(<i>t</i>)<i>dx</i> = <strong><span class="frac"><span class="num">1</span><span class="den">3</span></span></strong>
-          </div>
-          <p style="margin:5px 0;font-size:13px;"><strong>3. 采样保持器输出波形的自相关函数：</strong>三角形图形（顶点 1/3，底边 −1 ~ 1s）。<span style="color:var(--text-muted);">（注：PPT P24 原稿直接给出三角形图形；几何表达式为 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<span class="frac"><span class="num">1</span><span class="den">3</span></span>(1−|<i>τ</i>|)</span>，|<i>τ</i>|≤1，供核对。）</span></p>
-          <div class="svg-box">
-            <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="200">
-              <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <rect x="60" y="38" width="100" height="52" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2"/>
-              <text x="55" y="104" font-size="11" fill="#334155">−1</text>
-              <text x="106" y="104" font-size="11" fill="#334155">0</text>
-              <text x="156" y="104" font-size="11" fill="#334155">1</text>
-              <text x="86" y="34" font-size="11" font-weight="700" fill="#1e3a5f">0.5</text>
-              <text x="116" y="18" font-size="11" fill="#334155">p(x)</text>
-              <text x="196" y="104" font-size="11" fill="#334155">x</text>
-            </svg>
-            <div class="svg-cap">均匀分布 PDF：p(x)</div>
-          </div>
-          <div class="svg-box">
-            <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="200">
-              <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <polygon points="56,90 110,30 164,90" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
-              <text x="50" y="104" font-size="11" fill="#334155">−1</text>
-              <text x="106" y="104" font-size="11" fill="#334155">0</text>
-              <text x="160" y="104" font-size="11" fill="#334155">1</text>
-              <text x="86" y="32" font-size="11" font-weight="700" fill="#047857">1/3</text>
-              <text x="116" y="18" font-size="11" fill="#334155">Rx(τ)</text>
-              <text x="184" y="104" font-size="11" fill="#334155">τ/s</text>
-            </svg>
-            <div class="svg-cap">自相关函数图形：三角函数（顶点 1/3）</div>
-          </div>
+<div class="svg-box">
+  <div class="svg-scroll">
+    <svg viewBox="0 0 540 162" xmlns="http://www.w3.org/2000/svg" width="490">
+      <defs><marker id="shAx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#334155"/></marker></defs>
+      <!-- Axes -->
+      <line x1="34" y1="78" x2="520" y2="78" stroke="#334155" stroke-width="1.4" marker-end="url(#shAx)"/>
+      <line x1="56" y1="142" x2="56" y2="14" stroke="#334155" stroke-width="1.4" marker-end="url(#shAx)"/>
+      <text x="40" y="22" font-size="11.5" font-style="italic" fill="#1e293b">x(t)</text>
+      <text x="43" y="40" font-size="11" fill="#334155">1</text>
+      <text x="42" y="82" font-size="11" fill="#334155">0</text>
+      <text x="36" y="124" font-size="11" fill="#334155">−1</text>
+      <text x="515" y="92" font-size="11.5" font-style="italic" fill="#334155">t</text>
+      <!-- Solid step wave x(t) -->
+      <polyline points="56,78 78,78 78,48 122,48 122,102 166,102 166,60 210,60 210,44 254,44 254,118 298,118 298,92 342,92 342,48 386,48 386,78 430,78 430,52 474,52 474,78" fill="none" stroke="#1e3a5f" stroke-width="2.1"/>
+      <!-- Dashed delayed step wave x(t-tau) -->
+      <polyline points="94,78 94,48 138,48 138,102 182,102 182,60 226,60 226,44 270,44 270,118 314,118 314,92 358,92 358,48 402,48 402,78 446,78 446,52 490,52 490,78" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5 3"/>
+      <!-- Labels -->
+      <text x="72" y="94" font-size="11" font-style="italic" fill="#dc2626">t1</text>
+      <text x="234" y="34" font-size="11" font-style="italic" fill="#2563eb">x(t−τ)</text>
+      <line x1="166" y1="130" x2="182" y2="130" stroke="#dc2626" stroke-width="1.5"/>
+      <line x1="166" y1="102" x2="166" y2="136" stroke="#94a3b8" stroke-dasharray="2 2"/>
+      <line x1="182" y1="102" x2="182" y2="136" stroke="#94a3b8" stroke-dasharray="2 2"/>
+      <text x="171" y="144" font-size="11" font-style="italic" font-weight="700" fill="#dc2626">τ</text>
+    </svg>
+  </div>
+  <div class="svg-cap">PPT P23 · 采样保持器输出波形（实线 x(t)，虚线 x(t−τ)，保持间隔 1s）</div>
+</div>
+<p style="margin:6px 0;font-size:13.5px;"><strong>1. 采样保持器输出波形的概率密度函数：</strong>因为采样值在 −1 ~ +1 之间均匀分布，且总面积须为 1，故 <span class="math"><i>p</i>(<i>x</i>) = 0.5</span>（−1 ≤ <i>x</i> ≤ 1），其余为 0。</p>
+<div class="math-block">
+  <strong>2. <i>X</i>(<i>t</i>) 输出的功率：</strong><br>
+  <i>P<sub>x</sub></i> = <span class="overline"><i>x</i><sup>2</sup></span> = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>x</i><sup>2</sup>(<i>t</i>)<i>p</i>(<i>x</i>)<i>dx</i> = <span class="op-stack"><span class="sup">1</span><span class="sym">∫</span><span class="sub">−1</span></span> 0.5<i>x</i><sup>2</sup>(<i>t</i>)<i>dx</i> = 0.5 × [<span class="frac"><span class="num"><i>x</i><sup>3</sup></span><span class="den">3</span></span>]<sub>−1</sub><sup>1</sup> = <strong><span class="frac"><span class="num">1</span><span class="den">3</span></span></strong>
+</div>
+<p style="margin:6px 0;font-size:13.5px;"><strong>3. 采样保持器输出波形的自相关函数：</strong>如下图所示（三角形，顶点 <i>R<sub>x</sub></i>(0) = 1/3，底边 −1 ~ 1s）。<span style="font-size:12.5px;color:var(--text-muted);">（注：PPT P24 原稿直接给出三角形图形；对应几何表达式为 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">1</span><span class="den">3</span></span>(1−|<i>τ</i>|)</span>（|<i>τ</i>| ≤ 1），其余为 0，供核对。）</span></p>
+<div class="svg-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+  <div class="svg-box" style="margin:0;">
+    <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="205">
+      <defs><marker id="c1a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker></defs>
+      <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#c1a1)"/>
+      <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#c1a1)"/>
+      <rect x="60" y="38" width="100" height="52" fill="#dbeafe" stroke="#1e3a5f" stroke-width="2"/>
+      <text x="54" y="104" font-size="11" fill="#334155">−1</text>
+      <text x="106" y="104" font-size="11" fill="#334155">0</text>
+      <text x="156" y="104" font-size="11" fill="#334155">1</text>
+      <text x="86" y="34" font-size="11" font-weight="700" fill="#1e3a5f">0.5</text>
+      <text x="116" y="18" font-size="11" fill="#334155">p(x)</text>
+      <text x="196" y="104" font-size="11" fill="#334155">x</text>
+    </svg>
+    <div class="svg-cap">PPT P24 · 均匀分布概率密度 p(x)</div>
+  </div>
+  <div class="svg-box" style="margin:0;">
+    <svg viewBox="0 0 220 115" xmlns="http://www.w3.org/2000/svg" width="205">
+      <defs><marker id="c1a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker></defs>
+      <line x1="20" y1="90" x2="205" y2="90" stroke="#475569" stroke-width="1.4" marker-end="url(#c1a2)"/>
+      <line x1="110" y1="108" x2="110" y2="12" stroke="#475569" stroke-width="1.4" marker-end="url(#c1a2)"/>
+      <polygon points="56,90 110,30 164,90" fill="#d1fae5" stroke="#059669" stroke-width="2.2"/>
+      <text x="50" y="104" font-size="11" fill="#334155">−1</text>
+      <text x="106" y="104" font-size="11" fill="#334155">0</text>
+      <text x="160" y="104" font-size="11" fill="#334155">1</text>
+      <text x="86" y="32" font-size="11" font-weight="700" fill="#047857">1/3</text>
+      <text x="116" y="18" font-size="11" fill="#334155">Rx(τ)</text>
+      <text x="184" y="104" font-size="11" fill="#334155">τ/s</text>
+    </svg>
+    <div class="svg-cap">PPT P24 · 自相关函数图形（三角形，顶点 1/3）</div>
+  </div>
+</div>
         </div>
       </details>
     </article>
@@ -1821,20 +1987,29 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;"><span class="math"><i>x</i>(<i>t</i>)=<i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)</span>（<i>φ</i>~<i>U</i>(0,2<i>π</i>)），<span class="math"><i>y</i>(<i>t</i>)=<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</span>（<i>B</i> 与 <i>φ</i> 独立，<span class="math"><i>p</i>(<i>B</i>)=<span class="frac"><span class="num">1</span><span class="den">√(2<i>π</i>)</span></span>exp(−<i>B</i><sup>2</sup>/2)</span>）。求 <span class="math"><i>μ<sub>x</sub></i>、<i>σ<sub>x</sub></i><sup>2</sup>、<i>R<sub>x</sub></i>(<i>τ</i>)、<i>μ<sub>y</sub></i>、<i>R<sub>xy</sub></i>(<i>τ</i>)、<i>C<sub>xy</sub></i>(<i>τ</i>)</span>。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（微弱信号 PDF P28–30 原题）：</strong>随机相位正弦波 <span class="math"><i>x</i>(<i>t</i>) = <i>A</i> sin(<i>ω</i><sub>0</sub><i>t</i> + <i>φ</i>)</span>，<i>φ</i> 在 0 ~ 2<i>π</i> 之间均匀分布，<i>A</i> 为常数；随机幅度正弦波 <span class="math"><i>y</i>(<i>t</i>) = <i>B</i> sin(<i>ω</i><sub>0</sub><i>t</i>)</span>，<i>B</i> 与 <i>φ</i> 相互独立，<i>B</i> 的概率密度函数如下式：<span class="math"><i>p</i>(<i>B</i>) = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span></span></span> exp[−<i>B</i><sup>2</sup>/2]</span>（注：PPT P28 指数内印作小写 <i>b</i><sup>2</sup>/2）。试求 <span class="math"><i>μ<sub>x</sub></i>、<i>σ<sub>x</sub></i><sup>2</sup>、<i>R<sub>x</sub></i>(<i>τ</i>)、<i>μ<sub>y</sub></i>、<i>R<sub>xy</sub></i>(<i>τ</i>)</span> 和 <span class="math"><i>C<sub>xy</sub></i>(<i>τ</i>)</span>。</p>
       <details class="sol-box">
         <summary>查看分步推导</summary>
         <div class="sol-body">
-          <div class="math-block">
-            <strong>(1)</strong> <i>μ<sub>x</sub></i> = <span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span><i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)·<span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><i>dφ</i> = <strong>0</strong><br>
-            <strong>(2)</strong> <i>σ<sub>x</sub></i><sup>2</sup> = <i>E</i>[<i>A</i><sup>2</sup>sin<sup>2</sup>(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)] = <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[1−cos(2<i>ω</i><sub>0</sub><i>t</i>+2<i>φ</i>)] = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span></strong><br>
-            <strong>(3)</strong> <i>R<sub>x</sub></i>(<i>τ</i>) = <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[cos(<i>ω</i><sub>0</sub><i>τ</i>)−cos(<i>ω</i><sub>0</sub>(2<i>t</i>−<i>τ</i>)+2<i>φ</i>)] = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span>cos(<i>ω</i><sub>0</sub><i>τ</i>)</strong><br>
-            <strong>(4)</strong> <i>μ<sub>y</sub></i> = <i>E</i>[<i>B</i>]·<i>E</i>[sin(<i>ω</i><sub>0</sub><i>t</i>)] = <strong>0</strong><br>
-            <strong>(5)</strong> <i>R<sub>xy</sub></i>(<i>τ</i>) = <i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong>；<i>C<sub>xy</sub></i>(<i>τ</i>) = <i>R<sub>xy</sub></i>(<i>τ</i>)−<i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong>
-          </div>
-          <div class="callout callout-warn" style="margin-bottom:0;font-size:12px;">
-            <strong>易错 &amp; 勘误：</strong>积化和差 <span class="math">sin<i>α</i>sin<i>β</i>=<span class="frac"><span class="num">1</span><span class="den">2</span></span>[cos(<i>α</i>−<i>β</i>)−cos(<i>α</i>+<i>β</i>)]</span>。原 PPT P30 计算 (4) 时将 <span class="math"><i>y</i>(<i>t</i>)=<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)</span> 笔误写为 <span class="math"><i>B</i>cos(<i>ω</i><sub>0</sub><i>t</i>)</span>，不影响结果 <i>μ<sub>y</sub></i>=0。
-          </div>
+<div class="math-block">
+  <strong>① <i>x</i>(<i>t</i>) 的均值 <i>μ<sub>x</sub></i>：</strong><br>
+  <i>μ<sub>x</sub></i> = <i>E</i>[<i>x</i>(<i>t</i>)] = ∫<i>x</i>(<i>t</i>)<i>p</i>(<i>x</i>)<i>dx</i> = <span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span> <i>A</i> sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)<i>p</i>(<i>φ</i>)<i>dφ</i> = <span class="frac"><span class="num"><i>A</i></span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span> sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)<i>dφ</i> = <strong>0</strong><br>
+  <strong>(2) <i>x</i>(<i>t</i>) 的方差 <i>σ<sub>x</sub></i><sup>2</sup>：</strong><br>
+  <i>σ<sub>x</sub></i><sup>2</sup> = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <i>E</i>[<i>A</i><sup>2</sup>sin<sup>2</sup>(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)] = <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[1 − cos(2<i>ω</i><sub>0</sub><i>t</i>+2<i>φ</i>)]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;= <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span> − <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span> cos(2<i>ω</i><sub>0</sub><i>t</i>+2<i>φ</i>)<i>dφ</i> = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span></strong><br>
+  <strong>(3) <i>x</i>(<i>t</i>) 的自相关函数 <i>R<sub>x</sub></i>(<i>τ</i>)：</strong><br>
+  <i>R<sub>x</sub></i>(<i>τ</i>) = <i>E</i>[<i>x</i>(<i>t</i>)<i>x</i>(<i>t</i>−<i>τ</i>)] = <i>E</i>[<i>A</i>sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)<i>A</i>sin(<i>ω</i><sub>0</sub>(<i>t</i>−<i>τ</i>)+<i>φ</i>)] = <i>A</i><sup>2</sup><i>E</i>[sin(<i>ω</i><sub>0</sub><i>t</i>+<i>φ</i>)sin(<i>ω</i><sub>0</sub>(<i>t</i>−<i>τ</i>)+<i>φ</i>)]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;= <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><i>E</i>[cos(<i>ω</i><sub>0</sub><i>τ</i>) − cos(<i>ω</i><sub>0</sub>(2<i>t</i>−<i>τ</i>)+2<i>φ</i>)]<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;= <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span>cos(<i>ω</i><sub>0</sub><i>τ</i>) − <span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">2<i>π</i></span><span class="sym">∫</span><span class="sub">0</span></span> cos(<i>ω</i><sub>0</sub>(2<i>t</i>−<i>τ</i>)+2<i>φ</i>)<i>dφ</i> = <strong><span class="frac"><span class="num"><i>A</i><sup>2</sup></span><span class="den">2</span></span>cos(<i>ω</i><sub>0</sub><i>τ</i>)</strong>&nbsp;&nbsp;（第二项积分结果为零）<br>
+  <strong>(4) <i>y</i>(<i>t</i>) 的均值 <i>μ<sub>y</sub></i>：</strong>因为 <i>y</i>(<i>t</i>) 的幅值 <i>B</i> 是高斯分布，其均值为零，方差为 1，得：<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<i>μ<sub>y</sub></i> = <i>E</i>[<i>y</i>(<i>t</i>)] = <i>E</i>[<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)] = <i>E</i>[<i>B</i>]<i>E</i>[sin(<i>ω</i><sub>0</sub><i>t</i>)] = <strong>0</strong><br>
+  <strong>(5) 互相关函数 <i>R<sub>xy</sub></i>(<i>τ</i>) 和互协方差函数 <i>C<sub>xy</sub></i>(<i>τ</i>)：</strong>因为 <i>B</i> 和 <i>φ</i> 相互独立，可得：<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<i>R<sub>xy</sub></i>(<i>τ</i>) = <i>E</i>[<i>x</i>(<i>t</i>−<i>τ</i>)<i>y</i>(<i>t</i>)] = <i>E</i>[<i>A</i>sin(<i>ω</i><sub>0</sub>(<i>t</i>−<i>τ</i>)+<i>φ</i>)<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)] = <i>E</i>[<i>A</i>sin(<i>ω</i><sub>0</sub>(<i>t</i>−<i>τ</i>)+<i>φ</i>)]<i>E</i>[<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>)] = <i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;<i>C<sub>xy</sub></i>(<i>τ</i>) = <i>R<sub>xy</sub></i>(<i>τ</i>) − <i>μ<sub>x</sub>μ<sub>y</sub></i> = <strong>0</strong>
+</div>
+<div class="callout callout-warn" style="margin-bottom:0;font-size:12.5px;">
+  <strong>易错 &amp; 原 PPT 笔误提示：</strong>① 积化和差公式 <span class="math">sin<i>α</i>sin<i>β</i> = <span class="frac"><span class="num">1</span><span class="den">2</span></span>[cos(<i>α</i>−<i>β</i>)−cos(<i>α</i>+<i>β</i>)]</span>。② PPT P28 第二行漏印 <i>t</i>（已于第三行补齐）；P29 倒数第二行误印为 cos(<i>ω</i><sub>0</sub><i>t</i>)（最终结果正确为 cos(<i>ω</i><sub>0</sub><i>τ</i>)）；P30 (4) 将 <i>y</i>(<i>t</i>)=<i>B</i>sin(<i>ω</i><sub>0</sub><i>t</i>) 笔误写为 <i>B</i>cos(<i>ω</i><sub>0</sub><i>t</i>)，不影响结果 <i>μ<sub>y</sub></i>=0。
+</div>
         </div>
       </details>
     </article>
@@ -1851,40 +2026,47 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">已知随机噪声 <i>x</i>(<i>t</i>) 的自相关函数 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>)=<i>σ</i><sup>2</sup>exp(−<i>β</i>|<i>τ</i>|)</span>（<i>β</i> &gt; 0），求功率谱密度函数 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)</span> 和功率 <span class="math"><i>P<sub>x</sub></i></span>。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（微弱信号 PDF P36 原题）：</strong>随机噪声 <i>x</i>(<i>t</i>) 的自相关函数为 <span class="math"><i>R<sub>x</sub></i>(<i>τ</i>) = <i>σ</i><sup>2</sup> exp(−<i>β</i>|<i>τ</i>|)</span>（<i>β</i> &gt; 0），求其<strong>功率谱密度函数 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)</span></strong> 和<strong>功率 <span class="math"><i>P<sub>x</sub></i></span></strong>。</p>
       <details class="sol-box">
         <summary>查看解答与图形</summary>
         <div class="sol-body">
-          <div class="math-block">
-            <strong>1. 功率谱密度：</strong><br>
-            <i>S<sub>x</sub></i>(<i>ω</i>) = <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">0</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>e</i><sup>(<i>β</i>−<i>jω</i>)<i>τ</i></sup><i>dτ</i> + <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−(<i>β</i>+<i>jω</i>)<i>τ</i></sup><i>dτ</i> = <strong><span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span></strong><br>
-            <strong>2. 噪声功率：</strong><br>
-            · 积分法：<i>P<sub>x</sub></i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span><i>dω</i> = <strong><i>σ</i><sup>2</sup></strong><br>
-            · 捷径法：<i>P<sub>x</sub></i> = <i>R<sub>x</sub></i>(0) = <strong><i>σ</i><sup>2</sup></strong>
-          </div>
-          <div class="svg-box">
-            <svg viewBox="0 0 220 105" xmlns="http://www.w3.org/2000/svg" width="195">
-              <line x1="20" y1="84" x2="205" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <line x1="110" y1="98" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <path d="M26,82 C65,80 92,68 110,22 C128,68 155,80 194,82" fill="none" stroke="#1e3a5f" stroke-width="2.2"/>
-              <text x="116" y="25" font-size="11" font-weight="700" fill="#1e3a5f">σ²</text>
-              <text x="195" y="98" font-size="11" fill="#334155">τ</text>
-            </svg>
-            <div class="svg-cap">双边指数 Rx(τ) = σ²e<sup>−β|τ|</sup></div>
-          </div>
-          <div class="svg-box">
-            <svg viewBox="0 0 220 105" xmlns="http://www.w3.org/2000/svg" width="195">
-              <line x1="20" y1="84" x2="205" y2="84" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <line x1="110" y1="98" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#ax)"/>
-              <path d="M26,80 C68,77 88,60 98,36 C104,22 107,20 110,20 C113,20 116,22 122,36 C132,60 152,77 194,80" fill="none" stroke="#2563eb" stroke-width="2.2"/>
-              <text x="116" y="22" font-size="11" font-weight="700" fill="#2563eb">2σ²/β</text>
-              <text x="195" y="98" font-size="11" fill="#334155">ω</text>
-            </svg>
-            <div class="svg-cap">功率谱密度 Sx(ω) = 2σ²β/(ω²+β²)</div>
-          </div>
-          <div class="callout callout-tip" style="margin-bottom:0;font-size:12px;">
-            <strong>PPT P36 结论提示：</strong>傅氏变换对 <span class="math"><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ⟷ <span class="frac"><span class="num">2<i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span></span>（例题 5 直接对应）。
-          </div>
+<div class="math-block">
+  <strong>1. 功率谱密度函数 <i>S<sub>x</sub></i>(<i>ω</i>)：</strong><br>
+  <i>S<sub>x</sub></i>(<i>ω</i>) = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>σ</i><sup>2</sup>exp(−<i>β</i>|<i>τ</i>|)<i>e</i><sup>−<i>jωτ</i></sup><i>dτ</i> = <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">0</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>e</i><sup>(<i>β</i>−<i>jω</i>)<i>τ</i></sup><i>dτ</i> + <i>σ</i><sup>2</sup><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> <i>e</i><sup>−(<i>β</i>+<i>jω</i>)<i>τ</i></sup><i>dτ</i><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;= <i>σ</i><sup>2</sup>(<span class="frac"><span class="num">1</span><span class="den"><i>β</i>−<i>jω</i></span></span> + <span class="frac"><span class="num">1</span><span class="den"><i>β</i>+<i>jω</i></span></span>) = <strong><span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup> + <i>β</i><sup>2</sup></span></span></strong><br>
+  <strong>2. 功率 <i>P<sub>x</sub></i>（两种方法）：</strong><br>
+  · 积分法：<i>P<sub>x</sub></i> = <i>E</i>[<i>x</i><sup>2</sup>(<i>t</i>)] = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <span class="frac"><span class="num">2<i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span><i>dω</i> = <span class="frac"><span class="num"><i>σ</i><sup>2</sup><i>β</i></span><span class="den"><i>π</i></span></span>[<span class="frac"><span class="num">1</span><span class="den"><i>β</i></span></span>tan<sup>−1</sup><span class="frac"><span class="num"><i>ω</i></span><span class="den"><i>β</i></span></span>]<sub>−∞</sub><sup>∞</sup> = <strong><i>σ</i><sup>2</sup></strong><br>
+  · 或利用 <i>P<sub>x</sub></i> = <i>R<sub>x</sub></i>(0) 直接由自相关函数 <i>R<sub>x</sub></i>(<i>τ</i>) 求得 <strong><i>P<sub>x</sub></i> = <i>σ</i><sup>2</sup></strong>
+</div>
+<div class="svg-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;">
+  <div class="svg-box" style="margin:0;">
+    <svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" width="200">
+      <defs><marker id="c3a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker></defs>
+      <line x1="20" y1="88" x2="205" y2="88" stroke="#475569" stroke-width="1.4" marker-end="url(#c3a1)"/>
+      <line x1="110" y1="104" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#c3a1)"/>
+      <path d="M26,86 C65,84 92,72 110,24 C128,72 155,84 194,86" fill="none" stroke="#1e3a5f" stroke-width="2.2"/>
+      <text x="116" y="27" font-size="11" font-weight="700" fill="#1e3a5f">σ²</text>
+      <text x="116" y="14" font-size="10.5" font-style="italic" fill="#334155">Rx(τ)</text>
+      <text x="195" y="102" font-size="11" fill="#334155">τ</text>
+    </svg>
+    <div class="svg-cap">PPT P36 · 双边指数 R<sub>x</sub>(τ) = σ²e<sup>−β|τ|</sup></div>
+  </div>
+  <div class="svg-box" style="margin:0;">
+    <svg viewBox="0 0 220 112" xmlns="http://www.w3.org/2000/svg" width="200">
+      <defs><marker id="c3a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#475569"/></marker></defs>
+      <line x1="20" y1="88" x2="205" y2="88" stroke="#475569" stroke-width="1.4" marker-end="url(#c3a2)"/>
+      <line x1="110" y1="104" x2="110" y2="10" stroke="#475569" stroke-width="1.4" marker-end="url(#c3a2)"/>
+      <path d="M26,84 C68,81 88,64 98,38 C104,24 107,22 110,22 C113,22 116,24 122,38 C132,64 152,81 194,84" fill="none" stroke="#2563eb" stroke-width="2.2"/>
+      <text x="116" y="24" font-size="11" font-weight="700" fill="#2563eb">2σ²/β</text>
+      <text x="116" y="12" font-size="10.5" font-style="italic" fill="#334155">Sx(ω)</text>
+      <text x="195" y="102" font-size="11" fill="#334155">ω</text>
+    </svg>
+    <div class="svg-cap">PPT P36 · 功率谱密度 S<sub>x</sub>(ω) = 2σ²β/(ω²+β²)</div>
+  </div>
+</div>
+<div class="callout callout-info" style="margin-bottom:0;font-size:12.5px;">
+  <strong>PPT P36 结论提示：</strong>傅氏变换对 <span class="math"><i>e</i><sup>−<i>β</i>|<i>τ</i>|</sup> ⟷ <span class="frac"><span class="num">2<i>β</i></span><span class="den"><i>ω</i><sup>2</sup>+<i>β</i><sup>2</sup></span></span></span>（例题 5 反变换直接对应）。
+</div>
         </div>
       </details>
     </article>
@@ -1901,38 +2083,40 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">白噪声 <i>x</i>(<i>t</i>) 输入一阶 <i>RC</i> 低通滤波器，<span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>，求输出 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>总功率 <span class="math"><i>P<sub>y</sub></i></span></strong>。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（微弱信号 PDF P49 原题）：</strong>白噪声 <i>x</i>(<i>t</i>) 输入到一阶 <i>RC</i> 低通滤波器电路，<i>x</i>(<i>t</i>) 的功率谱密度为 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) = <i>N</i><sub>0</sub>/2</span>，求滤波器输出 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>总功率 <span class="math"><i>P<sub>y</sub></i></span></strong>。</p>
       <details class="sol-box">
         <summary>查看电路图与求解</summary>
         <div class="sol-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 260 112" xmlns="http://www.w3.org/2000/svg" width="230">
-              <circle cx="24" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
-              <text x="10" y="24" font-size="12" font-weight="700" fill="#1e3a5f">x(t)</text>
-              <line x1="27" y1="36" x2="72" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
-              <rect x="72" y="26" width="52" height="20" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
-              <text x="98" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">R</text>
-              <line x1="124" y1="36" x2="220" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
-              <circle cx="170" cy="36" r="3" fill="#1e3a5f"/>
-              <circle cx="223" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
-              <text x="210" y="24" font-size="12" font-weight="700" fill="#1e3a5f">y(t)</text>
-              <line x1="170" y1="36" x2="170" y2="62" stroke="#1e3a5f" stroke-width="1.8"/>
-              <line x1="154" y1="62" x2="186" y2="62" stroke="#1e3a5f" stroke-width="2.2"/>
-              <line x1="154" y1="71" x2="186" y2="71" stroke="#1e3a5f" stroke-width="2.2"/>
-              <text x="195" y="71" font-size="12" font-weight="700" fill="#1e3a5f">C</text>
-              <line x1="170" y1="71" x2="170" y2="92" stroke="#1e3a5f" stroke-width="1.8"/>
-              <line x1="156" y1="92" x2="184" y2="92" stroke="#1e3a5f" stroke-width="2.2"/>
-              <line x1="161" y1="98" x2="179" y2="98" stroke="#1e3a5f" stroke-width="1.8"/>
-              <line x1="166" y1="104" x2="174" y2="104" stroke="#1e3a5f" stroke-width="1.4"/>
-            </svg>
-            <div class="svg-cap">一阶 RC 无源低通滤波电路</div>
-          </div>
-          <div class="math-block">
-            <strong>1.</strong> <i>H</i>(<i>ω</i>) = <span class="frac"><span class="num">1</span><span class="den">1+<i>jωRC</i></span></span>，|<i>H</i>(<i>ω</i>)| = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">1+(<i>ωRC</i>)<sup>2</sup></span></span></span></span><br>
-            <strong>2.</strong> <i>S<sub>y</sub></i>(<i>ω</i>) = |<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>) = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1+(<i>ωRC</i>)<sup>2</sup></span></span></strong><br>
-            <strong>3.</strong> 做变量置换 <i>u</i> = <i>ωRC</i>，则 <i>du</i> = <i>RC dω</i>，得：<br>
-            <i>P<sub>y</sub></i> = <i>R<sub>y</sub></i>(0) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num"><i>du</i></span><span class="den">1+<i>u</i><sup>2</sup></span></span> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span>[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>RC</i></span></span></strong>
-          </div>
+<div class="svg-box" style="max-width:290px;margin:0 auto 10px;">
+  <svg viewBox="0 0 260 112" xmlns="http://www.w3.org/2000/svg" width="240">
+    <circle cx="24" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="10" y="24" font-size="12" font-weight="700" fill="#1e3a5f">x(t)</text>
+    <line x1="27" y1="36" x2="72" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+    <rect x="72" y="26" width="52" height="20" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="98" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">R</text>
+    <line x1="124" y1="36" x2="220" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+    <circle cx="170" cy="36" r="3" fill="#1e3a5f"/>
+    <circle cx="223" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="210" y="24" font-size="12" font-weight="700" fill="#1e3a5f">y(t)</text>
+    <line x1="170" y1="36" x2="170" y2="62" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="154" y1="62" x2="186" y2="62" stroke="#1e3a5f" stroke-width="2.2"/>
+    <line x1="154" y1="71" x2="186" y2="71" stroke="#1e3a5f" stroke-width="2.2"/>
+    <text x="195" y="71" font-size="12" font-weight="700" fill="#1e3a5f">C</text>
+    <line x1="170" y1="71" x2="170" y2="92" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="156" y1="92" x2="184" y2="92" stroke="#1e3a5f" stroke-width="2.2"/>
+    <line x1="161" y1="98" x2="179" y2="98" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="166" y1="104" x2="174" y2="104" stroke="#1e3a5f" stroke-width="1.4"/>
+  </svg>
+  <div class="svg-cap">PPT P49 · 一阶 RC 无源低通滤波电路</div>
+</div>
+<div class="math-block">
+  <strong>1. 频率响应：</strong><i>H</i>(<i>ω</i>) = <span class="frac"><span class="num">1</span><span class="den">1 + <i>jωRC</i></span></span>&nbsp;&nbsp;&nbsp;&nbsp; |<i>H</i>(<i>ω</i>)| = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">1 + (<i>ωRC</i>)<sup>2</sup></span></span></span></span><br>
+  <strong>2. 输出功率谱密度：</strong><i>S<sub>y</sub></i>(<i>ω</i>) = |<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>) = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1 + (<i>ωRC</i>)<sup>2</sup></span></span></strong><br>
+  <strong>3. 输出总功率：</strong><br>
+  <i>P<sub>y</sub></i> = <i>R<sub>y</sub></i>(0) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <span class="frac"><span class="num"><i>dω</i></span><span class="den">1 + (<i>ωRC</i>)<sup>2</sup></span></span><br>
+  做变量置换 <i>u</i> = <i>ωRC</i>，则 <i>du</i> = <i>RC dω</i>，得：<br>
+  <i>P<sub>y</sub></i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <span class="frac"><span class="num"><i>du</i></span><span class="den">1 + <i>u</i><sup>2</sup></span></span> = <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>πRC</i></span></span>[tan<sup>−1</sup><i>u</i>]<sub>−∞</sub><sup>+∞</sup> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>RC</i></span></span></strong>
+</div>
         </div>
       </details>
     </article>
@@ -1949,16 +2133,19 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">零均值高斯白噪声 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>，系统 <span class="math"><i>h</i>(<i>t</i>)={<i>e</i><sup>−<i>t</i></sup>, <i>t</i>≥0 ; 0, <i>t</i>&lt;0}</span>。求输出 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>自相关函数 <span class="math"><i>R<sub>y</sub></i>(<i>τ</i>)</span></strong>。<span style="font-size:12px;color:var(--text-muted);">（PPT P50 解答同时给出了功率与均值）</span></p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（微弱信号 PDF P50 原题）：</strong>设输入噪声 <i>x</i>(<i>t</i>) 为零均值高斯分布的白噪声，其功率谱密度 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) = <i>N</i><sub>0</sub>/2</span>，系统的冲激响应函数为：<span class="math"><i>h</i>(<i>t</i>) = { <i>e</i><sup>−<i>t</i></sup>, <i>t</i> ≥ 0 ; 0, <i>t</i> &lt; 0 }</span>。求输出噪声 <i>y</i>(<i>t</i>) 的<strong>功率谱密度 <span class="math"><i>S<sub>y</sub></i>(<i>ω</i>)</span></strong> 和<strong>自相关函数 <span class="math"><i>R<sub>y</sub></i>(<i>τ</i>)</span></strong>。<span style="font-size:12.5px;color:var(--text-muted);">（PPT P50 解答同时给出了 <i>y</i>(<i>t</i>) 的功率与均值）</span></p>
       <details class="sol-box">
         <summary>查看求解步骤</summary>
         <div class="sol-body">
-          <div class="math-block">
-            <strong>1.</strong> <i>H</i>(<i>jω</i>) = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><i>e</i><sup>−<i>t</i></sup><i>e</i><sup>−<i>jωt</i></sup><i>dt</i> = <span class="frac"><span class="num">1</span><span class="den">1+<i>jω</i></span></span> ⇒ |<i>H</i>(<i>jω</i>)|<sup>2</sup> = <span class="frac"><span class="num">1</span><span class="den">1+<i>ω</i><sup>2</sup></span></span><br>
-            <strong>2.</strong> <i>S<sub>y</sub></i>(<i>ω</i>) = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">2(1+<i>ω</i><sup>2</sup>)</span></span></strong><br>
-            <strong>3.</strong> <i>R<sub>y</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1+<i>ω</i><sup>2</sup></span></span><i>e</i><sup><i>jωτ</i></sup><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4</span></span><i>e</i><sup>−|<i>τ</i>|</sup></strong><br>
-            <strong>4.</strong> 功率：<i>E</i>[<i>y</i><sup>2</sup>(<i>t</i>)] = <i>R<sub>y</sub></i>(0) = <strong><i>N</i><sub>0</sub>/4</strong>；均值：<i>μ<sub>y</sub></i> = <i>μ<sub>x</sub>H</i>(0) = <strong>0</strong>
-          </div>
+<div class="math-block">
+  <strong>解：</strong><br>
+  <i>H</i>(<i>jω</i>) = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> <i>e</i><sup>−<i>t</i></sup><i>e</i><sup>−<i>jωt</i></sup><i>dt</i> = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> <i>e</i><sup>−<i>t</i>(1+<i>jω</i>)</sup><i>dt</i> = <span class="frac"><span class="num">1</span><span class="den">1 + <i>jω</i></span></span><br>
+  |<i>H</i>(<i>jω</i>)|<sup>2</sup> = <i>H</i>(<i>jω</i>)<i>H</i>*(<i>jω</i>) = <span class="frac"><span class="num">1</span><span class="den">(1+<i>jω</i>)(1−<i>jω</i>)</span></span> = <span class="frac"><span class="num">1</span><span class="den">1 + <i>ω</i><sup>2</sup></span></span><br>
+  <i>S<sub>y</sub></i>(<i>ω</i>) = |<i>H</i>(<i>ω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>) = <span class="frac"><span class="num">1</span><span class="den">1+<i>ω</i><sup>2</sup></span></span> × <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">2</span></span> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">2(1+<i>ω</i><sup>2</sup>)</span></span></strong><br>
+  <i>R<sub>y</sub></i>(<i>τ</i>) = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>S<sub>y</sub></i>(<i>ω</i>)<i>e</i><sup><i>jωτ</i></sup><i>dω</i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <span class="frac"><span class="num"><i>N</i><sub>0</sub>/2</span><span class="den">1+<i>ω</i><sup>2</sup></span></span><i>e</i><sup><i>jωτ</i></sup><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4</span></span><i>e</i><sup>−|<i>τ</i>|</sup></strong><br>
+  <strong><i>y</i>(<i>t</i>) 的功率：</strong><i>E</i>[<i>y</i><sup>2</sup>(<i>t</i>)] = <i>R<sub>y</sub></i>(0) = <strong><i>N</i><sub>0</sub>/4</strong><br>
+  <strong><i>y</i>(<i>t</i>) 的均值：</strong><i>μ<sub>y</sub></i> = <i>E</i>[<i>y</i>(<i>t</i>)] = <i>E</i>[<span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>h</i>(<i>t</i>−<i>τ</i>)<i>x</i>(<i>τ</i>)<i>dτ</i>] = <i>μ<sub>x</sub>H</i>(0) = <strong>0</strong>
+</div>
         </div>
       </details>
     </article>
@@ -1975,62 +2162,112 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">
-        <strong>【例1-7】</strong>求一阶 <i>RC</i> 无源低通滤波器等效噪声带宽 <i>B<sub>e</sub></i> 及与 −3dB 带宽 <i>B</i><sub>0</sub> 关系。<br>
-        <strong>【例1-8】</strong>求一阶有源低通滤波电路的 <i>B<sub>e</sub></i>；输入白噪声 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span> 时求输出 <i>y</i>(<i>t</i>) 的功率。
-      </p>
+      <p style="margin:4px 0 6px;font-size:13.5px;">
+  <strong>【例1-7（微弱信号 PDF P61–62 原题）】</strong>一阶 <i>RC</i> 低通滤波器电路如图，求其等效噪声带宽 <i>B<sub>e</sub></i>，并与 −3dB 带宽 <i>B</i><sub>0</sub> 比较。<br>
+  <strong>【例1-8（微弱信号 PDF P63–64 原题）】</strong>一阶有源低通滤波电路如图，求其等效噪声带宽 <i>B<sub>e</sub></i>。若输入 <i>x</i>(<i>t</i>) 为白噪声，<span class="math"><i>S<sub>x</sub></i>(<i>ω</i>) = <i>N</i><sub>0</sub>/2</span>，试求电路输出 <i>y</i>(<i>t</i>) 的功率。
+</p>
       <details class="sol-box">
         <summary>查看电路图、原式推导与勘误提醒</summary>
         <div class="sol-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 320 148" xmlns="http://www.w3.org/2000/svg" width="285">
-              <rect x="130" y="10" width="124" height="58" rx="18" fill="none" stroke="#64748b" stroke-dasharray="4 3" stroke-width="1.2"/>
-              <text x="242" y="24" font-size="11" font-weight="700" fill="#475569">Z2</text>
-              <circle cx="20" cy="84" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
-              <text x="10" y="72" font-size="11.5" font-weight="700" fill="#1e3a5f">x(t)</text>
-              <line x1="23" y1="84" x2="54" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
-              <rect x="54" y="75" width="44" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.7"/>
-              <text x="76" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R1</text>
-              <line x1="98" y1="84" x2="152" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
-              <circle cx="122" cy="84" r="2.8" fill="#1e3a5f"/>
-              <polyline points="122,84 122,52 162,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-              <rect x="162" y="43" width="50" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
-              <text x="187" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R2</text>
-              <polyline points="212,52 256,52 256,96" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-              <polyline points="122,52 122,26 182,26" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-              <line x1="182" y1="15" x2="182" y2="37" stroke="#1e3a5f" stroke-width="2"/>
-              <line x1="191" y1="15" x2="191" y2="37" stroke="#1e3a5f" stroke-width="2"/>
-              <text x="187" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a5f">C</text>
-              <polyline points="191,26 256,26 256,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-              <polygon points="152,68 152,124 226,96" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
-              <text x="160" y="88" font-size="14" font-weight="700" fill="#1e3a5f">−</text>
-              <text x="160" y="112" font-size="13" font-weight="700" fill="#1e3a5f">+</text>
-              <polyline points="152,108 122,108 122,126" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
-              <line x1="109" y1="126" x2="135" y2="126" stroke="#1e3a5f" stroke-width="2"/>
-              <line x1="114" y1="132" x2="130" y2="132" stroke="#1e3a5f" stroke-width="1.6"/>
-              <line x1="226" y1="96" x2="294" y2="96" stroke="#1e3a5f" stroke-width="1.8"/>
-              <circle cx="256" cy="96" r="2.8" fill="#1e3a5f"/>
-              <circle cx="297" cy="96" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
-              <text x="284" y="85" font-size="11.5" font-weight="700" fill="#1e3a5f">y(t)</text>
-            </svg>
-            <div class="svg-cap">例1-8 一阶有源运放低通滤波电路</div>
-          </div>
-          <div class="math-block">
-            <strong>【例1-7 解答】</strong><i>A</i><sub>0</sub>=1，<i>B<sub>e</sub></i> = <span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>RC</i></span></span> (rad/s) = <span class="frac"><span class="num">1</span><span class="den">4<i>RC</i></span></span> (Hz)<br>
-            <i>B</i><sub>0</sub> = <span class="frac"><span class="num">1</span><span class="den"><i>RC</i></span></span> (rad/s) ⇒ <strong><i>B<sub>e</sub></i> = <i>B</i><sub>0</sub><i>π</i>/2 = 1.57<i>B</i><sub>0</sub></strong>
-          </div>
-          <div class="math-block">
-            <strong>【例1-8 解答（PPT P63–64 原式）】</strong><br>
-            <i>H</i>(<i>jω</i>) = −<span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>1</sub></span></span>×<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span> = −<i>A</i><sub>0</sub>×<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span>（<i>A</i><sub>0</sub>=<i>R</i><sub>2</sub>/<i>R</i><sub>1</sub>）<br>
-            <i>B<sub>e</sub></i> = <strong><span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>R</i><sub>2</sub><i>C</i></span></span> (rad/s)</strong> = <strong><span class="frac"><span class="num">1</span><span class="den">4<i>R</i><sub>2</sub><i>C</i></span></span> (Hz)</strong><br>
-            <i>P<sub>y</sub></i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span><i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span>|<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">4<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span><span class="frac"><span class="num">1</span><span class="den">1+(<i>ωR</i><sub>2</sub><i>C</i>)<sup>2</sup></span></span><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">8<i>R</i><sub>2</sub><i>C</i></span></span></strong><br>
-            将以 Hz 表示的 <i>B<sub>e</sub></i> 代入得：<strong><i>P<sub>y</sub></i> = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub> / 2</strong>（使用条件：<i>x</i>(<i>t</i>) 为白噪声）
-          </div>
-          <div class="callout callout-warn" style="margin-bottom:0;font-size:12px;">
-            <strong>⚠️ 原课件前后系数核对提醒：</strong><br>
-            原课件 PDF P60 与 P64 将 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>−∞</sub><sup>∞</sup></span> 改为 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>0</sub><sup>∞</sup></span> 时<strong>漏乘了偶函数对称因子 2</strong>，故印为 <span class="math"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(8<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub>/2</span>。<br>
-            同一份 PPT 的 P49（<i>A</i><sub>0</sub>=1）保留了 <span class="math">∫<sub>−∞</sub><sup>∞</sup></span> 完整双边积分，结果为 <span class="math"><i>N</i><sub>0</sub>/(4<i>RC</i>)</span>（对应 <span class="math"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(4<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub></span>）。考场作答时请写清积分上下限与双边谱 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>。
-          </div>
+<div class="svg-row" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:10px;">
+<div class="svg-box">
+  <svg viewBox="0 0 260 112" xmlns="http://www.w3.org/2000/svg" width="230">
+    <circle cx="24" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="10" y="24" font-size="12" font-weight="700" fill="#1e3a5f">x(t)</text>
+    <line x1="27" y1="36" x2="72" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+    <rect x="72" y="26" width="52" height="20" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="98" y="19" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a5f">R</text>
+    <line x1="124" y1="36" x2="220" y2="36" stroke="#1e3a5f" stroke-width="1.8"/>
+    <circle cx="170" cy="36" r="3" fill="#1e3a5f"/>
+    <circle cx="223" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="210" y="24" font-size="12" font-weight="700" fill="#1e3a5f">y(t)</text>
+    <line x1="170" y1="36" x2="170" y2="62" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="154" y1="62" x2="186" y2="62" stroke="#1e3a5f" stroke-width="2.2"/>
+    <line x1="154" y1="71" x2="186" y2="71" stroke="#1e3a5f" stroke-width="2.2"/>
+    <text x="195" y="71" font-size="12" font-weight="700" fill="#1e3a5f">C</text>
+    <line x1="170" y1="71" x2="170" y2="92" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="156" y1="92" x2="184" y2="92" stroke="#1e3a5f" stroke-width="2.2"/>
+    <line x1="161" y1="98" x2="179" y2="98" stroke="#1e3a5f" stroke-width="1.8"/>
+    <line x1="166" y1="104" x2="174" y2="104" stroke="#1e3a5f" stroke-width="1.4"/>
+  </svg>
+  <div class="svg-cap">PPT P61 · 例1-7 一阶 RC 低通滤波器电路</div>
+</div><div class="svg-box">
+  <svg viewBox="0 0 260 156" xmlns="http://www.w3.org/2000/svg" width="235">
+    <defs><marker id="bwAx" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="#334155"/></marker></defs>
+    <line x1="46" y1="126" x2="240" y2="126" stroke="#334155" stroke-width="1.5" marker-end="url(#bwAx)"/>
+    <line x1="56" y1="136" x2="56" y2="14" stroke="#334155" stroke-width="1.5" marker-end="url(#bwAx)"/>
+    <text x="64" y="21" font-size="11.5" font-weight="700" fill="#1e3a5f">|H(jω)|</text>
+    <text x="41" y="40" font-size="11" fill="#334155">1</text>
+    <text x="20" y="70" font-size="10.5" fill="#2563eb" font-weight="700">0.707</text>
+    <text x="42" y="138" font-size="10.5" fill="#334155">O</text>
+    <text x="234" y="140" font-size="11.5" font-style="italic" fill="#334155">ω</text>
+    <!-- Curve -->
+    <path d="M56,36 C96,36 122,42 140,66 C160,92 174,108 192,126" fill="none" stroke="#1e3a5f" stroke-width="2.4"/>
+    <!-- -3dB point B0 -->
+    <line x1="56" y1="66" x2="140" y2="66" stroke="#2563eb" stroke-dasharray="4 3" stroke-width="1.4"/>
+    <line x1="140" y1="66" x2="140" y2="126" stroke="#2563eb" stroke-dasharray="4 3" stroke-width="1.4"/>
+    <text x="132" y="141" font-size="11" font-weight="700" fill="#2563eb">B0</text>
+    <!-- Be marker -->
+    <line x1="176" y1="108" x2="176" y2="126" stroke="#dc2626" stroke-dasharray="4 3" stroke-width="1.4"/>
+    <text x="169" y="141" font-size="11" font-weight="700" fill="#dc2626">Be</text>
+  </svg>
+  <div class="svg-cap">PPT P62 · −3dB 带宽 B<sub>0</sub> 与等效噪声带宽 B<sub>e</sub>（B<sub>e</sub>=1.57B<sub>0</sub>）</div>
+</div>
+</div>
+<div class="math-block">
+  <strong>【例1-7 解答（PPT P61–62 原式）】</strong><br>
+  <i>H</i>(<i>jω</i>) = <span class="frac"><span class="num">1</span><span class="den">1 + <i>jωRC</i></span></span>&nbsp;&nbsp;&nbsp;&nbsp;|<i>H</i>(<i>jω</i>)| = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">1 + (<i>ωRC</i>)<sup>2</sup></span></span></span></span>，直流增益 <i>A</i><sub>0</sub> = 1<br>
+  <i>B<sub>e</sub></i> = <span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> [<span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">1+(<i>ωRC</i>)<sup>2</sup></span></span></span></span>]<sup>2</sup><i>dω</i> = <strong><span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>RC</i></span></span> (rad/s)</strong> = <strong><span class="frac"><span class="num">1</span><span class="den">4<i>RC</i></span></span> (Hz)</strong><br>
+  令 |<i>H</i>(<i>jω</i>)| = 1/√2，得 −3dB 带宽 <i>B</i><sub>0</sub> = <span class="frac"><span class="num">1</span><span class="den"><i>RC</i></span></span> (rad/s) ⇒ <strong><i>B<sub>e</sub></i> = <i>B</i><sub>0</sub><i>π</i>/2 = 1.57<i>B</i><sub>0</sub></strong><br>
+  二阶低通：<i>B<sub>e</sub></i>=1.22<i>B</i><sub>0</sub>；三阶低通：<i>B<sub>e</sub></i>=1.15<i>B</i><sub>0</sub>；四阶低通：<i>B<sub>e</sub></i>=1.13<i>B</i><sub>0</sub>；五阶低通：<i>B<sub>e</sub></i>=1.11<i>B</i><sub>0</sub>。可见，滤波器的阶次越高，<i>B<sub>e</sub></i> 与 <i>B</i><sub>0</sub> 越接近。
+</div>
+<div class="svg-box" style="max-width:340px;margin:10px auto;">
+  <svg viewBox="0 0 320 148" xmlns="http://www.w3.org/2000/svg" width="300">
+    <rect x="130" y="10" width="124" height="58" rx="18" fill="none" stroke="#64748b" stroke-dasharray="4 3" stroke-width="1.2"/>
+    <text x="242" y="24" font-size="11" font-weight="700" fill="#475569">Z2</text>
+    <circle cx="20" cy="84" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
+    <text x="10" y="72" font-size="11.5" font-weight="700" fill="#1e3a5f">x(t)</text>
+    <line x1="23" y1="84" x2="54" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
+    <rect x="54" y="75" width="44" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.7"/>
+    <text x="76" y="70" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R1</text>
+    <line x1="98" y1="84" x2="152" y2="84" stroke="#1e3a5f" stroke-width="1.7"/>
+    <circle cx="122" cy="84" r="2.8" fill="#1e3a5f"/>
+    <polyline points="122,84 122,52 162,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <rect x="162" y="43" width="50" height="18" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.6"/>
+    <text x="187" y="39" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a5f">R2</text>
+    <polyline points="212,52 256,52 256,96" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <polyline points="122,52 122,26 182,26" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <line x1="182" y1="15" x2="182" y2="37" stroke="#1e3a5f" stroke-width="2"/>
+    <line x1="191" y1="15" x2="191" y2="37" stroke="#1e3a5f" stroke-width="2"/>
+    <text x="187" y="13" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a5f">C</text>
+    <polyline points="191,26 256,26 256,52" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <polygon points="152,68 152,124 226,96" fill="#fff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="160" y="88" font-size="14" font-weight="700" fill="#1e3a5f">−</text>
+    <text x="160" y="112" font-size="13" font-weight="700" fill="#1e3a5f">+</text>
+    <polyline points="152,108 122,108 122,126" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <line x1="109" y1="126" x2="135" y2="126" stroke="#1e3a5f" stroke-width="2"/>
+    <line x1="114" y1="132" x2="130" y2="132" stroke="#1e3a5f" stroke-width="1.6"/>
+    <line x1="226" y1="96" x2="294" y2="96" stroke="#1e3a5f" stroke-width="1.8"/>
+    <circle cx="256" cy="96" r="2.8" fill="#1e3a5f"/>
+    <circle cx="297" cy="96" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.7"/>
+    <text x="284" y="85" font-size="11.5" font-weight="700" fill="#1e3a5f">y(t)</text>
+  </svg>
+  <div class="svg-cap">PPT P63 · 例1-8 一阶有源运放低通滤波电路</div>
+</div>
+<div class="math-block">
+  <strong>【例1-8 解答（PPT P63–64 原式）】</strong><br>
+  <i>H</i>(<i>jω</i>) = −<span class="frac"><span class="num"><i>Z</i><sub>2</sub>(<i>jω</i>)</span><span class="den"><i>Z</i><sub>1</sub>(<i>jω</i>)</span></span> = −<span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>1</sub></span></span> × <span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span> = −<i>A</i><sub>0</sub> × <span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span>，<i>A</i><sub>0</sub> = <i>R</i><sub>2</sub>/<i>R</i><sub>1</sub> 为电路的直流增益。<br>
+  <i>B<sub>e</sub></i> = <span class="frac"><span class="num">1</span><span class="den">|<i>A</i><sub>0</sub>|<sup>2</sup></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> |−<span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>1</sub></span></span>×<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span>|<sup>2</sup><i>dω</i> = <strong><span class="frac"><span class="num"><i>π</i></span><span class="den">2<i>R</i><sub>2</sub><i>C</i></span></span> (rad/s)</strong> = <strong><span class="frac"><span class="num">1</span><span class="den">4<i>R</i><sub>2</sub><i>C</i></span></span> (Hz)</strong><br>
+  <strong>电路输出 <i>y</i>(<i>t</i>) 的功率（PPT P64 原式）：</strong><br>
+  <i>P<sub>y</sub></i> = <span class="overline"><i>y</i><sup>2</sup>(<i>t</i>)</span> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">−∞</span></span> <i>S<sub>y</sub></i>(<i>ω</i>)<i>dω</i> = <span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> |<i>H</i>(<i>jω</i>)|<sup>2</sup><i>S<sub>x</sub></i>(<i>ω</i>)<i>dω</i><br>
+  &nbsp;&nbsp;&nbsp;&nbsp;= <span class="frac"><span class="num"><i>N</i><sub>0</sub></span><span class="den">4<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> |−<span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>1</sub></span></span>•<span class="frac"><span class="num">1</span><span class="den">1+<i>jωR</i><sub>2</sub><i>C</i></span></span>|<sup>2</sup><i>dω</i> = <span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">4<i>π</i></span></span><span class="op-stack"><span class="sup">∞</span><span class="sym">∫</span><span class="sub">0</span></span> <span class="frac"><span class="num">1</span><span class="den">1+(<i>ωR</i><sub>2</sub><i>C</i>)<sup>2</sup></span></span><i>dω</i> = <strong><span class="frac"><span class="num"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup></span><span class="den">8<i>R</i><sub>2</sub><i>C</i></span></span></strong><br>
+  将以 Hz 表示的等效噪声带宽 <i>B<sub>e</sub></i> 代入得：<strong><i>P<sub>y</sub></i> = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub> / 2</strong>（使用条件：<i>x</i>(<i>t</i>) 为白噪声）
+</div>
+<div class="callout callout-warn" style="margin-bottom:0;font-size:12.5px;">
+  <strong>⚠️ 原课件前后系数核对提醒（务必看清！）：</strong><br>
+  原课件《微弱信号检测.pdf》P60 与 P64 在将 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>−∞</sub><sup>∞</sup></span> 改为 <span class="math"><span class="frac"><span class="num">1</span><span class="den">2<i>π</i></span></span>∫<sub>0</sub><sup>∞</sup></span> 时<strong>漏乘了偶函数对称因子 2</strong>，故 PPT 原式印为 <span class="math"><i>P<sub>y</sub></i> = <i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(8<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub>/2</span>。<br>
+  而同一份 PPT 的 P49（一阶无源 RC，即 <i>A</i><sub>0</sub>=1）保留了 <span class="math">∫<sub>−∞</sub><sup>∞</sup></span> 完整双边积分，结果为 <span class="math"><i>N</i><sub>0</sub>/(4<i>RC</i>)</span>（对应 <span class="math"><i>N</i><sub>0</sub><i>A</i><sub>0</sub><sup>2</sup>/(4<i>R</i><sub>2</sub><i>C</i>) = <i>A</i><sub>0</sub><sup>2</sup><i>B<sub>e</sub>N</i><sub>0</sub></span>）。考场作答时建议写清积分上下限与双边谱 <span class="math"><i>S<sub>x</sub></i>(<i>ω</i>)=<i>N</i><sub>0</sub>/2</span>。
+</div>
         </div>
       </details>
     </article>
@@ -2051,15 +2288,24 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;"><i>H</i><sub>1</sub>: <span class="math"><i>r<sub>i</sub></i>=<i>m</i>+<i>n<sub>i</sub></i></span>，<i>H</i><sub>0</sub>: <span class="math"><i>r<sub>i</sub></i>=<i>n<sub>i</sub></i></span>（<i>i</i>=1,…,<i>N</i>）。噪声样本是不相关的，且均为方差为 <i>σ</i><sup>2</sup> 零均值的高斯随机变量。推导似然比检验式。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（第三讲 PPT P10–12 原题）：</strong>假定在 <i>H</i><sub>1</sub> 下，源输出恒压 <i>m</i>。在 <i>H</i><sub>0</sub> 下源输出为零。在观测之前，源输出电压被附加噪声污染。我们对输出波形进行每秒 <i>N</i> 次采样并得到 <i>N</i> 个样本。每个噪声样本是方差为 <i>σ</i><sup>2</sup> 的零均值的随机变量 <i>n</i>。在各瞬间的噪声样本均是独立的随机变量，且独立于源的输出。两种假设下的观测量为：<span class="math"><i>H</i><sub>1</sub>: <i>r<sub>i</sub></i> = <i>m</i> + <i>n<sub>i</sub></i></span>，<span class="math"><i>H</i><sub>0</sub>: <i>r<sub>i</sub></i> = <i>n<sub>i</sub></i></span>（<i>i</i>=1,2,…,<i>N</i>）。噪声样本是不相关的，且均为方差为 <i>σ</i><sup>2</sup> 零均值的高斯随机变量。求似然比检验式。</p>
       <details class="sol-box">
         <summary>查看推导过程</summary>
         <div class="sol-body">
-          <div class="math-block">
-            ln<i>Λ</i>(<b>R</b>) = <span class="frac"><span class="num"><i>m</i></span><span class="den"><i>σ</i><sup>2</sup></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> − <span class="frac"><span class="num"><i>Nm</i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span> <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> ln<i>η</i><br>
-            等价检验：∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> <strong><span class="frac"><span class="num"><i>σ</i><sup>2</sup></span><span class="den"><i>m</i></span></span>ln<i>η</i> + <span class="frac"><span class="num"><i>Nm</i></span><span class="den">2</span></span> ≜ <i>γ</i></strong>
-          </div>
-          <p style="margin:4px 0 0;font-size:12.5px;color:var(--text-muted);">PPT P12 原文：判决是只需要把观测值简单相加并与门限相比较。</p>
+<div class="math-block">
+  <strong>由已知条件（PPT P11）：</strong><br>
+  <i>p<sub>n<sub>i</sub></sub></i>(<i>X</i>) = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ</i></span></span> exp(−<span class="frac"><span class="num"><i>X</i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)<br>
+  <i>p</i><sub><i>r<sub>i</sub></i>|<i>H</i><sub>1</sub></sub>(<i>R<sub>i</sub></i>|<i>H</i><sub>1</sub>) = <i>p<sub>n<sub>i</sub></sub></i>(<i>R<sub>i</sub></i>−<i>m</i>) = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ</i></span></span> exp(−<span class="frac"><span class="num">(<i>R<sub>i</sub></i>−<i>m</i>)<sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)<br>
+  <i>p</i><sub><i>r<sub>i</sub></i>|<i>H</i><sub>0</sub></sub>(<i>R<sub>i</sub></i>|<i>H</i><sub>0</sub>) = <i>p<sub>n<sub>i</sub></sub></i>(<i>R<sub>i</sub></i>) = <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ</i></span></span> exp(−<span class="frac"><span class="num"><i>R<sub>i</sub></i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)<br>
+  <strong>由于 <i>n<sub>i</sub></i> 统计独立，所以 <i>r<sub>i</sub></i> 的联合概率密度为：</strong><br>
+  <i>p</i><sub><b>r</b>|<i>H</i><sub>1</sub></sub>(<b>R</b>|<i>H</i><sub>1</sub>) = ∏<sub><i>i</i>=1</sub><sup><i>N</i></sup> <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ</i></span></span> exp(−<span class="frac"><span class="num">(<i>R<sub>i</sub></i>−<i>m</i>)<sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)<br>
+  <i>p</i><sub><b>r</b>|<i>H</i><sub>0</sub></sub>(<b>R</b>|<i>H</i><sub>0</sub>) = ∏<sub><i>i</i>=1</sub><sup><i>N</i></sup> <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ</i></span></span> exp(−<span class="frac"><span class="num"><i>R<sub>i</sub></i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span>)<br>
+  <strong>可得似然比与对数似然比（PPT P12）：</strong><br>
+  <i>Λ</i>(<b>R</b>) = <span class="frac"><span class="num"><i>p</i><sub><b>r</b>|<i>H</i><sub>1</sub></sub>(<b>R</b>|<i>H</i><sub>1</sub>)</span><span class="den"><i>p</i><sub><b>r</b>|<i>H</i><sub>0</sub></sub>(<b>R</b>|<i>H</i><sub>0</sub>)</span></span> &nbsp;⇒&nbsp; ln<i>Λ</i>(<b>R</b>) = <span class="frac"><span class="num"><i>m</i></span><span class="den"><i>σ</i><sup>2</sup></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> − <span class="frac"><span class="num"><i>Nm</i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span><br>
+  似然比检验为：<span class="frac"><span class="num"><i>m</i></span><span class="den"><i>σ</i><sup>2</sup></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> − <span class="frac"><span class="num"><i>Nm</i><sup>2</sup></span><span class="den">2<i>σ</i><sup>2</sup></span></span> ≥ ln<i>η</i>（<i>η</i> 为由具体判决准则确定的门限值）<br>
+  <strong>等价为：</strong>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> <span class="gt-lt"><span><i>H</i><sub>1</sub></span><span class="mid">≷</span><span><i>H</i><sub>0</sub></span></span> <strong><span class="frac"><span class="num"><i>σ</i><sup>2</sup></span><span class="den"><i>m</i></span></span>ln<i>η</i> + <span class="frac"><span class="num"><i>Nm</i></span><span class="den">2</span></span> ≜ <i>γ</i></strong>
+</div>
+<p style="margin:4px 0 0;font-size:13px;color:var(--text-muted);">PPT P12 原文结论：判决是只需要把观测值简单相加并与门限相比较。</p>
         </div>
       </details>
     </article>
@@ -2076,15 +2322,22 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;"><span class="math"><i>r<sub>i</sub></i>=<i>A</i>+<i>n<sub>i</sub></i></span>，<i>n<sub>i</sub></i>~<i>N</i>(0,<i>σ<sub>n</sub></i><sup>2</sup>) 独立同分布。求 <span class="math"><i>â<sub>ml</sub></i>(<b>R</b>)</span> 并检验无偏性、有效性、一致性。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（第三讲 PPT P51–52 原题）：</strong>非随机参数的 ML 估计：设观测 <span class="math"><i>r<sub>i</sub></i> = <i>A</i> + <i>n<sub>i</sub></i></span>（<i>i</i>=1,2,…,<i>N</i>），<i>A</i> 为非随机未知参数，<i>n<sub>i</sub></i> 为互相独立的高斯变量，服从 <i>N</i>(0, <i>σ<sub>n</sub></i><sup>2</sup>)。求 <i>A</i> 的极大似然估计量 <span class="math"><i>â<sub>ml</sub></i>(<b>R</b>)</span>，并考核该估计的无偏性、有效性（C-R 界）和一致性。</p>
       <details class="sol-box">
         <summary>查看推导过程</summary>
         <div class="sol-body">
-          <div class="math-block">
-            <span class="frac"><span class="num">∂ln <i>p<sub>r|a</sub></i>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i></span></span> = <span class="frac"><span class="num"><i>N</i></span><span class="den"><i>σ<sub>n</sub></i><sup>2</sup></span></span>(<span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i>−<i>A</i>) = 0 ⇒ <strong><i>â<sub>ml</sub></i>(<b>R</b>) = <span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<i>R<sub>i</sub></i></strong><br>
-            无偏：<i>E</i>[<i>â<sub>ml</sub></i>] = <i>A</i>；C-R 界 = <strong><i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i></strong>（有效估计）；<br>
-            一致：<i>N</i>→∞ 时 Var[<i>â<sub>ml</sub></i>−<i>A</i>] = <i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i> → 0。
-          </div>
+<div class="math-block">
+  <strong>1. 似然函数（PPT P51）：</strong><br>
+  <i>p</i><sub><b>r</b>|<i>a</i></sub>(<b>R</b>|<i>A</i>) = ∏<sub><i>i</i>=1</sub><sup><i>N</i></sup> <span class="frac"><span class="num">1</span><span class="den"><span class="sqrt">√<span class="rad">2<i>π</i></span></span><i>σ<sub>n</sub></i></span></span> exp(−<span class="frac"><span class="num">(<i>R<sub>i</sub></i>−<i>A</i>)<sup>2</sup></span><span class="den">2<i>σ<sub>n</sub></i><sup>2</sup></span></span>)<br>
+  对上式取对数再取偏导，得似然方程：<br>
+  <span class="frac"><span class="num">∂ln <i>p</i><sub><b>r</b>|<i>a</i></sub>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i></span></span> = <span class="frac"><span class="num"><i>N</i></span><span class="den"><i>σ<sub>n</sub></i><sup>2</sup></span></span>(<span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i> − <i>A</i>) = 0 &nbsp;⇒&nbsp; <strong><i>â<sub>ml</sub></i>(<b>R</b>) = <span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>R<sub>i</sub></i></strong><br>
+  <strong>2. 考核一下估计的质量：</strong><br>
+  · <strong>无偏性：</strong><i>E</i>[<i>â<sub>ml</sub></i>(<b>R</b>)] = <span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>E</i>(<i>R<sub>i</sub></i>) = <span class="frac"><span class="num">1</span><span class="den"><i>N</i></span></span>∑<sub><i>i</i>=1</sub><sup><i>N</i></sup><i>A</i> = <strong><i>A</i></strong>（无偏估计）<br>
+  · <strong>有效性（PPT P52）：</strong>上述似然方程满足 <span class="frac"><span class="num">∂ln <i>p</i><sub><b>r</b>|<i>a</i></sub>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i></span></span> = [<i>â</i>(<b>R</b>)−<i>A</i>]<i>k</i>(<i>A</i>)，∴ <i>â<sub>ml</sub></i>(<b>R</b>) 是有效估计，方差满足 C-R 界等号：<br>
+  &nbsp;&nbsp;Var[<i>â</i>(<b>R</b>)−<i>A</i>] ≥ {−<i>E</i>[<span class="frac"><span class="num">∂<sup>2</sup>ln <i>p</i><sub><b>r</b>|<i>a</i></sub>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i><sup>2</sup></span></span>]}<sup>−1</sup><br>
+  &nbsp;&nbsp;对似然方程再取偏导，得 <span class="frac"><span class="num">∂<sup>2</sup>ln <i>p</i><sub><b>r</b>|<i>a</i></sub>(<b>R</b>|<i>A</i>)</span><span class="den">∂<i>A</i><sup>2</sup></span></span> = −<span class="frac"><span class="num"><i>N</i></span><span class="den"><i>σ<sub>n</sub></i><sup>2</sup></span></span>，故 C-R 界 = <strong><i>σ<sub>n</sub></i><sup>2</sup>/<i>N</i></strong><br>
+  · <strong>一致性：</strong><i>N</i> → ∞ 时，Var[<i>â<sub>ml</sub></i>(<b>R</b>)−<i>A</i>] = <span class="frac"><span class="num"><i>σ<sub>n</sub></i><sup>2</sup></span><span class="den"><i>N</i></span></span> → 0，则 <i>â</i>(<b>R</b>) 收敛于 <i>A</i> 的真值（一致估计）。
+</div>
         </div>
       </details>
     </article>
@@ -2101,15 +2354,162 @@
           </div>
         </div>
       </div>
-      <p style="margin:4px 0;font-size:13.5px;">第一级 <i>A</i><sub>1</sub>、<i>A</i><sub>2</sub>（<i>R</i><sub>1</sub>=<i>R</i><sub>2</sub>，增益电阻 <i>R<sub>B</sub></i>）；第二级差分减法 <i>A</i><sub>3</sub>（<i>R</i><sub>3</sub>=<i>R</i><sub>4</sub>、<i>R</i><sub>5</sub>=<i>R</i><sub>6</sub>）。写出放大倍数。</p>
+      <p style="margin:4px 0 6px;font-size:13.5px;"><strong>题目（考点.docx P10 · 电路的计算，运算放大器）：</strong><br>
+① <strong>三运放仪用放大器电路</strong>如图所示（第一级由 <i>A</i><sub>1</sub>、<i>A</i><sub>2</sub> 与电阻 <i>R</i><sub>1</sub>、<i>R</i><sub>2</sub>、<i>R<sub>B</sub></i> 组成，第二级由 <i>A</i><sub>3</sub> 与 <i>R</i><sub>3</sub>、<i>R</i><sub>4</sub>、<i>R</i><sub>5</sub>、<i>R</i><sub>6</sub> 组成），推导各级及总电压放大倍数（并给出 <i>R</i><sub>1</sub>=<i>R</i><sub>2</sub>、<i>R</i><sub>3</sub>=<i>R</i><sub>4</sub>、<i>R</i><sub>5</sub>=<i>R</i><sub>6</sub> 时结果）。<br>
+② <strong>图 7.3.2 负载接输出端的反相运算放大电路</strong>如图所示，求电流 <i>I</i><sub>1</sub>、<i>I</i><sub>2</sub>、<i>I</i><sub>3</sub>、输出电压 <i>v</i><sub>0</sub> 与负载电流 <i>I<sub>L</sub></i>。</p>
       <details class="sol-box">
         <summary>查看公式结论</summary>
         <div class="sol-body">
-          <div class="math-block">
-            <i>A<sub>f</sub></i><sub>1</sub> = 1 + <span class="frac"><span class="num"><i>R</i><sub>1</sub>+<i>R</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>，
-            <i>A<sub>f</sub></i><sub>2</sub> = <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span><br>
-            总放大倍数：<strong><i>A<sub>f</sub></i> = −<span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>(1 + <span class="frac"><span class="num">2<i>R</i><sub>1</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>)</strong>
-          </div>
+<div class="svg-box wide">
+  <div class="svg-scroll">
+    <svg viewBox="0 0 540 248" xmlns="http://www.w3.org/2000/svg" width="500">
+      <!-- Op-amp A1 -->
+      <polygon points="150,24 150,74 202,49" fill="#eff6ff" stroke="#1e3a5f" stroke-width="1.8"/>
+      <text x="157" y="42" font-size="12" font-weight="700" fill="#1e3a5f">+</text>
+      <text x="157" y="64" font-size="13" font-weight="700" fill="#1e3a5f">−</text>
+      <text x="172" y="53" font-size="11" font-weight="700" fill="#1e3a5f">A1</text>
+      <!-- Op-amp A2 -->
+      <polygon points="150,174 150,224 202,199" fill="#eff6ff" stroke="#1e3a5f" stroke-width="1.8"/>
+      <text x="157" y="192" font-size="13" font-weight="700" fill="#1e3a5f">−</text>
+      <text x="157" y="214" font-size="12" font-weight="700" fill="#1e3a5f">+</text>
+      <text x="172" y="203" font-size="11" font-weight="700" fill="#1e3a5f">A2</text>
+      <!-- Inputs u1, u2 -->
+      <circle cx="28" cy="36" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="8" y="40" font-size="11.5" font-style="italic" font-weight="700" fill="#1e293b">u1</text>
+      <line x1="31" y1="36" x2="150" y2="36" stroke="#1e3a5f" stroke-width="1.6"/>
+      <circle cx="28" cy="212" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="8" y="216" font-size="11.5" font-style="italic" font-weight="700" fill="#1e293b">u2</text>
+      <line x1="31" y1="212" x2="150" y2="212" stroke="#1e3a5f" stroke-width="1.6"/>
+      <!-- RB + R1 + R2 feedback ladder -->
+      <line x1="150" y1="60" x2="108" y2="60" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="115" y="54" font-size="11" font-style="italic" fill="#475569">u3</text>
+      <line x1="108" y1="60" x2="108" y2="104" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="98" y="104" width="20" height="40" fill="#fffbeb" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="125" y="128" font-size="11" font-style="italic" font-weight="700" fill="#b45309">RB</text>
+      <text x="80" y="128" font-size="11" font-style="italic" fill="#dc2626">IB↓</text>
+      <line x1="108" y1="144" x2="108" y2="188" stroke="#1e3a5f" stroke-width="1.6"/>
+      <line x1="108" y1="188" x2="150" y2="188" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="115" y="182" font-size="11" font-style="italic" fill="#475569">u4</text>
+      <!-- R1 -->
+      <circle cx="108" cy="84" r="2.6" fill="#1e3a5f"/>
+      <line x1="108" y1="84" x2="146" y2="84" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="146" y="76" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="168" y="103" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R1</text>
+      <path d="M190,84 L224,84 L224,49" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <!-- R2 -->
+      <circle cx="108" cy="164" r="2.6" fill="#1e3a5f"/>
+      <line x1="108" y1="164" x2="146" y2="164" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="146" y="156" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="168" y="151" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R2</text>
+      <path d="M190,164 L224,164 L224,199" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <!-- uo1, uo2 nodes -->
+      <line x1="202" y1="49" x2="264" y2="49" stroke="#1e3a5f" stroke-width="1.6"/>
+      <circle cx="224" cy="49" r="2.6" fill="#1e3a5f"/>
+      <text x="226" y="42" font-size="11" font-style="italic" fill="#1e293b">uo1</text>
+      <line x1="202" y1="199" x2="264" y2="199" stroke="#1e3a5f" stroke-width="1.6"/>
+      <circle cx="224" cy="199" r="2.6" fill="#1e3a5f"/>
+      <text x="226" y="216" font-size="11" font-style="italic" fill="#1e293b">uo2</text>
+      <!-- R3, R4 -->
+      <path d="M264,49 L264,108 L292,108" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="292" y="100" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="314" y="95" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R3</text>
+      <line x1="336" y1="108" x2="394" y2="108" stroke="#1e3a5f" stroke-width="1.6"/>
+      <path d="M264,199 L264,142 L292,142" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="292" y="134" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="314" y="162" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R4</text>
+      <line x1="336" y1="142" x2="394" y2="142" stroke="#1e3a5f" stroke-width="1.6"/>
+      <!-- Op-amp A3 -->
+      <polygon points="394,94 394,156 452,125" fill="#ecfdf5" stroke="#059669" stroke-width="1.8"/>
+      <text x="401" y="114" font-size="13" font-weight="700" fill="#047857">−</text>
+      <text x="401" y="146" font-size="12" font-weight="700" fill="#047857">+</text>
+      <text x="419" y="129" font-size="11" font-weight="700" fill="#047857">A3</text>
+      <!-- R5 feedback -->
+      <circle cx="366" cy="108" r="2.6" fill="#1e3a5f"/>
+      <path d="M366,108 L366,68 L398,68" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="398" y="60" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="420" y="54" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R5</text>
+      <path d="M442,68 L472,68 L472,125" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+      <!-- R6 to ground -->
+      <circle cx="366" cy="142" r="2.6" fill="#1e3a5f"/>
+      <line x1="366" y1="142" x2="366" y2="162" stroke="#1e3a5f" stroke-width="1.6"/>
+      <rect x="358" y="162" width="16" height="40" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+      <text x="380" y="186" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R6</text>
+      <line x1="366" y1="202" x2="366" y2="218" stroke="#1e3a5f" stroke-width="1.6"/>
+      <line x1="354" y1="218" x2="378" y2="218" stroke="#1e3a5f" stroke-width="2"/>
+      <line x1="359" y1="224" x2="373" y2="224" stroke="#1e3a5f" stroke-width="1.5"/>
+      <!-- Output uo -->
+      <line x1="452" y1="125" x2="508" y2="125" stroke="#1e3a5f" stroke-width="1.8"/>
+      <circle cx="472" cy="125" r="2.6" fill="#1e3a5f"/>
+      <circle cx="511" cy="125" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+      <text x="518" y="129" font-size="12" font-style="italic" font-weight="700" fill="#1e293b">uo</text>
+    </svg>
+  </div>
+  <div class="svg-cap">← 左右滑动查看完整电路 → 考点.docx P10 · 三运放仪用放大器电路</div>
+</div>
+<div class="math-block">
+  <strong>① 三运放仪用放大器完整推导（考点.docx P10 原式）：</strong><br>
+  <i>I<sub>B</sub></i> = <span class="frac"><span class="num"><i>u</i><sub>3</sub>−<i>u</i><sub>4</sub></span><span class="den"><i>R<sub>B</sub></i></span></span> = <span class="frac"><span class="num"><i>u</i><sub>1</sub>−<i>u</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span><br>
+  <i>u</i><sub><i>o</i>1</sub> = <i>u</i><sub>3</sub> + <i>I<sub>B</sub>R</i><sub>1</sub> = <i>u</i><sub>1</sub> + <span class="frac"><span class="num"><i>u</i><sub>1</sub>−<i>u</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span><i>R</i><sub>1</sub><br>
+  <i>u</i><sub><i>o</i>2</sub> = <i>u</i><sub>4</sub> − <i>I<sub>B</sub>R</i><sub>2</sub> = <i>u</i><sub>2</sub> − <span class="frac"><span class="num"><i>u</i><sub>1</sub>−<i>u</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span><i>R</i><sub>2</sub><br>
+  因此，第一级放大倍数：<strong><i>A<sub>f</sub></i><sub>1</sub> = <span class="frac"><span class="num"><i>u</i><sub><i>o</i>1</sub>−<i>u</i><sub><i>o</i>2</sub></span><span class="den"><i>u</i><sub>1</sub>−<i>u</i><sub>2</sub></span></span> = 1 + <span class="frac"><span class="num"><i>R</i><sub>1</sub>+<i>R</i><sub>2</sub></span><span class="den"><i>R<sub>B</sub></i></span></span></strong><br>
+  第二级输出电压：<i>u<sub>o</sub></i> = <span class="frac"><span class="num"><i>R</i><sub>6</sub></span><span class="den"><i>R</i><sub>4</sub>+<i>R</i><sub>6</sub></span></span>(1 + <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>)<i>u</i><sub><i>o</i>2</sub> − <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span><i>u</i><sub><i>o</i>1</sub><br>
+  取：<i>R</i><sub>1</sub>=<i>R</i><sub>2</sub>，<i>R</i><sub>3</sub>=<i>R</i><sub>4</sub>，<i>R</i><sub>5</sub>=<i>R</i><sub>6</sub>，则：<br>
+  <i>u<sub>o</sub></i> = <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>(<i>u</i><sub><i>o</i>2</sub>−<i>u</i><sub><i>o</i>1</sub>) = <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>(1 + <span class="frac"><span class="num">2<i>R</i><sub>1</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>)(<i>u</i><sub>2</sub>−<i>u</i><sub>1</sub>)<br>
+  第二级放大倍数：<strong><i>A<sub>f</sub></i><sub>2</sub> = <span class="frac"><span class="num"><i>u<sub>o</sub></i></span><span class="den"><i>u</i><sub><i>o</i>2</sub>−<i>u</i><sub><i>o</i>1</sub></span></span> = <span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span></strong><br>
+  总的放大倍数：<strong><i>A<sub>f</sub></i> = <span class="frac"><span class="num"><i>u<sub>o</sub></i></span><span class="den"><i>u</i><sub>1</sub>−<i>u</i><sub>2</sub></span></span> = −<span class="frac"><span class="num"><i>R</i><sub>5</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>(1 + <span class="frac"><span class="num">2<i>R</i><sub>1</sub></span><span class="den"><i>R<sub>B</sub></i></span></span>)</strong>
+</div><div class="svg-box">
+  <svg viewBox="0 0 330 162" xmlns="http://www.w3.org/2000/svg" width="300">
+    <!-- Input ui, I1, R1 -->
+    <circle cx="18" cy="72" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+    <text x="6" y="64" font-size="11.5" font-style="italic" font-weight="700" fill="#1e293b">ui</text>
+    <line x1="21" y1="72" x2="56" y2="72" stroke="#1e3a5f" stroke-width="1.6"/>
+    <text x="36" y="65" font-size="10.5" font-style="italic" fill="#dc2626">I1→</text>
+    <rect x="56" y="64" width="44" height="16" fill="#ebf4ff" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="78" y="59" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R1</text>
+    <line x1="100" y1="72" x2="148" y2="72" stroke="#1e3a5f" stroke-width="1.6"/>
+    <!-- Op-amp -->
+    <polygon points="148,56 148,112 204,84" fill="#eff6ff" stroke="#1e3a5f" stroke-width="1.8"/>
+    <text x="155" y="76" font-size="13" font-weight="700" fill="#1e3a5f">−</text>
+    <text x="155" y="102" font-size="12" font-weight="700" fill="#1e3a5f">+</text>
+    <!-- + to ground -->
+    <polyline points="148,98 118,98 118,122" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <line x1="106" y1="122" x2="130" y2="122" stroke="#1e3a5f" stroke-width="2"/>
+    <line x1="111" y1="128" x2="125" y2="128" stroke="#1e3a5f" stroke-width="1.5"/>
+    <!-- Feedback R2 + ZL -->
+    <circle cx="122" cy="72" r="2.6" fill="#1e3a5f"/>
+    <polyline points="122,72 122,30 156,30" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <rect x="156" y="22" width="44" height="16" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="178" y="17" text-anchor="middle" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R2</text>
+    <polyline points="200,30 264,30 264,84" fill="none" stroke="#1e3a5f" stroke-width="1.6"/>
+    <text x="234" y="23" font-size="10.5" font-style="italic" fill="#dc2626">I2↓</text>
+    <!-- ZL branch to output -->
+    <circle cx="222" cy="30" r="2.6" fill="#1e3a5f"/>
+    <line x1="222" y1="30" x2="222" y2="54" stroke="#1e3a5f" stroke-width="1.6"/>
+    <rect x="214" y="54" width="16" height="30" fill="#fffbeb" stroke="#d97706" stroke-width="1.6"/>
+    <text x="236" y="72" font-size="11" font-style="italic" font-weight="700" fill="#b45309">ZL</text>
+    <text x="196" y="96" font-size="10.5" font-style="italic" fill="#dc2626">IL</text>
+    <line x1="204" y1="84" x2="294" y2="84" stroke="#1e3a5f" stroke-width="1.8"/>
+    <circle cx="222" cy="84" r="2.6" fill="#1e3a5f"/>
+    <circle cx="264" cy="84" r="2.6" fill="#1e3a5f"/>
+    <circle cx="297" cy="84" r="3" fill="#fff" stroke="#1e3a5f" stroke-width="1.6"/>
+    <text x="304" y="88" font-size="11.5" font-style="italic" font-weight="700" fill="#1e293b">uo</text>
+    <!-- R3 to ground -->
+    <line x1="264" y1="84" x2="264" y2="104" stroke="#1e3a5f" stroke-width="1.6"/>
+    <rect x="256" y="104" width="16" height="32" fill="#fff" stroke="#1e3a5f" stroke-width="1.5"/>
+    <text x="278" y="123" font-size="11" font-style="italic" font-weight="700" fill="#1e3a5f">R3</text>
+    <text x="238" y="114" font-size="10.5" font-style="italic" fill="#dc2626">I3↓</text>
+    <line x1="264" y1="136" x2="264" y2="148" stroke="#1e3a5f" stroke-width="1.6"/>
+    <line x1="252" y1="148" x2="276" y2="148" stroke="#1e3a5f" stroke-width="2"/>
+    <line x1="257" y1="154" x2="271" y2="154" stroke="#1e3a5f" stroke-width="1.5"/>
+  </svg>
+  <div class="svg-cap">考点.docx P10 · 图 7.3.2 负载接输出端的反相运算放大电路</div>
+</div>
+<div class="math-block">
+  <strong>② 图 7.3.2 负载接输出端的反相运算放大电路（考点.docx P10 原式）：</strong><br>
+  <i>I</i><sub>1</sub> = <i>I</i><sub>2</sub> = <span class="frac"><span class="num"><i>v<sub>i</sub></i></span><span class="den"><i>R</i><sub>1</sub></span></span>&nbsp;&nbsp;&nbsp;&nbsp;
+  <i>I</i><sub>3</sub> = <span class="frac"><span class="num"><i>v</i><sub>0</sub></span><span class="den"><i>R</i><sub>3</sub></span></span> ，<i>v</i><sub>0</sub> = −<i>I</i><sub>2</sub><i>R</i><sub>2</sub><br>
+  <strong><i>I<sub>L</sub></i> = <i>I</i><sub>2</sub> − <i>I</i><sub>3</sub> = <span class="frac"><span class="num"><i>v<sub>i</sub></i></span><span class="den"><i>R</i><sub>1</sub></span></span>(1 + <span class="frac"><span class="num"><i>R</i><sub>2</sub></span><span class="den"><i>R</i><sub>3</sub></span></span>)</strong>
+</div>
         </div>
       </details>
     </article>
